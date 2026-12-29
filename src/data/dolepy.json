@@ -1,17 +1,62 @@
 [
- {"id": "dolepy/zpracovane-veikonoce47", "caption": "Velikonoční puťák, 5.–7. dubna 1947"},
- {"id": "dolepy/zpracovane-svatky47", "caption": "Svátky 5.–6. července 1947"},
- {"id": "dolepy/zpracovane-taborak47", "caption": "20. září 1947, táborák na klubovně"},
- {"id": "dolepy/zpracovane-1948", "caption": "1948"},
- {"id": "dolepy/zpracovane-1948-2", "caption": "1948"},
- {"id": "dolepy/zpracovane-tatry48", "caption": "20. 12. 1948, Vysoké Tatry"},
- {"id": "dolepy/zpracovane-velikonoce49", "caption": "Velikonoční puťák, 16.–18. dubna 1949"},
- {"id": "dolepy/zpracovane-tabor49", "caption": "Tábor 1949, Šumava"},
- {"id": "dolepy/zpracovane-letecky-den49", "caption": "Letecký den 1949"},
- {"id": "dolepy/zpracovane-velka-cena-49", "caption": "Velká cena Československa 1949"},
- {"id": "dolepy/mala-gramaz-tabor-1950", "caption": "Tábor 1950"},
- {"id": "dolepy/zpracovane-pekarna50", "caption": "24. září 1950, výlet do Pekárny"},
- {"id": "dolepy/zpracovane-adamov51", "caption": "Výlet na Nový hrad u Adamova, 11. 4. 1951"},
- {"id": "dolepy/zpracovane-zavod51", "caption": "13.–14. 5. 1951, Turistický branný závod"},
- {"id": "dolepy/mala-gramaz-hrotovice51", "caption": "Výlet do Hrotovic, 6.–8. července 1951, Bobřík odvahy"}
+ {
+  "id": "dolepy/zpracovane-veikonoce47",
+  "caption": "Velikonoční puťák, 5.–7. dubna 1947"
+ },
+ {
+  "id": "dolepy/zpracovane-svatky47",
+  "caption": "Svátky 5.–6. července 1947"
+ },
+ {
+  "id": "dolepy/zpracovane-taborak47",
+  "caption": "20. září 1947, táborák na klubovně"
+ },
+ {
+  "id": "dolepy/zpracovane-1948",
+  "caption": "1948"
+ },
+ {
+  "id": "dolepy/zpracovane-1948-2",
+  "caption": "1948"
+ },
+ {
+  "id": "dolepy/zpracovane-tatry48",
+  "caption": "20. 12. 1948, Vysoké Tatry"
+ },
+ {
+  "id": "dolepy/zpracovane-velikonoce49",
+  "caption": "Velikonoční puťák, 16.–18. dubna 1949"
+ },
+ {
+  "id": "dolepy/zpracovane-tabor49",
+  "caption": "Tábor 1949, Šumava"
+ },
+ {
+  "id": "dolepy/zpracovane-letecky-den49",
+  "caption": "Letecký den 1949"
+ },
+ {
+  "id": "dolepy/zpracovane-velka-cena-49",
+  "caption": "Velká cena Československa 1949"
+ },
+ {
+  "id": "dolepy/mala-gramaz-tabor-1950",
+  "caption": "Tábor 1950"
+ },
+ {
+  "id": "dolepy/zpracovane-pekarna50",
+  "caption": "24. září 1950, výlet do Pekárny"
+ },
+ {
+  "id": "dolepy/zpracovane-adamov51",
+  "caption": "Výlet na Nový hrad u Adamova, 11. 4. 1951"
+ },
+ {
+  "id": "dolepy/zpracovane-zavod51",
+  "caption": "13.–14. 5. 1951, Turistický branný závod"
+ },
+ {
+  "id": "dolepy/mala-gramaz-hrotovice51",
+  "caption": "Výlet do Hrotovic, 6.–8. července 1951, Bobřík odvahy"
+ }
 ]

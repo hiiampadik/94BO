@@ -7,8 +7,7 @@
   "yearFrom": 1952,
   "yearTo": 1952,
   "yearsLabel": "1952",
-  "dates": null,
-  "distance": null,
+  "themes": [],
   "images": [
     {
       "id": "putovni/tabory-putovni-1952-severni-cechy-1"

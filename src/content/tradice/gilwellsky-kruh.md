@@ -1,9 +1,11 @@
 ---
 {
   "title": "Gilwellský kruh",
+  "order": 3,
   "author": "Pádík",
   "year": 2021,
-  "order": 3
+  "images": [],
+  "dolepy": []
 }
 ---
 

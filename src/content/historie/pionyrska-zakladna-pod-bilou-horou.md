@@ -16,7 +16,8 @@
       "id": "alba/alba-1973-4",
       "caption": "1973, Pionýrská skupina „Spartakovci“"
     }
-  ]
+  ],
+  "dolepy": []
 }
 ---
 

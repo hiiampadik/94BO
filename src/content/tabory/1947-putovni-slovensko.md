@@ -8,7 +8,7 @@
   "yearTo": 1947,
   "yearsLabel": "1947",
   "dates": "3.–15. 8.",
-  "distance": null,
+  "themes": [],
   "images": [
     {
       "id": "putovni/tabory-putovni-1947-1",
@@ -54,6 +54,6 @@ Z Hrádku se jelo bez velkých příhod do Štrby a odtud autobusem na Štrbské
 
 Po nejdelším, ale také nejobtížnějším pochodu za celý puťák jsme došli do Veľkého Slavkova na úpatí Tater, kde jsme se konečně po chuti najedli a sehnali nocleh na půdě, neboť zem byla po dešti úplně vlhká.
 
-13. srpna ráno vstáváme v 8 hod. a pokračujeme v cestě přes Velkou, kde se zásobujeme na cestu a čekáme až přestane pršet. K poledni dorazíme do Popradu, kde jsme si zakoupili jízdenky do Bratislavy, načež jsme si dali torny do úschovy a prohlédli si město, včetně musea. V ½ 8 večer vyjíždíme, jsme na vagóně až na cikánskou rodinku téměř sami. Spíme tedy až do Žiliny. Ve 3 hod. nastupujeme jízdu do Bratislavy, kam dojíždíme v 10 hod. ráno. Torny putují znovu do úschovky a naše kroky po utišení hladu prvně do lázní, neboť naše těla už přímo prosila o koupel. Však jsme se ani poznat nemohli, když jsme vylezli z vany. Odpoledne jsme čirou náhodou padli na vedoucí zdejšího oddílu, který nám sám nabídl nocleh u nich v klubovně. S radostí jsme přijali. Ten den, bylo to ve čtvrtek, jsme se rozhodli, že pojedeme domů již zítra místo v sobotu. Na rozloučenou s Bratislavou jsme šli večer do kina. Po kině jsme ještě hodinu hovořili v klubovně s Junáky-Slováky.
+13\. srpna ráno vstáváme v 8 hod. a pokračujeme v cestě přes Velkou, kde se zásobujeme na cestu a čekáme až přestane pršet. K poledni dorazíme do Popradu, kde jsme si zakoupili jízdenky do Bratislavy, načež jsme si dali torny do úschovy a prohlédli si město, včetně musea. V ½ 8 večer vyjíždíme, jsme na vagóně až na cikánskou rodinku téměř sami. Spíme tedy až do Žiliny. Ve 3 hod. nastupujeme jízdu do Bratislavy, kam dojíždíme v 10 hod. ráno. Torny putují znovu do úschovky a naše kroky po utišení hladu prvně do lázní, neboť naše těla už přímo prosila o koupel. Však jsme se ani poznat nemohli, když jsme vylezli z vany. Odpoledne jsme čirou náhodou padli na vedoucí zdejšího oddílu, který nám sám nabídl nocleh u nich v klubovně. S radostí jsme přijali. Ten den, bylo to ve čtvrtek, jsme se rozhodli, že pojedeme domů již zítra místo v sobotu. Na rozloučenou s Bratislavou jsme šli večer do kina. Po kině jsme ještě hodinu hovořili v klubovně s Junáky-Slováky.
 
 Ráno pak jeden z nich nás provázel po Bratislavě, načež se s námi zdárně rozloučil a vlak nás pohltil a unášel k domovu, ze kterého jsme před 14 dny vyšli za dobrodružstvími. V Brně na nádraží jsme sedli do devítky a pomalu jeden po druhém odpadávali hoši, kteří spolu prožili 14 krásných dnů, až nakonec zůstal Grizly sám.

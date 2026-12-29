@@ -18,7 +18,8 @@
       "caption": "Zleva – Dubínek, Mirek H., Matěj, Permon, Štěpán. 2020, Předávání oddílu",
       "credit": "Pádík"
     }
-  ]
+  ],
+  "dolepy": []
 }
 ---
 

@@ -21,4 +21,4 @@
 }
 ---
 
-94. BO, 10. BO a husovičtí skauti a skautky tábořily nad Volary u Cudrovic. Odjezd na Šumavu všech brněnských oddílů byl 3. 7. 49 ve 24:00 hodin. 94. BO měl vagon č. 24. Vagony byly propojeny polními telefony. Za pozornost stojí značný výskyt zmijí, které jsme chytali.
+94\. BO, 10. BO a husovičtí skauti a skautky tábořily nad Volary u Cudrovic. Odjezd na Šumavu všech brněnských oddílů byl 3. 7. 49 ve 24:00 hodin. 94. BO měl vagon č. 24. Vagony byly propojeny polními telefony. Za pozornost stojí značný výskyt zmijí, které jsme chytali.

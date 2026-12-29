@@ -7,8 +7,7 @@
   "yearFrom": 1961,
   "yearTo": 1961,
   "yearsLabel": "1961",
-  "dates": null,
-  "distance": null,
+  "themes": [],
   "images": [
     {
       "id": "putovni/tabory-putovni-1961-slovensko-072"

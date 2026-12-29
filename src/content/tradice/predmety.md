@@ -29,7 +29,8 @@
       "caption": "Oddílová vlajka ke slibu",
       "credit": "Budík"
     }
-  ]
+  ],
+  "dolepy": []
 }
 ---
 

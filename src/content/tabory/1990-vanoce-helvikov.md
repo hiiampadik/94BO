@@ -8,7 +8,7 @@
   "yearTo": 1990,
   "yearsLabel": "1990",
   "dates": "Vánoce",
-  "distance": null,
+  "themes": [],
   "images": []
 }
 ---

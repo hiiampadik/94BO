@@ -7,8 +7,7 @@
   "yearFrom": 1955,
   "yearTo": 1955,
   "yearsLabel": "1955",
-  "dates": null,
-  "distance": null,
+  "themes": [],
   "images": [
     {
       "id": "putovni/tabory-putovni-1955-slovensko"

@@ -117,7 +117,6 @@
  },
  {
   "from": 2020,
-  "to": null,
   "date": "28. 6. 2020",
   "leaders": [
    "Dubínek"
@@ -128,6 +127,7 @@
   ],
   "image": "vedeni/predavani-oddilu-dubinek",
   "caption": "Zleva – Dubínek, Mirek H., Matěj, Permon, Štěpán. 2020, Předávání oddílu",
-  "credit": "Pádík"
+  "credit": "Pádík",
+  "to": null
  }
 ]

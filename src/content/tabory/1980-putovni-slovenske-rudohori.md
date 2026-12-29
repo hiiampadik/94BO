@@ -8,7 +8,7 @@
   "yearTo": 1980,
   "yearsLabel": "1980",
   "dates": "19.–27. 7.",
-  "distance": null,
+  "themes": [],
   "images": [
     {
       "id": "putovni/tabory-putovni-1980-1",

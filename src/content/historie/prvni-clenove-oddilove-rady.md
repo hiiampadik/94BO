@@ -71,7 +71,8 @@
       "id": "alba/alba-1946-taborova-rada",
       "caption": "1946, Oddílová rada"
     }
-  ]
+  ],
+  "dolepy": []
 }
 ---
 

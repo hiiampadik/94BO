@@ -12,7 +12,8 @@
       "id": "alba/alba-locanda079",
       "caption": "Osada Locanda"
     }
-  ]
+  ],
+  "dolepy": []
 }
 ---
 

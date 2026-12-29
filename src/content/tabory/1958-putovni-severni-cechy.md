@@ -7,8 +7,7 @@
   "yearFrom": 1958,
   "yearTo": 1958,
   "yearsLabel": "1958",
-  "dates": null,
-  "distance": null,
+  "themes": [],
   "images": [
     {
       "id": "putovni/tabory-putovni-1958-1"

@@ -3,7 +3,7 @@ name: Deploy na GitHub Pages
 on:
   push:
     branches: [main]
-  # rebuild po změně obsahu v CMS (Sanity webhook → repository_dispatch)
+  # rebuild po publikování v Sanity (webhook → repository_dispatch)
   repository_dispatch:
     types: [content-updated]
   workflow_dispatch:
@@ -32,6 +32,9 @@ jobs:
         uses: actions/configure-pages@v5
 
       - run: npm ci
+
+      - name: Obsah ze Sanity
+        run: npm run content:pull
 
       - name: Build
         run: npm run build

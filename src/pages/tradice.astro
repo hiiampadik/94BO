@@ -5,19 +5,15 @@ import Base from '~/layouts/Base.astro';
 import Photo from '~/components/Photo.astro';
 import Note from '~/components/Note.astro';
 import Blob from '~/components/Blob.astro';
-import { image, imageIds } from '~/lib/images';
+import { image } from '~/lib/images';
+import nalepky from '~/data/nalepky.json';
 import { tilt } from '~/lib/seed';
 
 const all = (await getCollection('tradice')).sort((a, b) => a.data.order - b.data.order);
 const objects = all.find((t) => t.data.layout === 'objects');
 const texts = await Promise.all(all.filter((t) => !t.data.layout).map(async (t) => ({ t, Content: (await render(t)).Content })));
 
-// rok nálepky je v názvu souboru (07-6 → 2007, 90-4 → 1990)
-const stickers = imageIds('nalepky/').map((id) => {
-  const m = id.match(/nalepky-(\d\d)(?:\D|$)/);
-  const yy = m ? Number(m[1]) : null;
-  return { id, year: yy === null ? null : yy > 40 ? 1900 + yy : 2000 + yy };
-}).sort((a, b) => (a.year ?? 9999) - (b.year ?? 9999));
+const stickers = nalepky as { id: string; year: number | null }[];
 ---
 <Base title="Tradice" description="Slibový večer, Hora mužů, Gilwellský kruh, oddílová vlajka, zlatá sekera práce a nálepky z výprav 94. oddílu.">
   <header class="wrap head">

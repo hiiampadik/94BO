@@ -5,6 +5,9 @@ node_modules/
 .venv/
 __pycache__/
 
+# obrázky nahrané v Sanity stahuje `npm run content:pull` před buildem
+src/assets/archive/sanity/
+
 # zdrojové materiály a tajemství nikdy do repa
 ALL/
 *.pem

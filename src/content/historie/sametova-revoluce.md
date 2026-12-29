@@ -6,6 +6,7 @@
   "source": "Vzpomínka",
   "author": "Permon (Jiří Trávníček)",
   "note": "V knize jsou na stranách 19–21 vlepené materiály. Text je Permonova vzpomínka z archivu.",
+  "images": [],
   "dolepy": [
     {
       "id": "dolepy/mala-gramaz-listopad-90",
@@ -27,7 +28,7 @@
 
 Pracoval jsem v té době v Agrozetu na Údolní. Sedmnáctého nikdo nic nevěděl. Osmnáctého nebo až  o den později  byly první zprávy, odpoledne jsem se dostal na promítání diapozitivů z masakru na Národní třídě do Domu umění, promítali tam členové divadla Na provázku.
 
-19. po práci se již šlo na Svoboďák. U Jakuba stál kordon policajtů, ale rozestoupili se a nechali nás projít na náměstí. To ještě nebylo ozvučené. Kulhal jsem jako dnes. Týden před tím jsem stoupl na hřebík při stavbě garáže, ze které dnes expedujeme tábory.
+19\. po práci se již šlo na Svoboďák. U Jakuba stál kordon policajtů, ale rozestoupili se a nechali nás projít na náměstí. To ještě nebylo ozvučené. Kulhal jsem jako dnes. Týden před tím jsem stoupl na hřebík při stavbě garáže, ze které dnes expedujeme tábory.
 
 Další den již byly ampliony. Ve Veselé jsem mluvil s Milošem Zemanem, měl vystoupení o tom, jak to šlo s naší republikou za bolševika z kopce.
 

@@ -7,6 +7,7 @@
   "yearTo": 1948,
   "yearsLabel": "1948",
   "source": "Kronika číslo 1",
+  "themes": [],
   "images": []
 }
 ---

@@ -19,7 +19,8 @@
       "id": "kroniky/kroniky-7-kronika",
       "caption": "Kronika číslo 2, 1969"
     }
-  ]
+  ],
+  "dolepy": []
 }
 ---
 

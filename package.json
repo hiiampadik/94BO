@@ -8,8 +8,9 @@
     "build": "astro build",
     "preview": "astro preview",
     "check": "astro check",
-    "content:import": "node scripts/import-content.mjs",
-    "images:prepare": "node scripts/prepare-images.mjs"
+    "content:pull": "node scripts/sanity/pull.mjs",
+    "content:push": "node scripts/sanity/push.mjs",
+    "studio": "npm --prefix studio run dev"
   },
   "dependencies": {
     "@astrojs/react": "^7.1.11",

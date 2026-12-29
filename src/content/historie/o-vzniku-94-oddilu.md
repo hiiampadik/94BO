@@ -15,7 +15,8 @@
       "id": "kroniky/kroniky-1-kronika",
       "caption": "Kronika číslo 1, 1946–1952"
     }
-  ]
+  ],
+  "dolepy": []
 }
 ---
 

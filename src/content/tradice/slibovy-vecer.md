@@ -1,16 +1,17 @@
 ---
 {
   "title": "Slibový večer",
+  "order": 1,
   "author": "Dubínek",
   "year": 2021,
-  "order": 1,
   "images": [
     {
       "id": "tradice/vlajka-2570",
       "caption": "Oddílová vlajka ke slibu. 2010, Tábor – slibový oheň",
       "credit": "Budík"
     }
-  ]
+  ],
+  "dolepy": []
 }
 ---
 

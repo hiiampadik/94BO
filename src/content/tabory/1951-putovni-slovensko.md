@@ -9,6 +9,7 @@
   "yearsLabel": "1951",
   "dates": "16.–28. 7.",
   "distance": "715 km",
+  "themes": [],
   "images": [
     {
       "id": "putovni/tabory-putovni-1951-sjizdime-z-tater-pred-popradem",

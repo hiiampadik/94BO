@@ -1,12 +1,23 @@
 {
   "extends": "astro/tsconfigs/strict",
-  "include": [".astro/types.d.ts", "**/*"],
-  "exclude": ["dist", ".venv"],
+  "include": [
+    ".astro/types.d.ts",
+    "**/*"
+  ],
+  "exclude": [
+    ".venv",
+    "dist",
+    "studio"
+  ],
   "compilerOptions": {
     "jsx": "react-jsx",
     "jsxImportSource": "react",
     "resolveJsonModule": true,
     "baseUrl": ".",
-    "paths": { "~/*": ["src/*"] }
+    "paths": {
+      "~/*": [
+        "src/*"
+      ]
+    }
   }
 }
