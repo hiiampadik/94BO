@@ -1,0 +1,112 @@
+---
+import { getCollection, render, type CollectionEntry } from 'astro:content';
+import Base from '~/layouts/Base.astro';
+import Photo from '~/components/Photo.astro';
+import Note from '~/components/Note.astro';
+import Blob from '~/components/Blob.astro';
+import { href } from '~/lib/url';
+import vedeni from '~/data/vedeni.json';
+
+export async function getStaticPaths() {
+  const all = (await getCollection('historie')).sort((a, b) => a.data.order - b.data.order);
+  return all.map((entry, i) => ({ params: { slug: entry.id }, props: { entry, prev: all[i - 1], next: all[i + 1] } }));
+}
+interface Props { entry: CollectionEntry<'historie'>; prev?: CollectionEntry<'historie'>; next?: CollectionEntry<'historie'> }
+const { entry, prev, next } = Astro.props;
+const { Content } = await render(entry);
+const d = entry.data;
+const margin = [...d.images.map((x) => ({ ...x, kind: 'photo' as const })), ...d.dolepy.map((x) => ({ ...x, kind: 'dolep' as const }))];
+---
+<Base title={d.title} description={`${d.title} (${d.period}) – z kronik 94. oddílu Mirka Klepáče.`}>
+  <article class="wrap chapter">
+    <header class="chapter__head">
+      <Blob seed={entry.id} color={d.ban ? 'var(--c-red)' : 'var(--c-ochre)'} size="18rem" style="left:-4rem; top:-3rem; opacity:.5" />
+      <p class="hand chapter__period">{d.period}</p>
+      <h1>{d.title}</h1>
+      {(d.source || d.author || d.date) && (
+        <p class="chapter__src">
+          {d.source && <span>{d.source}</span>}
+          {d.date && <span>{d.date}</span>}
+          {d.author && <span class="hand chapter__author">{d.author}</span>}
+        </p>
+      )}
+      {d.ban && <span class="stamp chapter__stamp">Skauting zakázán</span>}
+    </header>
+
+    <div class="chapter__grid">
+      <div class="chapter__text">
+        {d.note && <p class="chapter__note meta">{d.note}</p>}
+        <div class="prose"><Content /></div>
+
+        {d.layout === 'roster' && d.roster && (
+          <table class="roster">
+            <caption class="visually-hidden">První členové oddílové rady</caption>
+            <tbody>
+              {d.roster.map(([name, role]) => <tr><th scope="row">{name}</th><td>{role}</td></tr>)}
+            </tbody>
+          </table>
+        )}
+
+        {d.layout === 'relay' && (
+          <ol class="relay-mini">
+            {vedeni.filter((v) => v.from >= 1989).map((v) => (
+              <li><span class="hand">{v.from}–{v.to ?? 'dále'}</span> {v.leaders.join(' a ')}{v.leaders.length > 1 ? ' jsou vůdci' : ' je vůdce'} oddílu{v.deputies.length ? `, zástupci ${v.deputies.join(', ')}` : ''}.</li>
+            ))}
+            <li><a class="btn" href={href('/vedeni')}>Celá štafeta vedení →</a></li>
+          </ol>
+        )}
+      </div>
+
+      <aside class="chapter__margin" aria-label="Fotografie a vlepené materiály">
+        {margin.map((m, i) => (
+          <div class:list={['margin__item', `margin__item--${m.kind}`]} style={`--o:${i % 2 ? '1.5rem' : '-1rem'}`}>
+            <Photo id={m.id} caption={m.caption} credit={m.credit} maxTilt={m.kind === 'dolep' ? 4 : 2.5} sizes="(max-width: 900px) 90vw, 30vw" />
+          </div>
+        ))}
+        {d.dolepy.length > 0 && <Note arrow="up" rotate={3} color="var(--c-red)">vlepeno do kroniky</Note>}
+      </aside>
+    </div>
+
+    <nav class="chapter__pager" aria-label="Další příběhy">
+      {prev ? <a href={href(`/historie/${prev.id}`)}>← <span>{prev.data.title}</span></a> : <span />}
+      <a href={href('/historie')} class="hand">všechny příběhy</a>
+      {next ? <a href={href(`/historie/${next.id}`)}><span>{next.data.title}</span> →</a> : <span />}
+    </nav>
+  </article>
+</Base>
+
+<style>
+  .chapter__head { position: relative; padding-block: 2rem 2.5rem; max-width: 52rem; }
+  .chapter__head > :not(.blob) { position: relative; z-index: 1; }
+  .chapter__period { font-size: 2rem; color: var(--c-blue); margin: 0; transform: rotate(-2deg); }
+  .chapter__src { display: flex; flex-wrap: wrap; gap: .4rem 1.2rem; align-items: baseline; font-size: .9rem; color: var(--ink-2); }
+  .chapter__author { font-size: 1.7rem; color: var(--ink); }
+  .chapter__stamp { position: absolute !important; right: 0; top: 3rem; font-size: 1.8rem; }
+
+  .chapter__grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(16rem, 26rem); gap: clamp(2rem, 5vw, 5rem); align-items: start; }
+  .chapter__note { border-left: 3px solid var(--c-ochre); padding-left: .8rem; max-width: var(--measure); }
+  .chapter__margin { display: grid; gap: 2.5rem; padding-top: 1rem; }
+  .margin__item { transform: translateX(var(--o)); }
+  .margin__item--dolep { max-width: 85%; }
+
+  .roster { border-collapse: collapse; margin-top: 1rem; width: 100%; max-width: var(--measure); }
+  .roster th, .roster td { text-align: left; padding: .55rem .2rem; border-bottom: 1px dashed var(--line); vertical-align: top; }
+  .roster th { font-weight: 500; }
+  .roster td { color: var(--ink-2); font-size: .92rem; }
+
+  .relay-mini { list-style: none; padding: 0; max-width: var(--measure); display: grid; gap: .6rem; }
+  .relay-mini .hand { font-size: 1.4rem; color: var(--c-blue); margin-right: .4rem; }
+
+  .chapter__pager { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-top: 5rem; padding-top: 1.5rem; border-top: 1px dashed var(--ink-3); }
+  .chapter__pager a { text-decoration: none; max-width: 40%; }
+  .chapter__pager a:hover span { text-decoration: underline; }
+  .chapter__pager .hand { font-size: 1.5rem; color: var(--c-red); }
+
+  @media (max-width: 900px) {
+    .chapter__grid { grid-template-columns: 1fr; }
+    .chapter__margin { grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); }
+    .margin__item { transform: none; }
+    .chapter__stamp { position: static !important; display: inline-block; margin-top: 1rem; }
+  }
+  @media (min-width: 901px) { .chapter__margin { position: sticky; top: 5rem; max-height: calc(100vh - 6rem); overflow-y: auto; padding: 1rem 1.5rem 2rem; scrollbar-width: thin; } }
+</style>

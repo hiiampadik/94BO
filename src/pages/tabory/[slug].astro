@@ -1,0 +1,112 @@
+---
+import { getCollection, render, type CollectionEntry } from 'astro:content';
+import Base from '~/layouts/Base.astro';
+import Photo from '~/components/Photo.astro';
+import Note from '~/components/Note.astro';
+import Blob from '~/components/Blob.astro';
+import { href } from '~/lib/url';
+import { czskMap } from '~/lib/map';
+
+export async function getStaticPaths() {
+  const all = (await getCollection('tabory')).sort((a, b) => a.data.yearFrom - b.data.yearFrom || (a.data.number ?? 99) - (b.data.number ?? 99));
+  return all.map((entry, i) => ({ params: { slug: entry.id }, props: { entry, prev: all[i - 1], next: all[i + 1] } }));
+}
+interface Props { entry: CollectionEntry<'tabory'>; prev?: CollectionEntry<'tabory'>; next?: CollectionEntry<'tabory'> }
+const { entry, prev, next } = Astro.props;
+const { Content } = await render(entry);
+const d = entry.data;
+const kindLabel = { stanovy: 'Stanový tábor', putovni: d.subtitle ?? 'Putovní tábor', vanoce: d.subtitle ?? 'Výprava', neprobehl: 'Kronika číslo 1' }[d.kind];
+const hasText = entry.body?.trim().length;
+const map = d.lat ? czskMap(420) : null;
+const pin = map && d.lat ? map.project(d.lat, d.lon!) : null;
+const [lead, ...rest] = d.images;
+---
+<Base title={`${d.yearsLabel} – ${d.title}`} description={`${kindLabel} 94. oddílu, ${d.yearsLabel}: ${d.title}.`} accent="var(--c-green)">
+  <article class="wrap spread">
+    <header class="spread__head">
+      <p class="spread__years display">{d.yearsLabel}</p>
+      <div>
+        <p class="eyebrow">{kindLabel}{d.number && ` · tábořiště č. ${d.number}`}</p>
+        <h1>{d.title}</h1>
+        <p class="meta">
+          {d.district && <>okres {d.district}</>}
+          {d.dates && <> · {d.dates}</>}
+          {d.distance && <> · {d.distance}</>}
+        </p>
+      </div>
+    </header>
+
+    <div class="spread__pages">
+      <div class="page page--left">
+        {lead && <Photo id={lead.id} caption={lead.caption} credit={lead.credit} loading="eager" sizes="(max-width: 900px) 92vw, 45vw" />}
+        {!lead && d.noPhotos && <p class="nophoto hand">Fotografie se nedochovaly</p>}
+        {hasText ? <div class="prose"><Content /></div> : null}
+        {d.themes.length > 0 && (
+          <div class="themes">
+            <h2 class="hand">Celotáborové hry</h2>
+            <ul>
+              {d.themes.map((t) => <li><span class="themes__y">{t.year}</span> {t.theme ?? <em>bez tématu</em>}</li>)}
+            </ul>
+          </div>
+        )}
+      </div>
+      <div class="page page--right">
+        {map && pin && (
+          <figure class="minimap">
+            <svg viewBox={`0 0 ${map.width} ${map.height}`} role="img" aria-label={`Poloha: ${d.title}`}>
+              {map.shapes.filter((s) => s.focus).map((s) => s.sketch.map((p) => <path d={p} />))}
+              <circle cx={pin[0]} cy={pin[1]} r="7" />
+            </svg>
+            <figcaption class="hand">tady</figcaption>
+          </figure>
+        )}
+        <div class="collage">
+          {rest.map((img, i) => (
+            <div class="collage__item" style={`--x:${(i % 2) * 8}%; --w:${i % 3 === 0 ? 100 : 78}%`}>
+              <Photo id={img.id} caption={img.caption} credit={img.credit} sizes="(max-width: 900px) 80vw, 30vw" />
+            </div>
+          ))}
+        </div>
+        {rest.length === 0 && lead && <Blob seed={entry.id} color="var(--c-green)" size="14rem" style="position:relative; opacity:.35" />}
+        {rest.length > 3 && <Note arrow="up" rotate={2}>a to není všechno, co se v albech najde</Note>}
+      </div>
+    </div>
+
+    <nav class="pager" aria-label="Další tábory">
+      {prev ? <a href={href(`/tabory/${prev.id}`)}>← {prev.data.yearsLabel} {prev.data.title}</a> : <span />}
+      <a href={href('/tabory')} class="hand">všechny tábory</a>
+      {next ? <a href={href(`/tabory/${next.id}`)}>{next.data.yearsLabel} {next.data.title} →</a> : <span />}
+    </nav>
+  </article>
+</Base>
+
+<style>
+  .spread__head { display: flex; gap: clamp(1rem, 3vw, 3rem); align-items: flex-end; padding-block: 2rem 2.5rem; flex-wrap: wrap; }
+  .spread__years { font-size: clamp(5rem, 3rem + 8vw, 11rem); margin: 0; color: var(--c-green); }
+  .spread__head h1 { margin-bottom: .2rem; }
+  .spread__pages {
+    position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 0;
+    background: var(--card); box-shadow: 0 30px 60px -40px rgba(40,30,10,.6);
+  }
+  .spread__pages::before { content: ''; position: absolute; left: 50%; top: 0; bottom: 0; width: 3rem; transform: translateX(-50%); background: linear-gradient(90deg, transparent, rgba(0,0,0,.07) 45%, rgba(0,0,0,.12) 50%, rgba(0,0,0,.07) 55%, transparent); pointer-events: none; }
+  .page { padding: clamp(1.2rem, 3vw, 3rem); display: grid; gap: 2rem; align-content: start; }
+  .nophoto { font-size: 2rem; color: var(--c-red); border: 2px dashed var(--line); padding: 3rem 1rem; text-align: center; transform: rotate(-2deg); }
+  .themes h2 { font-size: 2rem; color: var(--c-red); margin: 0 0 .5rem; }
+  .themes ul { list-style: none; padding: 0; margin: 0; columns: 2 12rem; }
+  .themes li { padding: .2rem 0; break-inside: avoid; }
+  .themes__y { color: var(--ink-3); margin-right: .4rem; }
+  .minimap { margin: 0 0 0 auto; width: 13rem; transform: rotate(3deg); }
+  .minimap path { fill: none; stroke: var(--ink); stroke-width: 1.2; }
+  .minimap circle { fill: var(--c-red); }
+  .minimap figcaption { color: var(--c-red); font-size: 1.4rem; text-align: right; margin-top: -.6rem; }
+  .collage { display: grid; gap: 2rem; }
+  .collage__item { width: var(--w); margin-left: var(--x); }
+  .pager { display: flex; justify-content: space-between; gap: 1rem; margin-top: 4rem; padding-top: 1.5rem; border-top: 1px dashed var(--ink-3); }
+  .pager a { text-decoration: none; max-width: 40%; }
+  .pager .hand { font-size: 1.5rem; color: var(--c-green); }
+  @media (max-width: 900px) {
+    .spread__pages { grid-template-columns: 1fr; }
+    .spread__pages::before { display: none; }
+    .collage__item { width: 100%; margin: 0; }
+  }
+</style>

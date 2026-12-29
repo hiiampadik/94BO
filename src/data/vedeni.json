@@ -1,0 +1,133 @@
+[
+ {
+  "from": 1946,
+  "to": 1968,
+  "leaders": [
+   "Mirek Klepáč (Clips)"
+  ],
+  "deputies": [
+   "Václav Buršík",
+   "Miloš Formánek (Grizly)",
+   "Zdeněk Matěja (Matys)",
+   "Zdeněk Brabec"
+  ],
+  "image": "alba/alba-1946-taborova-rada"
+ },
+ {
+  "from": 1968,
+  "to": 1989,
+  "leaders": [
+   "Vladimír Rosol (Havran)"
+  ],
+  "deputies": [
+   "Osvald Gänsdorfer (Osin)",
+   "Jan Šnajdr"
+  ],
+  "image": "alba/alba-havran"
+ },
+ {
+  "from": 1989,
+  "to": 1996,
+  "leaders": [
+   "Čert"
+  ],
+  "deputies": [
+   "Mára"
+  ],
+  "image": "vedeni/predavani-oddilu-image-013",
+  "caption": "Zprava – Mára, Čert, Véna. 1995, Tábor"
+ },
+ {
+  "from": 1996,
+  "to": 2002,
+  "leaders": [
+   "Permon"
+  ],
+  "deputies": [
+   "Permoník",
+   "Vilém"
+  ],
+  "image": "vedeni/predavani-oddilu-image-200",
+  "caption": "Permon. Oddílové fotoalbum"
+ },
+ {
+  "from": 2002,
+  "to": 2005,
+  "leaders": [
+   "Permoník"
+  ],
+  "deputies": [
+   "Vilém"
+  ],
+  "image": "tabory/2001-tabor-budik-56vedeni",
+  "caption": "Zleva – Permoník, Čert. 2001, Tábor",
+  "credit": "Budík/Hela"
+ },
+ {
+  "from": 2005,
+  "to": 2008,
+  "leaders": [
+   "Štěpán",
+   "Bíďa"
+  ],
+  "deputies": [],
+  "image": "tabory/2005-tabor-vse-p1010334",
+  "caption": "Zleva – Štěpán, Bíďa, Rýmař, Laurel, Aleš. 2005, Tábor"
+ },
+ {
+  "from": 2008,
+  "to": 2011,
+  "leaders": [
+   "Radek"
+  ],
+  "deputies": [],
+  "image": "tabory/2010-tabor-budik-2591",
+  "caption": "2010, Tábor – Slibový oheň",
+  "credit": "Budík"
+ },
+ {
+  "from": 2011,
+  "to": 2015,
+  "date": "22. 10. 2011",
+  "leaders": [
+   "Sysel"
+  ],
+  "deputies": [
+   "Krtek",
+   "Pepek"
+  ],
+  "image": "tabory/2013-tabor-vse-img-0744-2",
+  "caption": "Sysel. 2014, Tábor",
+  "credit": "Silva"
+ },
+ {
+  "from": 2015,
+  "to": 2020,
+  "date": "28. 6. 2015",
+  "leaders": [
+   "Boro"
+  ],
+  "deputies": [
+   "Desert",
+   "Jura"
+  ],
+  "image": "vedeni/predavani-oddilu-43",
+  "caption": "Boro. 2018, Tábor",
+  "credit": "Mirek H."
+ },
+ {
+  "from": 2020,
+  "to": null,
+  "date": "28. 6. 2020",
+  "leaders": [
+   "Dubínek"
+  ],
+  "deputies": [
+   "Mirek H.",
+   "Matěj"
+  ],
+  "image": "vedeni/predavani-oddilu-dubinek",
+  "caption": "Zleva – Dubínek, Mirek H., Matěj, Permon, Štěpán. 2020, Předávání oddílu",
+  "credit": "Pádík"
+ }
+]

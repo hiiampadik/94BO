@@ -1,0 +1,81 @@
+[
+ {
+  "number": 1,
+  "year": 2007,
+  "event": "Jamboree",
+  "country": "Spojené království",
+  "place": "Hylands Park",
+  "participants": [
+   "Krtek",
+   "Květa",
+   "Pepek",
+   "Permon"
+  ],
+  "badge": "mezinarodni/zahranici-2007-uk1",
+  "lat": 51.711869,
+  "lon": 0.432938
+ },
+ {
+  "number": 2,
+  "year": 2009,
+  "event": "Roverway",
+  "country": "Island",
+  "place": "Úlfljótsvatn",
+  "participants": [
+   "Janka",
+   "Karel C.",
+   "Pekoš",
+   "Šmako"
+  ],
+  "badge": "mezinarodni/zahranici-2009-iceland",
+  "lat": 64.111297,
+  "lon": -21.035446
+ },
+ {
+  "number": 3,
+  "year": 2016,
+  "event": "Roverway",
+  "country": "Francie",
+  "place": "Jambville",
+  "participants": [
+   "Barča L.",
+   "Desert",
+   "Mate",
+   "Pádík"
+  ],
+  "badge": "mezinarodni/zahranici-2016-rw1",
+  "lat": 49.047395,
+  "lon": 1.850955
+ },
+ {
+  "number": 4,
+  "year": 2018,
+  "event": "Roverway",
+  "country": "Nizozemsko",
+  "place": "Zeewolde",
+  "participants": [
+   "Lemon",
+   "Matěj K.",
+   "Šimi",
+   "Vítek P."
+  ],
+  "badge": "mezinarodni/zahranici-skener-20210325",
+  "lat": 52.331111,
+  "lon": 5.543031
+ },
+ {
+  "number": 5,
+  "year": 2019,
+  "event": "Intercamp",
+  "country": "Nizozemsko",
+  "place": "Rheden",
+  "participants": [
+   "Boro",
+   "Dubínek",
+   "Jura"
+  ],
+  "badge": "mezinarodni/zahranici-nasivky092",
+  "lat": 52.019978,
+  "lon": 6.060601
+ }
+]

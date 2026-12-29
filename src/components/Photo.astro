@@ -1,0 +1,69 @@
+---
+import { Image } from 'astro:assets';
+import { image } from '~/lib/images';
+import { tilt, pickFrom } from '~/lib/seed';
+import { blobPath } from '~/lib/blob';
+import archive from '~/data/archive.json';
+
+const alpha = new Set(archive.filter((a) => a.alpha).map((a) => a.id));
+
+interface Props {
+  id: string;
+  caption?: string;
+  credit?: string;
+  alt?: string;
+  /** šířka v CSS (např. "100%", "18rem") */
+  width?: string;
+  sizes?: string;
+  tape?: 'top' | 'corners' | 'diag' | 'none' | 'auto';
+  frame?: 'photo' | 'cutout' | 'blob' | 'bare';
+  rotate?: number;
+  maxTilt?: number;
+  loading?: 'lazy' | 'eager';
+  class?: string;
+}
+
+const {
+  id, caption, credit, alt, width = '100%', sizes = '(max-width: 700px) 92vw, 40vw',
+  tape = 'auto', rotate, maxTilt = 2.5, loading = 'lazy', class: cls,
+} = Astro.props;
+const src = image(id);
+const cutout = alpha.has(id) || id.startsWith('nalepky/');
+const frame = Astro.props.frame ?? (cutout ? 'cutout' : 'photo');
+const r = rotate ?? tilt(id, maxTilt);
+const tapeKind = tape === 'auto' ? (frame === 'photo' ? pickFrom(id, ['top', 'corners', 'diag'] as const) : 'none') : tape;
+const clipId = `blob-${id.replace(/[^a-z0-9]/gi, '')}`;
+const widths = [320, 640, 960, 1400].filter((w) => w <= src.width).concat(src.width < 320 ? [src.width] : []);
+---
+<figure class:list={['stuck', `stuck--${frame}`, cls]} style={`--r:${r}deg; width:${width}`}>
+  {tapeKind === 'top' && <span class="tape tape--top" style={`--tape-r:${-r * 1.5}deg`} />}
+  {tapeKind === 'corners' && <><span class="tape tape--tl" /><span class="tape tape--br" /></>}
+  {tapeKind === 'diag' && <><span class="tape tape--tr" /><span class="tape tape--bl" /></>}
+  {frame === 'blob' && (
+    <svg width="0" height="0" aria-hidden="true" style="position:absolute">
+      <clipPath id={clipId} clipPathUnits="objectBoundingBox"><path d={blobPath(id, { wobble: 0.07, points: 7 })} /></clipPath>
+    </svg>
+  )}
+  <Image
+    src={src}
+    alt={alt ?? caption ?? ''}
+    widths={widths}
+    sizes={sizes}
+    format="webp"
+    loading={loading}
+    quality={78}
+    style={frame === 'blob' ? `clip-path:url(#${clipId})` : undefined}
+  />
+  {(caption || credit) && (
+    <figcaption>
+      {caption}
+      {credit && <span class="credit">Foto: {credit}</span>}
+    </figcaption>
+  )}
+</figure>
+
+<style>
+  figure { margin: 0; }
+  .stuck--blob, .stuck--bare { background: none; padding: 0; box-shadow: none; }
+  .stuck--blob :global(img) { aspect-ratio: 1; object-fit: cover; }
+</style>

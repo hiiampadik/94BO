@@ -1,0 +1,166 @@
+@import '@fontsource/caveat/latin-ext-500.css';
+@import '@fontsource/caveat/latin-500.css';
+
+/* OT Neue Montreal – lokálně (viz .gitignore). Bez souborů padá na systémové grotesky. */
+@font-face { font-family: 'Montreal'; src: url('/fonts/OTNeueMontreal-BookSemiSqueezed.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Montreal'; src: url('/fonts/OTNeueMontreal-ItalicSemiSqueezed.woff2') format('woff2'); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: 'Montreal'; src: url('/fonts/OTNeueMontreal-MediumSemiSqueezed.woff2') format('woff2'); font-weight: 500; font-display: swap; }
+@font-face { font-family: 'Montreal'; src: url('/fonts/OTNeueMontreal-SemiBoldSemiSqueezed.woff2') format('woff2'); font-weight: 600; font-display: swap; }
+@font-face { font-family: 'Montreal Display'; src: url('/fonts/OTNeueMontreal-BoldUltraSqueezed.woff2') format('woff2'); font-weight: 700; font-display: swap; }
+@font-face { font-family: 'Montreal Display'; src: url('/fonts/OTNeueMontreal-ThinUltraSqueezed.woff2') format('woff2'); font-weight: 200; font-display: swap; }
+@font-face { font-family: 'Montreal Narrow'; src: url('/fonts/OTNeueMontreal-MediumExtraSqueezed.woff2') format('woff2'); font-weight: 500; font-display: swap; }
+
+:root {
+  --paper: #f2ede3;
+  --paper-2: #e9e2d3;
+  --card: #fbf8f1;
+  --ink: #181715;
+  --ink-2: #4a4741;
+  --ink-3: #8a857b;
+  --line: #d8cfbd;
+
+  --c-red: #e2231a;
+  --c-ochre: #e8a628;
+  --c-blue: #2747a8;
+  --c-green: #2f7a4f;
+  --c-sky: #7fb4d8;
+  --c-pink: #f0a3b4;
+  --c-brown: #9a5b34;
+  --c-grey: #b9b2a5;
+
+  --tape: rgba(236, 226, 196, 0.72);
+  --tape-edge: rgba(190, 176, 140, 0.35);
+
+  --f-sans: 'Montreal', 'Neue Montreal', 'Helvetica Neue', 'Inter', Arial, sans-serif;
+  --f-display: 'Montreal Display', 'Montreal Narrow', 'Arial Narrow', 'Helvetica Neue', sans-serif;
+  --f-narrow: 'Montreal Narrow', 'Arial Narrow', 'Helvetica Neue', sans-serif;
+  --f-hand: 'Caveat', 'Bradley Hand', 'Segoe Print', cursive;
+
+  --measure: 36rem;
+  --gutter: clamp(1rem, 3vw, 2.5rem);
+  --ease: cubic-bezier(.2, .7, .2, 1);
+
+  color-scheme: light;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--f-sans);
+  font-size: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
+  line-height: 1.5;
+  font-feature-settings: 'ss01', 'kern';
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+}
+
+/* papírová textura + zrno přes celý obsah */
+body::before {
+  content: '';
+  position: fixed; inset: 0; z-index: -1; pointer-events: none;
+  background:
+    radial-gradient(120% 80% at 10% 0%, rgba(255,255,255,.55), transparent 60%),
+    radial-gradient(90% 70% at 100% 100%, rgba(160,140,100,.12), transparent 70%),
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='600' height='600'><filter id='f'><feTurbulence type='fractalNoise' baseFrequency='.012 .9' numOctaves='2' seed='4'/><feColorMatrix values='0 0 0 0 .45  0 0 0 0 .4  0 0 0 0 .3  0 0 0 .09 0'/></filter><rect width='100%' height='100%' filter='url(%23f)'/></svg>");
+}
+body::after {
+  content: '';
+  position: fixed; inset: -50%; z-index: 1000; pointer-events: none;
+  opacity: .22;
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='100%' height='100%' filter='url(%23n)' opacity='.55'/></svg>");
+}
+
+img { max-width: 100%; height: auto; display: block; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: .18em; }
+a:hover { text-decoration-color: var(--c-red); }
+:focus-visible { outline: 2px solid var(--c-red); outline-offset: 3px; border-radius: 2px; }
+::selection { background: var(--c-ochre); color: var(--ink); }
+
+h1, h2, h3, h4 { font-weight: 400; line-height: 1.05; margin: 0 0 .5em; letter-spacing: -0.01em; }
+h1 { font-size: clamp(2.4rem, 1.6rem + 4vw, 5.5rem); letter-spacing: -0.025em; }
+h2 { font-size: clamp(1.7rem, 1.3rem + 2vw, 3rem); }
+h3 { font-size: clamp(1.2rem, 1.1rem + .6vw, 1.6rem); }
+p { margin: 0 0 1em; }
+
+.num { font-family: var(--f-narrow); font-weight: 500; line-height: .9; letter-spacing: -.02em; }
+.display { font-family: var(--f-display); font-weight: 700; text-transform: uppercase; line-height: .82; letter-spacing: -.01em; }
+.hand { font-family: var(--f-hand); font-weight: 500; line-height: 1.1; }
+.meta { font-size: .78rem; letter-spacing: .02em; color: var(--ink-2); }
+.eyebrow { font-size: .8rem; text-transform: uppercase; letter-spacing: .12em; color: var(--ink-2); }
+.visually-hidden { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+.wrap { width: min(100% - 2 * var(--gutter), 78rem); margin-inline: auto; }
+.wrap-narrow { width: min(100% - 2 * var(--gutter), 46rem); margin-inline: auto; }
+
+/* ------------------------------------------------------------- izolepa */
+.tape {
+  position: absolute; z-index: 3;
+  width: var(--tape-w, 5.5rem); height: 1.6rem;
+  background: var(--tape);
+  border-left: 1px dashed var(--tape-edge);
+  border-right: 1px dashed var(--tape-edge);
+  box-shadow: 0 1px 2px rgba(0,0,0,.08);
+  clip-path: polygon(0 6%, 6% 0, 14% 8%, 24% 0, 36% 6%, 50% 0, 62% 7%, 76% 0, 88% 6%, 100% 0, 100% 94%, 92% 100%, 80% 92%, 66% 100%, 52% 93%, 38% 100%, 24% 92%, 12% 100%, 0 94%);
+  backdrop-filter: saturate(.9) brightness(1.03);
+  pointer-events: none;
+}
+.tape--top { top: -.8rem; left: 50%; transform: translateX(-50%) rotate(var(--tape-r, -3deg)); }
+.tape--tl { top: -.55rem; left: -1.4rem; transform: rotate(-38deg); --tape-w: 4.4rem; }
+.tape--tr { top: -.55rem; right: -1.4rem; transform: rotate(38deg); --tape-w: 4.4rem; }
+.tape--bl { bottom: -.55rem; left: -1.4rem; transform: rotate(38deg); --tape-w: 4.4rem; }
+.tape--br { bottom: -.55rem; right: -1.4rem; transform: rotate(-38deg); --tape-w: 4.4rem; }
+
+/* ------------------------------------------------------------- nalepené */
+.stuck {
+  position: relative;
+  transform: rotate(var(--r, 0deg));
+  transition: transform .5s var(--ease);
+}
+.stuck--photo {
+  background: var(--card);
+  padding: .55rem .55rem 0;
+  box-shadow: 0 1px 1px rgba(0,0,0,.08), 0 10px 24px -12px rgba(40,30,10,.35);
+}
+.stuck--cutout { filter: drop-shadow(0 6px 10px rgba(40,30,10,.25)); }
+.stuck figcaption { font-size: .78rem; color: var(--ink-2); padding: .5rem .1rem .6rem; line-height: 1.35; }
+.stuck figcaption .credit { display: block; color: var(--ink-3); }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  a .stuck:hover, .stuck--lift:hover { transform: rotate(0deg) scale(1.02); }
+}
+
+/* ------------------------------------------------------------- text */
+.prose { max-width: var(--measure); hyphens: auto; }
+.prose p + p { text-indent: 1.5em; margin-top: -1em; }
+.prose h3 { font-family: var(--f-hand); font-size: 2rem; color: var(--c-red); margin: 1.5em 0 .3em; font-weight: 500; }
+.prose h3 + p { text-indent: 0; margin-top: 0; }
+.prose em:only-child { display: block; font-family: var(--f-hand); font-size: 1.6rem; font-style: normal; }
+.prose > p:first-of-type::first-letter { font-family: var(--f-hand); font-weight: 500; float: left; font-size: 3.6em; line-height: .8; padding: .02em .12em 0 0; color: var(--c-red); }
+
+/* razítko ZAKÁZÁNO */
+.stamp {
+  display: inline-block;
+  font-family: var(--f-display); font-weight: 700; text-transform: uppercase; letter-spacing: .04em;
+  color: var(--c-red); border: 3px solid currentColor; border-radius: 4px;
+  padding: .1em .35em 0; transform: rotate(-6deg);
+  mask-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120'><filter id='g'><feTurbulence baseFrequency='.9' numOctaves='2'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2.2 1.6'/></filter><rect width='100%' height='100%' filter='url(%23g)'/></svg>");
+  opacity: .9;
+}
+
+.btn {
+  display: inline-flex; align-items: center; gap: .5em;
+  font: inherit; font-size: .9rem; color: var(--ink);
+  background: var(--card); border: 1px solid var(--ink); border-radius: 999px;
+  padding: .45em 1em; cursor: pointer; text-decoration: none;
+  transition: background .2s, color .2s;
+}
+.btn:hover { background: var(--ink); color: var(--paper); }
+
+@media (min-width: 1100px) { main { padding-right: 6rem; } }
+@media (max-width: 760px) { .hide-mobile { display: none !important; } }

@@ -1,0 +1,4142 @@
+[
+ {
+  "id": "alba/alba-1946-taborova-rada",
+  "file": "alba/alba-1946-taborova-rada.jpg",
+  "category": "alba",
+  "source": "Materialy/Foto/Alba/1946 – taborova rada.psd",
+  "width": 2000,
+  "height": 1420,
+  "alpha": false
+ },
+ {
+  "id": "alba/alba-1947-klubovna2",
+  "file": "alba/alba-1947-klubovna2.jpg",
+  "category": "alba",
+  "source": "Materialy/Foto/Alba/1947 – klubovna2.psd",
+  "width": 2000,
+  "height": 1246,
+  "alpha": false
+ },
+ {
+  "id": "alba/alba-1973-1",
+  "file": "alba/alba-1973-1.jpg",
+  "category": "alba",
+  "source": "Materialy/Foto/Alba/1973-1.psd",
+  "width": 2000,
+  "height": 1439,
+  "alpha": false
+ },
+ {
+  "id": "alba/alba-1973-2",
+  "file": "alba/alba-1973-2.jpg",
+  "category": "alba",
+  "source": "Materialy/Foto/Alba/1973-2.psd",
+  "width": 2000,
+  "height": 1453,
+  "alpha": false
+ },
+ {
+  "id": "alba/alba-1973-4",
+  "file": "alba/alba-1973-4.jpg",
+  "category": "alba",
+  "source": "Materialy/Foto/Alba/1973-4.psd",
+  "width": 2000,
+  "height": 1420,
+  "alpha": false
+ },
+ {
+  "id": "alba/alba-havran",
+  "file": "alba/alba-havran.jpg",
+  "category": "alba",
+  "source": "Materialy/Foto/Alba/Havran.psd",
+  "width": 1299,
+  "height": 1906,
+  "alpha": false
+ },
+ {
+  "id": "alba/alba-image-199",
+  "file": "alba/alba-image-199.jpg",
+  "category": "alba",
+  "source": "Materialy/Foto/Alba/Image 199.psd",
+  "width": 2000,
+  "height": 1252,
+  "alpha": false
+ },
+ {
+  "id": "alba/alba-locanda078",
+  "file": "alba/alba-locanda078.jpg",
+  "category": "alba",
+  "source": "Materialy/Foto/Alba/locanda078.psd",
+  "width": 2000,
+  "height": 1200,
+  "alpha": false
+ },
+ {
+  "id": "alba/alba-locanda079",
+  "file": "alba/alba-locanda079.jpg",
+  "category": "alba",
+  "source": "Materialy/Foto/Alba/locanda079.psd",
+  "width": 2000,
+  "height": 1135,
+  "alpha": false
+ },
+ {
+  "id": "alba/alba-osin",
+  "file": "alba/alba-osin.jpg",
+  "category": "alba",
+  "source": "Materialy/Foto/Alba/Osin.psd",
+  "width": 1304,
+  "height": 1899,
+  "alpha": false
+ },
+ {
+  "id": "dolepy/mala-gramaz-1990-pysel",
+  "file": "dolepy/mala-gramaz-1990-pysel.jpg",
+  "category": "dolepy",
+  "source": "Dotisk-Dolep/Materialy/Zpracovane/Malá gramáž/1990 pysel .psd",
+  "width": 1369,
+  "height": 2000,
+  "alpha": false
+ },
+ {
+  "id": "dolepy/mala-gramaz-23-4-90",
+  "file": "dolepy/mala-gramaz-23-4-90.jpg",
+  "category": "dolepy",
+  "source": "Dotisk-Dolep/Materialy/Zpracovane/Malá gramáž/23-4-90.psd",
+  "width": 1412,
+  "height": 2000,
+  "alpha": false
+ },
+ {
+  "id": "dolepy/mala-gramaz-hora-muzu-1991",
+  "file": "dolepy/mala-gramaz-hora-muzu-1991.webp",
+  "category": "dolepy",
+  "source": "Dotisk-Dolep/Materialy/Zpracovane/Malá gramáž/Hora_muzu-1991.psd",
+  "width": 2000,
+  "height": 1426,
+  "alpha": true
+ },
+ {
+  "id": "dolepy/mala-gramaz-hrotovice51",
+  "file": "dolepy/mala-gramaz-hrotovice51.jpg",
+  "category": "dolepy",
+  "source": "Dotisk-Dolep/Materialy/Zpracovane/Malá gramáž/Hrotovice51.psd",
+  "width": 1995,
+  "height": 2000,
+  "alpha": false
+ },
+ {
+  "id": "dolepy/mala-gramaz-hrotovice51-2",
+  "file": "dolepy/mala-gramaz-hrotovice51-2.jpg",
+  "category": "dolepy",
+  "source": "Dotisk-Dolep/Materialy/Zpracovane/Malá gramáž/Hrotovice51-2.psd",
+  "width": 2000,
+  "height": 878,
+  "alpha": false
+ },
+ {
+  "id": "dolepy/mala-gramaz-hrotovice51-3",
+  "file": "dolepy/mala-gramaz-hrotovice51-3.jpg",
+  "category": "dolepy",
+  "source": "Dotisk-Dolep/Materialy/Zpracovane/Malá gramáž/Hrotovice51-3.psd",
+  "width": 2000,
+  "height": 1959,
+  "alpha": false
+ },
+ {
+  "id": "dolepy/mala-gramaz-image-178",
+  "file": "dolepy/mala-gramaz-image-178.jpg",
+  "category": "dolepy",
+  "source": "Dotisk-Dolep/Materialy/Zpracovane/Malá gramáž/Image 178.psd",
+  "width": 2000,
+  "height": 1512,
+  "alpha": false
+ },
+ {
+  "id": "dolepy/mala-gramaz-image-247",
+  "file": "dolepy/mala-gramaz-image-247.jpg",
+  "category": "dolepy",
+  "source": "Dotisk-Dolep/Materialy/Zpracovane/Malá gramáž/Image 247.psd",
+  "width": 2000,
+  "height": 1085,
+  "alpha": false
+ },
+ {
+  "id": "dolepy/mala-gramaz-klubovna",
+  "file": "dolepy/mala-gramaz-klubovna.jpg",
+  "category": "dolepy",
+  "source": "Dotisk-Dolep/Materialy/Zpracovane/Malá gramáž/Klubovna.psd",
+  "width": 2000,
+  "height": 981,
+  "alpha": false
+ },
+ {
+  "id": "dolepy/mala-gramaz-listopad-90",
+  "file": "dolepy/mala-gramaz-listopad-90.jpg",
+  "category": "dolepy",
+  "source": "Dotisk-Dolep/Materialy/Zpracovane/Malá gramáž/listopad-90.psd",
+  "width": 1512,
+  "height": 2000,
+  "alpha": false
+ },
+ {
+  "id": "dolepy/mala-gramaz-tabor-1950",
+  "file": "dolepy/mala-gramaz-tabor-1950.jpg",
+  "category": "dolepy",
+  "source": "Dotisk-Dolep/Materialy/Zpracovane/Malá gramáž/Tabor 1950.psd",
+  "width": 2000,
+  "height": 1165,
+  "alpha": false
+ },
+ {
+  "id": "dolepy/mala-gramaz-tabor49-2",
+  "file": "dolepy/mala-gramaz-tabor49-2.jpg",
+  "category": "dolepy",
+  "source": "Dotisk-Dolep/Materialy/Zpracovane/Malá gramáž/Tabor49-2.psd",
+  "width": 2000,
+  "height": 1197,
+  "alpha": false
+ },
+ {
+  "id": "dolepy/zluty-papir-image-198",
+  "file": "dolepy/zluty-papir-image-198.jpg",
+  "category": "dolepy",
+  "source": "Dotisk-Dolep/Materialy/Zpracovane/Žlutý papír/Image 198.psd",
+  "width": 1155,
+  "height": 2000,
+  "alpha": false
+ },
+ {
+  "id": "dolepy/zluty-papir-image-219",
+  "file": "dolepy/zluty-papir-image-219.webp",
+  "category": "dolepy",
+  "source": "Dotisk-Dolep/Materialy/Zpracovane/Žlutý papír/Image 219.psd",
+  "width": 2000,
+  "height": 935,
+  "alpha": true
+ },
+ {
+  "id": "dolepy/zluty-papir-image-220",
+  "file": "dolepy/zluty-papir-image-220.webp",
+  "category": "dolepy",
+  "source": "Dotisk-Dolep/Materialy/Zpracovane/Žlutý papír/Image 220.psd",
+  "width": 2000,
+  "height": 1394,
+  "alpha": true
+ },
+ {
+  "id": "dolepy/zluty-papir-image-220-kopie",
+  "file": "dolepy/zluty-papir-image-220-kopie.webp",
+  "category": "dolepy",
+  "source": "Dotisk-Dolep/Materialy/Zpracovane/Žlutý papír/Image 220 kopie.psd",
+  "width": 2000,
+  "height": 368,
+  "alpha": true
+ },
+ {
+  "id": "dolepy/zluty-papir-image-221",
+  "file": "dolepy/zluty-papir-image-221.webp",
+  "category": "dolepy",
+  "source": "Dotisk-Dolep/Materialy/Zpracovane/Žlutý papír/Image 221.psd",
+  "width": 2000,
+  "height": 1904,
+  "alpha": true
+ },
+ {
+  "id": "dolepy/zpracovane-1948",
+  "file": "dolepy/zpracovane-1948.jpg",
+  "category": "dolepy",
+  "source": "Dotisk-Dolep/Materialy/Zpracovane/1948.psd",
+  "width": 2000,
+  "height": 1460,
+  "alpha": false
+ },
+ {
+  "id": "dolepy/zpracovane-1948-2",
+  "file": "dolepy/zpracovane-1948-2.jpg",
+  "category": "dolepy",
+  "source": "Dotisk-Dolep/Materialy/Zpracovane/1948-2.psd",
+  "width": 2000,
+  "height": 1691,
+  "alpha": false
+ },
+ {
+  "id": "dolepy/zpracovane-adamov51",
+  "file": "dolepy/zpracovane-adamov51.webp",
+  "category": "dolepy",
+  "source": "Dotisk-Dolep/Materialy/Zpracovane/Adamov51.psd",
+  "width": 2000,
+  "height": 1591,
+  "alpha": true
+ },
+ {
+  "id": "dolepy/zpracovane-letecky-den49",
+  "file": "dolepy/zpracovane-letecky-den49.jpg",
+  "category": "dolepy",
+  "source": "Dotisk-Dolep/Materialy/Zpracovane/Letecky den49.psd",
+  "width": 1493,
+  "height": 2000,
+  "alpha": false
+ },
+ {
+  "id": "dolepy/zpracovane-letecky-den49-2",
+  "file": "dolepy/zpracovane-letecky-den49-2.webp",
+  "category": "dolepy",
+  "source": "Dotisk-Dolep/Materialy/Zpracovane/Letecky den49 2.psd",
+  "width": 2000,
+  "height": 1443,
+  "alpha": true
+ },
+ {
+  "id": "dolepy/zpracovane-pekarna50",
+  "file": "dolepy/zpracovane-pekarna50.jpg",
+  "category": "dolepy",
+  "source": "Dotisk-Dolep/Materialy/Zpracovane/Pekarna50.psd",
+  "width": 2000,
+  "height": 1166,
+  "alpha": false
+ },
+ {
+  "id": "dolepy/zpracovane-svatky47",
+  "file": "dolepy/zpracovane-svatky47.jpg",
+  "category": "dolepy",
+  "source": "Dotisk-Dolep/Materialy/Zpracovane/Svatky47.psd",
+  "width": 1890,
+  "height": 2000,
+  "alpha": false
+ },
+ {
+  "id": "dolepy/zpracovane-tabor49",
+  "file": "dolepy/zpracovane-tabor49.webp",
+  "category": "dolepy",
+  "source": "Dotisk-Dolep/Materialy/Zpracovane/Tabor49.psd",
+  "width": 2000,
+  "height": 1794,
+  "alpha": true
+ },
+ {
+  "id": "dolepy/zpracovane-taborak47",
+  "file": "dolepy/zpracovane-taborak47.jpg",
+  "category": "dolepy",
+  "source": "Dotisk-Dolep/Materialy/Zpracovane/Taborak47.psd",
+  "width": 2000,
+  "height": 1428,
+  "alpha": false
+ },
+ {
+  "id": "dolepy/zpracovane-tatry48",
+  "file": "dolepy/zpracovane-tatry48.jpg",
+  "category": "dolepy",
+  "source": "Dotisk-Dolep/Materialy/Zpracovane/Tatry48.psd",
+  "width": 2000,
+  "height": 1931,
+  "alpha": false
+ },
+ {
+  "id": "dolepy/zpracovane-veikonoce47",
+  "file": "dolepy/zpracovane-veikonoce47.jpg",
+  "category": "dolepy",
+  "source": "Dotisk-Dolep/Materialy/Zpracovane/Veikonoce47.psd",
+  "width": 2000,
+  "height": 1324,
+  "alpha": false
+ },
+ {
+  "id": "dolepy/zpracovane-velikonoce49",
+  "file": "dolepy/zpracovane-velikonoce49.webp",
+  "category": "dolepy",
+  "source": "Dotisk-Dolep/Materialy/Zpracovane/Velikonoce49.psd",
+  "width": 1856,
+  "height": 2000,
+  "alpha": true
+ },
+ {
+  "id": "dolepy/zpracovane-velikonoce49-2",
+  "file": "dolepy/zpracovane-velikonoce49-2.jpg",
+  "category": "dolepy",
+  "source": "Dotisk-Dolep/Materialy/Zpracovane/Velikonoce49-2.psd",
+  "width": 2000,
+  "height": 1666,
+  "alpha": false
+ },
+ {
+  "id": "dolepy/zpracovane-velka-cena-49",
+  "file": "dolepy/zpracovane-velka-cena-49.jpg",
+  "category": "dolepy",
+  "source": "Dotisk-Dolep/Materialy/Zpracovane/Velká cena 49.psd",
+  "width": 2000,
+  "height": 1275,
+  "alpha": false
+ },
+ {
+  "id": "dolepy/zpracovane-zavod51",
+  "file": "dolepy/zpracovane-zavod51.jpg",
+  "category": "dolepy",
+  "source": "Dotisk-Dolep/Materialy/Zpracovane/Zavod51.psd",
+  "width": 2000,
+  "height": 1168,
+  "alpha": false
+ },
+ {
+  "id": "ilustrace/ilustrace-slovensko109",
+  "file": "ilustrace/ilustrace-slovensko109.webp",
+  "category": "ilustrace",
+  "source": "Materialy/Ostatni/Ilustrace/slovensko109.psd",
+  "width": 2000,
+  "height": 1376,
+  "alpha": true
+ },
+ {
+  "id": "kroniky/kroniky-1-kronika",
+  "file": "kroniky/kroniky-1-kronika.webp",
+  "category": "kroniky",
+  "source": "Materialy/Ostatni/Kroniky/1_kronika.psd",
+  "width": 1181,
+  "height": 1626,
+  "alpha": true
+ },
+ {
+  "id": "kroniky/kroniky-10-kronika",
+  "file": "kroniky/kroniky-10-kronika.webp",
+  "category": "kroniky",
+  "source": "Materialy/Ostatni/Kroniky/10_kronika.psd",
+  "width": 1181,
+  "height": 1626,
+  "alpha": true
+ },
+ {
+  "id": "kroniky/kroniky-10capi-kronika",
+  "file": "kroniky/kroniky-10capi-kronika.webp",
+  "category": "kroniky",
+  "source": "Materialy/Ostatni/Kroniky/10capi_kronika.psd",
+  "width": 1181,
+  "height": 1626,
+  "alpha": true
+ },
+ {
+  "id": "kroniky/kroniky-11-kronika",
+  "file": "kroniky/kroniky-11-kronika.webp",
+  "category": "kroniky",
+  "source": "Materialy/Ostatni/Kroniky/11_kronika.psd",
+  "width": 1181,
+  "height": 1632,
+  "alpha": true
+ },
+ {
+  "id": "kroniky/kroniky-12-kronika",
+  "file": "kroniky/kroniky-12-kronika.webp",
+  "category": "kroniky",
+  "source": "Materialy/Ostatni/Kroniky/12_kronika.psd",
+  "width": 1181,
+  "height": 1626,
+  "alpha": true
+ },
+ {
+  "id": "kroniky/kroniky-13-kronika",
+  "file": "kroniky/kroniky-13-kronika.webp",
+  "category": "kroniky",
+  "source": "Materialy/Ostatni/Kroniky/13_kronika.psd",
+  "width": 1181,
+  "height": 1626,
+  "alpha": true
+ },
+ {
+  "id": "kroniky/kroniky-14-kronika",
+  "file": "kroniky/kroniky-14-kronika.webp",
+  "category": "kroniky",
+  "source": "Materialy/Ostatni/Kroniky/14-kronika.psd",
+  "width": 1181,
+  "height": 1687,
+  "alpha": true
+ },
+ {
+  "id": "kroniky/kroniky-15-kronikapsd",
+  "file": "kroniky/kroniky-15-kronikapsd.webp",
+  "category": "kroniky",
+  "source": "Materialy/Ostatni/Kroniky/15_kronikapsd.psd",
+  "width": 1181,
+  "height": 1710,
+  "alpha": true
+ },
+ {
+  "id": "kroniky/kroniky-3-kronika",
+  "file": "kroniky/kroniky-3-kronika.webp",
+  "category": "kroniky",
+  "source": "Materialy/Ostatni/Kroniky/3_kronika.psd",
+  "width": 1181,
+  "height": 1603,
+  "alpha": true
+ },
+ {
+  "id": "kroniky/kroniky-4-kronika",
+  "file": "kroniky/kroniky-4-kronika.webp",
+  "category": "kroniky",
+  "source": "Materialy/Ostatni/Kroniky/4_kronika.psd",
+  "width": 1181,
+  "height": 1626,
+  "alpha": true
+ },
+ {
+  "id": "kroniky/kroniky-5-foto",
+  "file": "kroniky/kroniky-5-foto.webp",
+  "category": "kroniky",
+  "source": "Materialy/Ostatni/Kroniky/5_foto.psd",
+  "width": 1299,
+  "height": 1721,
+  "alpha": true
+ },
+ {
+  "id": "kroniky/kroniky-6-fotoalbum",
+  "file": "kroniky/kroniky-6-fotoalbum.webp",
+  "category": "kroniky",
+  "source": "Materialy/Ostatni/Kroniky/6_fotoalbum.psd",
+  "width": 1714,
+  "height": 1181,
+  "alpha": true
+ },
+ {
+  "id": "kroniky/kroniky-7-kronika",
+  "file": "kroniky/kroniky-7-kronika.webp",
+  "category": "kroniky",
+  "source": "Materialy/Ostatni/Kroniky/7_kronika.psd",
+  "width": 1181,
+  "height": 1626,
+  "alpha": true
+ },
+ {
+  "id": "kroniky/kroniky-8-kronika",
+  "file": "kroniky/kroniky-8-kronika.webp",
+  "category": "kroniky",
+  "source": "Materialy/Ostatni/Kroniky/8_kronika.psd",
+  "width": 1181,
+  "height": 1626,
+  "alpha": true
+ },
+ {
+  "id": "kroniky/kroniky-9-kronika",
+  "file": "kroniky/kroniky-9-kronika.webp",
+  "category": "kroniky",
+  "source": "Materialy/Ostatni/Kroniky/9_kronika.psd",
+  "width": 1181,
+  "height": 1626,
+  "alpha": true
+ },
+ {
+  "id": "kroniky/kroniky-kronika-tabor1",
+  "file": "kroniky/kroniky-kronika-tabor1.webp",
+  "category": "kroniky",
+  "source": "Materialy/Ostatni/Kroniky/kronika_tabor1.psd",
+  "width": 1181,
+  "height": 1654,
+  "alpha": true
+ },
+ {
+  "id": "kroniky/kroniky-kronika-tabor2",
+  "file": "kroniky/kroniky-kronika-tabor2.webp",
+  "category": "kroniky",
+  "source": "Materialy/Ostatni/Kroniky/kronika_tabor2.psd",
+  "width": 1181,
+  "height": 1697,
+  "alpha": true
+ },
+ {
+  "id": "kroniky/kroniky-kronika-tabor3",
+  "file": "kroniky/kroniky-kronika-tabor3.webp",
+  "category": "kroniky",
+  "source": "Materialy/Ostatni/Kroniky/kronika_tabor3.psd",
+  "width": 1181,
+  "height": 1673,
+  "alpha": true
+ },
+ {
+  "id": "kroniky/kroniky-osobnosti",
+  "file": "kroniky/kroniky-osobnosti.webp",
+  "category": "kroniky",
+  "source": "Materialy/Ostatni/Kroniky/Osobnosti.psd",
+  "width": 1452,
+  "height": 2000,
+  "alpha": true
+ },
+ {
+  "id": "kroniky/kroniky-tabory",
+  "file": "kroniky/kroniky-tabory.webp",
+  "category": "kroniky",
+  "source": "Materialy/Ostatni/Kroniky/Tabory.psd",
+  "width": 1528,
+  "height": 2000,
+  "alpha": true
+ },
+ {
+  "id": "kroniky/kroniky-vypravy",
+  "file": "kroniky/kroniky-vypravy.webp",
+  "category": "kroniky",
+  "source": "Materialy/Ostatni/Kroniky/Vypravy.psd",
+  "width": 1433,
+  "height": 2000,
+  "alpha": true
+ },
+ {
+  "id": "mezinarodni/zahranici-2007-uk1",
+  "file": "mezinarodni/zahranici-2007-uk1.webp",
+  "category": "mezinarodni",
+  "source": "Materialy/Ostatni/Zahranici/2007_UK1.psd",
+  "width": 2000,
+  "height": 1998,
+  "alpha": true
+ },
+ {
+  "id": "mezinarodni/zahranici-2009-iceland",
+  "file": "mezinarodni/zahranici-2009-iceland.webp",
+  "category": "mezinarodni",
+  "source": "Materialy/Ostatni/Zahranici/2009_Iceland.psd",
+  "width": 2000,
+  "height": 1424,
+  "alpha": true
+ },
+ {
+  "id": "mezinarodni/zahranici-2016-rw1",
+  "file": "mezinarodni/zahranici-2016-rw1.webp",
+  "category": "mezinarodni",
+  "source": "Materialy/Ostatni/Zahranici/2016 RW1.psd",
+  "width": 1981,
+  "height": 2000,
+  "alpha": true
+ },
+ {
+  "id": "mezinarodni/zahranici-nasivky092",
+  "file": "mezinarodni/zahranici-nasivky092.webp",
+  "category": "mezinarodni",
+  "source": "Materialy/Ostatni/Zahranici/nasivky092.psd",
+  "width": 1814,
+  "height": 1517,
+  "alpha": true
+ },
+ {
+  "id": "mezinarodni/zahranici-skener-20210325",
+  "file": "mezinarodni/zahranici-skener-20210325.webp",
+  "category": "mezinarodni",
+  "source": "Materialy/Ostatni/Zahranici/Skener_20210325.psd",
+  "width": 1211,
+  "height": 1257,
+  "alpha": true
+ },
+ {
+  "id": "nalepky/nalepky-00",
+  "file": "nalepky/nalepky-00.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/00.psd",
+  "width": 1075,
+  "height": 684,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-06",
+  "file": "nalepky/nalepky-06.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/06.psd",
+  "width": 894,
+  "height": 610,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-06-2",
+  "file": "nalepky/nalepky-06-2.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/06-2.psd",
+  "width": 1016,
+  "height": 702,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-06-3",
+  "file": "nalepky/nalepky-06-3.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/06-3.psd",
+  "width": 821,
+  "height": 816,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-06-4",
+  "file": "nalepky/nalepky-06-4.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/06-4.psd",
+  "width": 853,
+  "height": 621,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-06-5",
+  "file": "nalepky/nalepky-06-5.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/06-5.psd",
+  "width": 833,
+  "height": 975,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-06-6",
+  "file": "nalepky/nalepky-06-6.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/06-6.psd",
+  "width": 760,
+  "height": 793,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-06-7",
+  "file": "nalepky/nalepky-06-7.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/06-7.psd",
+  "width": 973,
+  "height": 687,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-06-8",
+  "file": "nalepky/nalepky-06-8.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/06-8.psd",
+  "width": 736,
+  "height": 855,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-06-9",
+  "file": "nalepky/nalepky-06-9.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/06-9.psd",
+  "width": 1156,
+  "height": 863,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-07-1",
+  "file": "nalepky/nalepky-07-1.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/07-1.psd",
+  "width": 723,
+  "height": 999,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-07-2",
+  "file": "nalepky/nalepky-07-2.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/07-2.psd",
+  "width": 856,
+  "height": 641,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-07-3",
+  "file": "nalepky/nalepky-07-3.webp",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/07-3.psd",
+  "width": 1253,
+  "height": 571,
+  "alpha": true
+ },
+ {
+  "id": "nalepky/nalepky-07-4",
+  "file": "nalepky/nalepky-07-4.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/07-4.psd",
+  "width": 860,
+  "height": 758,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-07-5",
+  "file": "nalepky/nalepky-07-5.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/07-5.psd",
+  "width": 1146,
+  "height": 797,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-07-6",
+  "file": "nalepky/nalepky-07-6.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/07-6.psd",
+  "width": 673,
+  "height": 986,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-07-7",
+  "file": "nalepky/nalepky-07-7.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/07-7.psd",
+  "width": 894,
+  "height": 1279,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-07-8",
+  "file": "nalepky/nalepky-07-8.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/07-8.psd",
+  "width": 1613,
+  "height": 923,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-07-9",
+  "file": "nalepky/nalepky-07-9.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/07-9.psd",
+  "width": 1029,
+  "height": 758,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-08",
+  "file": "nalepky/nalepky-08.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/08.psd",
+  "width": 849,
+  "height": 858,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-08-2",
+  "file": "nalepky/nalepky-08-2.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/08-2.psd",
+  "width": 890,
+  "height": 583,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-08-3",
+  "file": "nalepky/nalepky-08-3.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/08-3.psd",
+  "width": 858,
+  "height": 675,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-08-4",
+  "file": "nalepky/nalepky-08-4.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/08-4.psd",
+  "width": 980,
+  "height": 1248,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-08-5",
+  "file": "nalepky/nalepky-08-5.webp",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/08-5.psd",
+  "width": 1032,
+  "height": 1029,
+  "alpha": true
+ },
+ {
+  "id": "nalepky/nalepky-08-6",
+  "file": "nalepky/nalepky-08-6.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/08-6.psd",
+  "width": 1101,
+  "height": 806,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-08-7",
+  "file": "nalepky/nalepky-08-7.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/08-7.psd",
+  "width": 878,
+  "height": 1173,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-08-8",
+  "file": "nalepky/nalepky-08-8.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/08-8.psd",
+  "width": 1165,
+  "height": 755,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-09",
+  "file": "nalepky/nalepky-09.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/09.psd",
+  "width": 1046,
+  "height": 771,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-09-2",
+  "file": "nalepky/nalepky-09-2.webp",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/09-2.psd",
+  "width": 1085,
+  "height": 1173,
+  "alpha": true
+ },
+ {
+  "id": "nalepky/nalepky-09-3",
+  "file": "nalepky/nalepky-09-3.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/09-3.psd",
+  "width": 1423,
+  "height": 847,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-1",
+  "file": "nalepky/nalepky-1.webp",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/-1.psd",
+  "width": 1167,
+  "height": 1132,
+  "alpha": true
+ },
+ {
+  "id": "nalepky/nalepky-10",
+  "file": "nalepky/nalepky-10.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/10.psd",
+  "width": 1110,
+  "height": 827,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-10-2",
+  "file": "nalepky/nalepky-10-2.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/10-2.psd",
+  "width": 1063,
+  "height": 1107,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-10-3",
+  "file": "nalepky/nalepky-10-3.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/10-3.psd",
+  "width": 879,
+  "height": 572,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-10-4",
+  "file": "nalepky/nalepky-10-4.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/10-4.psd",
+  "width": 644,
+  "height": 511,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-10-5",
+  "file": "nalepky/nalepky-10-5.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/10-5.psd",
+  "width": 1027,
+  "height": 728,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-10-6",
+  "file": "nalepky/nalepky-10-6.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/10-6.psd",
+  "width": 1539,
+  "height": 830,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-10-7",
+  "file": "nalepky/nalepky-10-7.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/10-7.psd",
+  "width": 1286,
+  "height": 864,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-11",
+  "file": "nalepky/nalepky-11.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/11.psd",
+  "width": 1286,
+  "height": 869,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-11-2",
+  "file": "nalepky/nalepky-11-2.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/11-2.psd",
+  "width": 932,
+  "height": 1000,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-11-3",
+  "file": "nalepky/nalepky-11-3.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/11-3.psd",
+  "width": 869,
+  "height": 587,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-11-4",
+  "file": "nalepky/nalepky-11-4.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/11-4.psd",
+  "width": 1444,
+  "height": 1048,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-11-5",
+  "file": "nalepky/nalepky-11-5.webp",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/11-5.psd",
+  "width": 670,
+  "height": 1054,
+  "alpha": true
+ },
+ {
+  "id": "nalepky/nalepky-11-6",
+  "file": "nalepky/nalepky-11-6.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/11-6.psd",
+  "width": 918,
+  "height": 1093,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-11-7",
+  "file": "nalepky/nalepky-11-7.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/11-7.psd",
+  "width": 1402,
+  "height": 1059,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-11-8",
+  "file": "nalepky/nalepky-11-8.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/11-8.psd",
+  "width": 1491,
+  "height": 964,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-12",
+  "file": "nalepky/nalepky-12.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/12.psd",
+  "width": 1248,
+  "height": 789,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-12-10",
+  "file": "nalepky/nalepky-12-10.webp",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/12-10.psd",
+  "width": 1485,
+  "height": 1633,
+  "alpha": true
+ },
+ {
+  "id": "nalepky/nalepky-12-12",
+  "file": "nalepky/nalepky-12-12.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/12-12.psd",
+  "width": 1338,
+  "height": 1120,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-12-2",
+  "file": "nalepky/nalepky-12-2.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/12-2.psd",
+  "width": 784,
+  "height": 561,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-12-3",
+  "file": "nalepky/nalepky-12-3.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/12-3.psd",
+  "width": 1323,
+  "height": 873,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-12-4",
+  "file": "nalepky/nalepky-12-4.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/12-4.psd",
+  "width": 1565,
+  "height": 695,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-12-5",
+  "file": "nalepky/nalepky-12-5.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/12-5.psd",
+  "width": 1182,
+  "height": 778,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-12-6",
+  "file": "nalepky/nalepky-12-6.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/12-6.psd",
+  "width": 1346,
+  "height": 813,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-12-7",
+  "file": "nalepky/nalepky-12-7.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/12-7.psd",
+  "width": 1371,
+  "height": 1054,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-12-8",
+  "file": "nalepky/nalepky-12-8.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/12-8.psd",
+  "width": 827,
+  "height": 1213,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-12-9",
+  "file": "nalepky/nalepky-12-9.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/12-9.psd",
+  "width": 1200,
+  "height": 893,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-13",
+  "file": "nalepky/nalepky-13.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/13.psd",
+  "width": 2000,
+  "height": 1986,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-13-2",
+  "file": "nalepky/nalepky-13-2.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/13-2.psd",
+  "width": 1124,
+  "height": 845,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-13-3",
+  "file": "nalepky/nalepky-13-3.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/13-3.psd",
+  "width": 602,
+  "height": 730,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-13-4",
+  "file": "nalepky/nalepky-13-4.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/13-4.psd",
+  "width": 1154,
+  "height": 1272,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-2",
+  "file": "nalepky/nalepky-2.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/-2.psd",
+  "width": 939,
+  "height": 1285,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-3",
+  "file": "nalepky/nalepky-3.webp",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/-3.psd",
+  "width": 1197,
+  "height": 983,
+  "alpha": true
+ },
+ {
+  "id": "nalepky/nalepky-4",
+  "file": "nalepky/nalepky-4.webp",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/-4.psd",
+  "width": 1011,
+  "height": 973,
+  "alpha": true
+ },
+ {
+  "id": "nalepky/nalepky-90-2",
+  "file": "nalepky/nalepky-90-2.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/90-2.psd",
+  "width": 1486,
+  "height": 746,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-90-3",
+  "file": "nalepky/nalepky-90-3.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/90-3.psd",
+  "width": 1102,
+  "height": 615,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-90-4",
+  "file": "nalepky/nalepky-90-4.webp",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/90-4.psd",
+  "width": 959,
+  "height": 876,
+  "alpha": true
+ },
+ {
+  "id": "nalepky/nalepky-90-6",
+  "file": "nalepky/nalepky-90-6.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/90-6.psd",
+  "width": 728,
+  "height": 848,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-90-7",
+  "file": "nalepky/nalepky-90-7.webp",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/90-7.psd",
+  "width": 733,
+  "height": 1487,
+  "alpha": true
+ },
+ {
+  "id": "nalepky/nalepky-90-8",
+  "file": "nalepky/nalepky-90-8.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/90-8.psd",
+  "width": 865,
+  "height": 860,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-91",
+  "file": "nalepky/nalepky-91.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/91.psd",
+  "width": 1045,
+  "height": 1198,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-91-2",
+  "file": "nalepky/nalepky-91-2.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/91-2.psd",
+  "width": 805,
+  "height": 682,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-91-3",
+  "file": "nalepky/nalepky-91-3.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/91-3.psd",
+  "width": 1510,
+  "height": 2000,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-91psd",
+  "file": "nalepky/nalepky-91psd.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/91psd.psd",
+  "width": 367,
+  "height": 932,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-92",
+  "file": "nalepky/nalepky-92.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/92.psd",
+  "width": 1030,
+  "height": 1171,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-92-2",
+  "file": "nalepky/nalepky-92-2.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/92-2.psd",
+  "width": 1145,
+  "height": 1450,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-92-3",
+  "file": "nalepky/nalepky-92-3.webp",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/92-3.psd",
+  "width": 1888,
+  "height": 796,
+  "alpha": true
+ },
+ {
+  "id": "nalepky/nalepky-92-4",
+  "file": "nalepky/nalepky-92-4.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/92-4.psd",
+  "width": 1881,
+  "height": 561,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-92-5",
+  "file": "nalepky/nalepky-92-5.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/92-5.psd",
+  "width": 909,
+  "height": 894,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-92-6",
+  "file": "nalepky/nalepky-92-6.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/92-6.psd",
+  "width": 1130,
+  "height": 1344,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-92-7",
+  "file": "nalepky/nalepky-92-7.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/92-7.psd",
+  "width": 713,
+  "height": 1122,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-92-8",
+  "file": "nalepky/nalepky-92-8.webp",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/92-8.psd",
+  "width": 804,
+  "height": 1148,
+  "alpha": true
+ },
+ {
+  "id": "nalepky/nalepky-92-9",
+  "file": "nalepky/nalepky-92-9.webp",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/92-9.psd",
+  "width": 1405,
+  "height": 1073,
+  "alpha": true
+ },
+ {
+  "id": "nalepky/nalepky-93",
+  "file": "nalepky/nalepky-93.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/93.psd",
+  "width": 901,
+  "height": 962,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-93-2",
+  "file": "nalepky/nalepky-93-2.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/93-2.psd",
+  "width": 997,
+  "height": 1203,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-93-3",
+  "file": "nalepky/nalepky-93-3.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/93-3.psd",
+  "width": 2000,
+  "height": 1307,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-94",
+  "file": "nalepky/nalepky-94.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/94.psd",
+  "width": 835,
+  "height": 1045,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-97",
+  "file": "nalepky/nalepky-97.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/97.psd",
+  "width": 1355,
+  "height": 1402,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-97-2",
+  "file": "nalepky/nalepky-97-2.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/97-2.psd",
+  "width": 662,
+  "height": 1195,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-98",
+  "file": "nalepky/nalepky-98.webp",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/98.psd",
+  "width": 1798,
+  "height": 2000,
+  "alpha": true
+ },
+ {
+  "id": "nalepky/nalepky-99",
+  "file": "nalepky/nalepky-99.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/99.psd",
+  "width": 1700,
+  "height": 1260,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-99-2",
+  "file": "nalepky/nalepky-99-2.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/99-2.psd",
+  "width": 937,
+  "height": 695,
+  "alpha": false
+ },
+ {
+  "id": "nalepky/nalepky-image-223",
+  "file": "nalepky/nalepky-image-223.jpg",
+  "category": "nalepky",
+  "source": "Materialy/Ostatni/Nalepky/Image 223.psd",
+  "width": 655,
+  "height": 696,
+  "alpha": false
+ },
+ {
+  "id": "obalka/obal",
+  "file": "obalka/obal.jpg",
+  "category": "obalka",
+  "source": "Obálka/obal.png",
+  "width": 1414,
+  "height": 2000,
+  "alpha": false
+ },
+ {
+  "id": "obalka/obal2",
+  "file": "obalka/obal2.jpg",
+  "category": "obalka",
+  "source": "Obálka/obal2.png",
+  "width": 1414,
+  "height": 2000,
+  "alpha": false
+ },
+ {
+  "id": "pohledy/pohled-01",
+  "file": "pohledy/pohled-01.jpg",
+  "category": "pohledy",
+  "source": "Dotisk-Dolep/Pohledy/Pohledy.pdf",
+  "width": 874,
+  "height": 620,
+  "alpha": false
+ },
+ {
+  "id": "pohledy/pohled-02",
+  "file": "pohledy/pohled-02.jpg",
+  "category": "pohledy",
+  "source": "Dotisk-Dolep/Pohledy/Pohledy.pdf",
+  "width": 874,
+  "height": 620,
+  "alpha": false
+ },
+ {
+  "id": "pohledy/pohled-03",
+  "file": "pohledy/pohled-03.jpg",
+  "category": "pohledy",
+  "source": "Dotisk-Dolep/Pohledy/Pohledy.pdf",
+  "width": 874,
+  "height": 620,
+  "alpha": false
+ },
+ {
+  "id": "pohledy/pohled-04",
+  "file": "pohledy/pohled-04.jpg",
+  "category": "pohledy",
+  "source": "Dotisk-Dolep/Pohledy/Pohledy.pdf",
+  "width": 874,
+  "height": 620,
+  "alpha": false
+ },
+ {
+  "id": "pohledy/pohled-05",
+  "file": "pohledy/pohled-05.jpg",
+  "category": "pohledy",
+  "source": "Dotisk-Dolep/Pohledy/Pohledy.pdf",
+  "width": 874,
+  "height": 620,
+  "alpha": false
+ },
+ {
+  "id": "pohledy/pohled-06",
+  "file": "pohledy/pohled-06.jpg",
+  "category": "pohledy",
+  "source": "Dotisk-Dolep/Pohledy/Pohledy.pdf",
+  "width": 874,
+  "height": 620,
+  "alpha": false
+ },
+ {
+  "id": "pohledy/pohled-07",
+  "file": "pohledy/pohled-07.jpg",
+  "category": "pohledy",
+  "source": "Dotisk-Dolep/Pohledy/Pohledy.pdf",
+  "width": 874,
+  "height": 620,
+  "alpha": false
+ },
+ {
+  "id": "pohledy/pohled-08",
+  "file": "pohledy/pohled-08.jpg",
+  "category": "pohledy",
+  "source": "Dotisk-Dolep/Pohledy/Pohledy.pdf",
+  "width": 874,
+  "height": 620,
+  "alpha": false
+ },
+ {
+  "id": "pohledy/pohled-09",
+  "file": "pohledy/pohled-09.jpg",
+  "category": "pohledy",
+  "source": "Dotisk-Dolep/Pohledy/Pohledy.pdf",
+  "width": 874,
+  "height": 620,
+  "alpha": false
+ },
+ {
+  "id": "pohledy/pohled-10",
+  "file": "pohledy/pohled-10.jpg",
+  "category": "pohledy",
+  "source": "Dotisk-Dolep/Pohledy/Pohledy.pdf",
+  "width": 874,
+  "height": 620,
+  "alpha": false
+ },
+ {
+  "id": "pohledy/pohled-11",
+  "file": "pohledy/pohled-11.jpg",
+  "category": "pohledy",
+  "source": "Dotisk-Dolep/Pohledy/Pohledy.pdf",
+  "width": 874,
+  "height": 620,
+  "alpha": false
+ },
+ {
+  "id": "pohledy/pohled-12",
+  "file": "pohledy/pohled-12.jpg",
+  "category": "pohledy",
+  "source": "Dotisk-Dolep/Pohledy/Pohledy.pdf",
+  "width": 874,
+  "height": 620,
+  "alpha": false
+ },
+ {
+  "id": "pohledy/pohled-13",
+  "file": "pohledy/pohled-13.jpg",
+  "category": "pohledy",
+  "source": "Dotisk-Dolep/Pohledy/Pohledy.pdf",
+  "width": 874,
+  "height": 620,
+  "alpha": false
+ },
+ {
+  "id": "pohledy/pohled-14",
+  "file": "pohledy/pohled-14.jpg",
+  "category": "pohledy",
+  "source": "Dotisk-Dolep/Pohledy/Pohledy.pdf",
+  "width": 874,
+  "height": 620,
+  "alpha": false
+ },
+ {
+  "id": "pohledy/pohled-15",
+  "file": "pohledy/pohled-15.jpg",
+  "category": "pohledy",
+  "source": "Dotisk-Dolep/Pohledy/Pohledy.pdf",
+  "width": 874,
+  "height": 620,
+  "alpha": false
+ },
+ {
+  "id": "pohledy/pohled-16",
+  "file": "pohledy/pohled-16.jpg",
+  "category": "pohledy",
+  "source": "Dotisk-Dolep/Pohledy/Pohledy.pdf",
+  "width": 874,
+  "height": 620,
+  "alpha": false
+ },
+ {
+  "id": "pohledy/pohled-17",
+  "file": "pohledy/pohled-17.jpg",
+  "category": "pohledy",
+  "source": "Dotisk-Dolep/Pohledy/Pohledy.pdf",
+  "width": 874,
+  "height": 620,
+  "alpha": false
+ },
+ {
+  "id": "pohledy/pohled-18",
+  "file": "pohledy/pohled-18.jpg",
+  "category": "pohledy",
+  "source": "Dotisk-Dolep/Pohledy/Pohledy.pdf",
+  "width": 874,
+  "height": 620,
+  "alpha": false
+ },
+ {
+  "id": "pohledy/pohled-19",
+  "file": "pohledy/pohled-19.jpg",
+  "category": "pohledy",
+  "source": "Dotisk-Dolep/Pohledy/Pohledy.pdf",
+  "width": 874,
+  "height": 620,
+  "alpha": false
+ },
+ {
+  "id": "pohledy/pohled-20",
+  "file": "pohledy/pohled-20.jpg",
+  "category": "pohledy",
+  "source": "Dotisk-Dolep/Pohledy/Pohledy.pdf",
+  "width": 874,
+  "height": 620,
+  "alpha": false
+ },
+ {
+  "id": "putovni/tabory-putovni-1947-1",
+  "file": "putovni/tabory-putovni-1947-1.jpg",
+  "category": "putovni",
+  "source": "Materialy/Foto/Tabory putovni/1947-1.psd",
+  "width": 2000,
+  "height": 1288,
+  "alpha": false
+ },
+ {
+  "id": "putovni/tabory-putovni-1947-2",
+  "file": "putovni/tabory-putovni-1947-2.jpg",
+  "category": "putovni",
+  "source": "Materialy/Foto/Tabory putovni/1947-2.psd",
+  "width": 2000,
+  "height": 1267,
+  "alpha": false
+ },
+ {
+  "id": "putovni/tabory-putovni-1947-3",
+  "file": "putovni/tabory-putovni-1947-3.jpg",
+  "category": "putovni",
+  "source": "Materialy/Foto/Tabory putovni/1947-3.psd",
+  "width": 2000,
+  "height": 1289,
+  "alpha": false
+ },
+ {
+  "id": "putovni/tabory-putovni-1947-4",
+  "file": "putovni/tabory-putovni-1947-4.jpg",
+  "category": "putovni",
+  "source": "Materialy/Foto/Tabory putovni/1947-4.psd",
+  "width": 2000,
+  "height": 1247,
+  "alpha": false
+ },
+ {
+  "id": "putovni/tabory-putovni-1947-5",
+  "file": "putovni/tabory-putovni-1947-5.jpg",
+  "category": "putovni",
+  "source": "Materialy/Foto/Tabory putovni/1947-5.psd",
+  "width": 2000,
+  "height": 1266,
+  "alpha": false
+ },
+ {
+  "id": "putovni/tabory-putovni-1951",
+  "file": "putovni/tabory-putovni-1951.jpg",
+  "category": "putovni",
+  "source": "Materialy/Foto/Tabory putovni/1951.psd",
+  "width": 2000,
+  "height": 1398,
+  "alpha": false
+ },
+ {
+  "id": "putovni/tabory-putovni-1951-bratislava-stefanikuv-pomnik-u-dunaje",
+  "file": "putovni/tabory-putovni-1951-bratislava-stefanikuv-pomnik-u-dunaje.jpg",
+  "category": "putovni",
+  "source": "Materialy/Foto/Tabory putovni/1951-bratislava-stefanikuv-pomnik-u-dunaje.psd",
+  "width": 2000,
+  "height": 1306,
+  "alpha": false
+ },
+ {
+  "id": "putovni/tabory-putovni-1951-sjizdime-z-tater-pred-popradem",
+  "file": "putovni/tabory-putovni-1951-sjizdime-z-tater-pred-popradem.jpg",
+  "category": "putovni",
+  "source": "Materialy/Foto/Tabory putovni/1951-sjizdime z tater - pred popradem.psd",
+  "width": 2000,
+  "height": 1354,
+  "alpha": false
+ },
+ {
+  "id": "putovni/tabory-putovni-1952-severni-cechy-1",
+  "file": "putovni/tabory-putovni-1952-severni-cechy-1.jpg",
+  "category": "putovni",
+  "source": "Materialy/Foto/Tabory putovni/1952-severni cechy-1.psd",
+  "width": 2000,
+  "height": 1333,
+  "alpha": false
+ },
+ {
+  "id": "putovni/tabory-putovni-1952-severni-cechy-2",
+  "file": "putovni/tabory-putovni-1952-severni-cechy-2.jpg",
+  "category": "putovni",
+  "source": "Materialy/Foto/Tabory putovni/1952-severni cechy-2.psd",
+  "width": 1410,
+  "height": 2000,
+  "alpha": false
+ },
+ {
+  "id": "putovni/tabory-putovni-1953-1",
+  "file": "putovni/tabory-putovni-1953-1.jpg",
+  "category": "putovni",
+  "source": "Materialy/Foto/Tabory putovni/1953-1.psd",
+  "width": 2000,
+  "height": 1349,
+  "alpha": false
+ },
+ {
+  "id": "putovni/tabory-putovni-1953-2",
+  "file": "putovni/tabory-putovni-1953-2.jpg",
+  "category": "putovni",
+  "source": "Materialy/Foto/Tabory putovni/1953-2.psd",
+  "width": 1470,
+  "height": 2000,
+  "alpha": false
+ },
+ {
+  "id": "putovni/tabory-putovni-1953-3",
+  "file": "putovni/tabory-putovni-1953-3.jpg",
+  "category": "putovni",
+  "source": "Materialy/Foto/Tabory putovni/1953-3.psd",
+  "width": 2000,
+  "height": 1354,
+  "alpha": false
+ },
+ {
+  "id": "putovni/tabory-putovni-1955-slovensko",
+  "file": "putovni/tabory-putovni-1955-slovensko.jpg",
+  "category": "putovni",
+  "source": "Materialy/Foto/Tabory putovni/1955 - Slovensko.tif",
+  "width": 1341,
+  "height": 2000,
+  "alpha": false
+ },
+ {
+  "id": "putovni/tabory-putovni-1955-slovensko-2",
+  "file": "putovni/tabory-putovni-1955-slovensko-2.jpg",
+  "category": "putovni",
+  "source": "Materialy/Foto/Tabory putovni/1955 - Slovensko (2).tif",
+  "width": 2000,
+  "height": 1705,
+  "alpha": false
+ },
+ {
+  "id": "putovni/tabory-putovni-1958-1",
+  "file": "putovni/tabory-putovni-1958-1.jpg",
+  "category": "putovni",
+  "source": "Materialy/Foto/Tabory putovni/1958-1.psd",
+  "width": 1533,
+  "height": 2000,
+  "alpha": false
+ },
+ {
+  "id": "putovni/tabory-putovni-1958-2",
+  "file": "putovni/tabory-putovni-1958-2.jpg",
+  "category": "putovni",
+  "source": "Materialy/Foto/Tabory putovni/1958-2.psd",
+  "width": 2000,
+  "height": 1306,
+  "alpha": false
+ },
+ {
+  "id": "putovni/tabory-putovni-1959-1",
+  "file": "putovni/tabory-putovni-1959-1.jpg",
+  "category": "putovni",
+  "source": "Materialy/Foto/Tabory putovni/1959-1.psd",
+  "width": 2000,
+  "height": 1436,
+  "alpha": false
+ },
+ {
+  "id": "putovni/tabory-putovni-1959-3",
+  "file": "putovni/tabory-putovni-1959-3.jpg",
+  "category": "putovni",
+  "source": "Materialy/Foto/Tabory putovni/1959-3.psd",
+  "width": 1887,
+  "height": 2000,
+  "alpha": false
+ },
+ {
+  "id": "putovni/tabory-putovni-1961-slovensko-072",
+  "file": "putovni/tabory-putovni-1961-slovensko-072.jpg",
+  "category": "putovni",
+  "source": "Materialy/Foto/Tabory putovni/1961_slovensko_072.tif",
+  "width": 2000,
+  "height": 1748,
+  "alpha": false
+ },
+ {
+  "id": "putovni/tabory-putovni-1961-slovensko-073",
+  "file": "putovni/tabory-putovni-1961-slovensko-073.jpg",
+  "category": "putovni",
+  "source": "Materialy/Foto/Tabory putovni/1961_slovensko_073.tif",
+  "width": 2000,
+  "height": 1478,
+  "alpha": false
+ },
+ {
+  "id": "putovni/tabory-putovni-1962-slovensko-074",
+  "file": "putovni/tabory-putovni-1962-slovensko-074.jpg",
+  "category": "putovni",
+  "source": "Materialy/Foto/Tabory putovni/1962_slovensko_074.tif",
+  "width": 1436,
+  "height": 2000,
+  "alpha": false
+ },
+ {
+  "id": "putovni/tabory-putovni-1962-slovensko-075",
+  "file": "putovni/tabory-putovni-1962-slovensko-075.jpg",
+  "category": "putovni",
+  "source": "Materialy/Foto/Tabory putovni/1962_slovensko_075.tif",
+  "width": 2000,
+  "height": 1377,
+  "alpha": false
+ },
+ {
+  "id": "putovni/tabory-putovni-1964-slovensko-076",
+  "file": "putovni/tabory-putovni-1964-slovensko-076.jpg",
+  "category": "putovni",
+  "source": "Materialy/Foto/Tabory putovni/1964_slovensko_076.tif",
+  "width": 2000,
+  "height": 1121,
+  "alpha": false
+ },
+ {
+  "id": "putovni/tabory-putovni-1964-slovensko-077",
+  "file": "putovni/tabory-putovni-1964-slovensko-077.jpg",
+  "category": "putovni",
+  "source": "Materialy/Foto/Tabory putovni/1964_slovensko_077.tif",
+  "width": 2000,
+  "height": 1420,
+  "alpha": false
+ },
+ {
+  "id": "putovni/tabory-putovni-1980-1",
+  "file": "putovni/tabory-putovni-1980-1.jpg",
+  "category": "putovni",
+  "source": "Materialy/Foto/Tabory putovni/1980-1.psd",
+  "width": 2000,
+  "height": 1376,
+  "alpha": false
+ },
+ {
+  "id": "putovni/tabory-putovni-1980-2",
+  "file": "putovni/tabory-putovni-1980-2.jpg",
+  "category": "putovni",
+  "source": "Materialy/Foto/Tabory putovni/1980-2.psd",
+  "width": 2000,
+  "height": 1409,
+  "alpha": false
+ },
+ {
+  "id": "putovni/tabory-putovni-1980-4",
+  "file": "putovni/tabory-putovni-1980-4.jpg",
+  "category": "putovni",
+  "source": "Materialy/Foto/Tabory putovni/1980-4.psd",
+  "width": 2000,
+  "height": 1401,
+  "alpha": false
+ },
+ {
+  "id": "tabory/1946-tabor-vse-1946-tabor",
+  "file": "tabory/1946-tabor-vse-1946-tabor.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/1946-tabor-vse/1946 – tábor.psd",
+  "width": 2000,
+  "height": 1219,
+  "alpha": false
+ },
+ {
+  "id": "tabory/1947-tabor-vse-1947-hrotovice2",
+  "file": "tabory/1947-tabor-vse-1947-hrotovice2.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/1947-tabor-vse/1947-hrotovice2.psd",
+  "width": 2000,
+  "height": 1392,
+  "alpha": false
+ },
+ {
+  "id": "tabory/1947-tabor-vse-1947-hrotovice3",
+  "file": "tabory/1947-tabor-vse-1947-hrotovice3.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/1947-tabor-vse/1947-hrotovice3.psd",
+  "width": 2000,
+  "height": 1308,
+  "alpha": false
+ },
+ {
+  "id": "tabory/1949-tabor-vse-image-198",
+  "file": "tabory/1949-tabor-vse-image-198.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/1949-tabor-vse/Image 198.psd",
+  "width": 1155,
+  "height": 2000,
+  "alpha": false
+ },
+ {
+  "id": "tabory/1950-tabor-vse-1950-na-bahniskach",
+  "file": "tabory/1950-tabor-vse-1950-na-bahniskach.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/1950-tabor-vse/1950 – Na bahniskach.psd",
+  "width": 2000,
+  "height": 1426,
+  "alpha": false
+ },
+ {
+  "id": "tabory/1954-tabor-vse-1954-pribylina1",
+  "file": "tabory/1954-tabor-vse-1954-pribylina1.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/1954-tabor-vse/1954 - Pribylina1.psd",
+  "width": 2000,
+  "height": 1362,
+  "alpha": false
+ },
+ {
+  "id": "tabory/1954-tabor-vse-1954-pribylina2",
+  "file": "tabory/1954-tabor-vse-1954-pribylina2.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/1954-tabor-vse/1954 - Pribylina2.psd",
+  "width": 2000,
+  "height": 1428,
+  "alpha": false
+ },
+ {
+  "id": "tabory/1954-tabor-vse-1954-pribylina3",
+  "file": "tabory/1954-tabor-vse-1954-pribylina3.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/1954-tabor-vse/1954 - Pribylina3.psd",
+  "width": 2000,
+  "height": 1428,
+  "alpha": false
+ },
+ {
+  "id": "tabory/1956-tabor-vse-1956-metuje",
+  "file": "tabory/1956-tabor-vse-1956-metuje.webp",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/1956-tabor-vse/1956 - Metuje.psd",
+  "width": 1250,
+  "height": 2000,
+  "alpha": true
+ },
+ {
+  "id": "tabory/1957-tabor-vse-1957-orava",
+  "file": "tabory/1957-tabor-vse-1957-orava.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/1957-tabor-vse/1957 - Orava.psd",
+  "width": 1434,
+  "height": 2000,
+  "alpha": false
+ },
+ {
+  "id": "tabory/1957-tabor-vse-1957-orava-10",
+  "file": "tabory/1957-tabor-vse-1957-orava-10.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/1957-tabor-vse/1957 - Orava (10).psd",
+  "width": 2000,
+  "height": 1442,
+  "alpha": false
+ },
+ {
+  "id": "tabory/1957-tabor-vse-1957-orava-6",
+  "file": "tabory/1957-tabor-vse-1957-orava-6.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/1957-tabor-vse/1957 - Orava (6).psd",
+  "width": 2000,
+  "height": 1431,
+  "alpha": false
+ },
+ {
+  "id": "tabory/1958-tabor-vse-1958-peklo",
+  "file": "tabory/1958-tabor-vse-1958-peklo.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/1958-tabor-vse/1958 - Peklo.psd",
+  "width": 2000,
+  "height": 1380,
+  "alpha": false
+ },
+ {
+  "id": "tabory/1958-tabor-vse-1958-peklo-5",
+  "file": "tabory/1958-tabor-vse-1958-peklo-5.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/1958-tabor-vse/1958 - Peklo (5).psd",
+  "width": 2000,
+  "height": 1388,
+  "alpha": false
+ },
+ {
+  "id": "tabory/1959-tabor-vse-1959-peklo-071",
+  "file": "tabory/1959-tabor-vse-1959-peklo-071.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/1959-tabor-vse/1959_peklo_071.psd",
+  "width": 1432,
+  "height": 2000,
+  "alpha": false
+ },
+ {
+  "id": "tabory/1968-tabor-vse-1968-svizel-081",
+  "file": "tabory/1968-tabor-vse-1968-svizel-081.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/1968-tabor-vse/1968_svizel_081.psd",
+  "width": 2000,
+  "height": 1459,
+  "alpha": false
+ },
+ {
+  "id": "tabory/1968-tabor-vse-1968-svizel-085",
+  "file": "tabory/1968-tabor-vse-1968-svizel-085.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/1968-tabor-vse/1968_svizel_085.psd",
+  "width": 2000,
+  "height": 1514,
+  "alpha": false
+ },
+ {
+  "id": "tabory/1971-tabor-vse-1971-nova-rise101",
+  "file": "tabory/1971-tabor-vse-1971-nova-rise101.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/1971-tabor-vse/1971 - nova rise101.psd",
+  "width": 1529,
+  "height": 2000,
+  "alpha": false
+ },
+ {
+  "id": "tabory/1980-tabor-vse-1980-n-mesto102",
+  "file": "tabory/1980-tabor-vse-1980-n-mesto102.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/1980-tabor-vse/1980 n mesto102.psd",
+  "width": 1881,
+  "height": 1288,
+  "alpha": false
+ },
+ {
+  "id": "tabory/1981-tabor-vse-1978-1",
+  "file": "tabory/1981-tabor-vse-1978-1.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/1981-tabor-vse/1978-1.psd",
+  "width": 2000,
+  "height": 1273,
+  "alpha": false
+ },
+ {
+  "id": "tabory/1981-tabor-vse-1981-landstejn104",
+  "file": "tabory/1981-tabor-vse-1981-landstejn104.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/1981-tabor-vse/1981 landstejn104.psd",
+  "width": 2000,
+  "height": 1397,
+  "alpha": false
+ },
+ {
+  "id": "tabory/1985-86-tabor-vse-image-193",
+  "file": "tabory/1985-86-tabor-vse-image-193.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/1985,86-tabor-vse/Image 193.psd",
+  "width": 1462,
+  "height": 2000,
+  "alpha": false
+ },
+ {
+  "id": "tabory/1985-86-tabor-vse-image-194",
+  "file": "tabory/1985-86-tabor-vse-image-194.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/1985,86-tabor-vse/Image 194.psd",
+  "width": 1399,
+  "height": 2000,
+  "alpha": false
+ },
+ {
+  "id": "tabory/1985-86-tabor-vse-image-195",
+  "file": "tabory/1985-86-tabor-vse-image-195.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/1985,86-tabor-vse/Image 195.psd",
+  "width": 2000,
+  "height": 1339,
+  "alpha": false
+ },
+ {
+  "id": "tabory/1985-86-tabor-vse-image-196",
+  "file": "tabory/1985-86-tabor-vse-image-196.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/1985,86-tabor-vse/Image 196.psd",
+  "width": 1369,
+  "height": 2000,
+  "alpha": false
+ },
+ {
+  "id": "tabory/1985-86-tabor-vse-image-197",
+  "file": "tabory/1985-86-tabor-vse-image-197.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/1985,86-tabor-vse/Image 197.psd",
+  "width": 2000,
+  "height": 1319,
+  "alpha": false
+ },
+ {
+  "id": "tabory/1990-tabor-vse-1990-1",
+  "file": "tabory/1990-tabor-vse-1990-1.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/1990-tabor-vse/1990_1.jpg",
+  "width": 2000,
+  "height": 1358,
+  "alpha": false
+ },
+ {
+  "id": "tabory/1990-tabor-vse-1990-2",
+  "file": "tabory/1990-tabor-vse-1990-2.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/1990-tabor-vse/1990_2.jpg",
+  "width": 2000,
+  "height": 1264,
+  "alpha": false
+ },
+ {
+  "id": "tabory/1990-tabor-vse-1990-5",
+  "file": "tabory/1990-tabor-vse-1990-5.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/1990-tabor-vse/1990_5.psd",
+  "width": 2000,
+  "height": 1335,
+  "alpha": false
+ },
+ {
+  "id": "tabory/1991-tabor-1991-2",
+  "file": "tabory/1991-tabor-1991-2.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/1991-tabor/1991_2.psd",
+  "width": 1403,
+  "height": 2000,
+  "alpha": false
+ },
+ {
+  "id": "tabory/1991-tabor-1991-3",
+  "file": "tabory/1991-tabor-1991-3.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/1991-tabor/1991_3.psd",
+  "width": 2000,
+  "height": 1323,
+  "alpha": false
+ },
+ {
+  "id": "tabory/1991-tabor-1991-sraz-pred-odjezdem-na-tabor",
+  "file": "tabory/1991-tabor-1991-sraz-pred-odjezdem-na-tabor.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/1991-tabor/1991_sraz-pred-odjezdem-na-tabor.psd",
+  "width": 2000,
+  "height": 1427,
+  "alpha": false
+ },
+ {
+  "id": "tabory/1992-tabor-image-133",
+  "file": "tabory/1992-tabor-image-133.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/1992-tabor/Image 133.psd",
+  "width": 1351,
+  "height": 2000,
+  "alpha": false
+ },
+ {
+  "id": "tabory/1992-tabor-image-136",
+  "file": "tabory/1992-tabor-image-136.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/1992-tabor/Image 136.psd",
+  "width": 2000,
+  "height": 1356,
+  "alpha": false
+ },
+ {
+  "id": "tabory/1992-tabor-image-137",
+  "file": "tabory/1992-tabor-image-137.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/1992-tabor/Image 137.psd",
+  "width": 2000,
+  "height": 1360,
+  "alpha": false
+ },
+ {
+  "id": "tabory/1994-tabor-image-141",
+  "file": "tabory/1994-tabor-image-141.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/1994-tabor/Image 141.psd",
+  "width": 2000,
+  "height": 1399,
+  "alpha": false
+ },
+ {
+  "id": "tabory/1995-tabor-budik-1995-tabor-1-2",
+  "file": "tabory/1995-tabor-budik-1995-tabor-1-2.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/1995-tabor-budik/1995-tabor-1-2.tif",
+  "width": 1013,
+  "height": 1460,
+  "alpha": false
+ },
+ {
+  "id": "tabory/1995-tabor-budik-1995-tabor-2-2",
+  "file": "tabory/1995-tabor-budik-1995-tabor-2-2.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/1995-tabor-budik/1995-tabor-2-2.tif",
+  "width": 1017,
+  "height": 1518,
+  "alpha": false
+ },
+ {
+  "id": "tabory/1996-tabor-budik-1996-budik-tradicne-spravuje-snuru-na-stozaru",
+  "file": "tabory/1996-tabor-budik-1996-budik-tradicne-spravuje-snuru-na-stozaru.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/1996-tabor-budik/1996-Budik-tradicne-spravuje-snuru-na-stozaru.psd",
+  "width": 1354,
+  "height": 2000,
+  "alpha": false
+ },
+ {
+  "id": "tabory/1996-tabor-budik-1996-tom-a-zabak-s-kytarou",
+  "file": "tabory/1996-tabor-budik-1996-tom-a-zabak-s-kytarou.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/1996-tabor-budik/1996-tom-a-zabak-s-kytarou.psd",
+  "width": 2000,
+  "height": 1361,
+  "alpha": false
+ },
+ {
+  "id": "tabory/1998-tabor-budik-10kdotobudespravovat",
+  "file": "tabory/1998-tabor-budik-10kdotobudespravovat.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/1998-tabor-budik/10KdoToBudeSpravovat.tif",
+  "width": 1499,
+  "height": 2000,
+  "alpha": false
+ },
+ {
+  "id": "tabory/1998-tabor-budik-1998-na-cvicisti",
+  "file": "tabory/1998-tabor-budik-1998-na-cvicisti.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/1998-tabor-budik/1998-na-cvicisti.psd",
+  "width": 2000,
+  "height": 1417,
+  "alpha": false
+ },
+ {
+  "id": "tabory/1998-tabor-budik-21sylvaskvelakucharka",
+  "file": "tabory/1998-tabor-budik-21sylvaskvelakucharka.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/1998-tabor-budik/21SylvaSkvelaKucharka.tif",
+  "width": 1451,
+  "height": 2000,
+  "alpha": false
+ },
+ {
+  "id": "tabory/1999-tabor-budik-1999-1-2",
+  "file": "tabory/1999-tabor-budik-1999-1-2.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/1999-tabor-budik/1999-1-2.tif",
+  "width": 1427,
+  "height": 1058,
+  "alpha": false
+ },
+ {
+  "id": "tabory/1999-tabor-budik-1999-2-2",
+  "file": "tabory/1999-tabor-budik-1999-2-2.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/1999-tabor-budik/1999-2-2.tif",
+  "width": 1422,
+  "height": 1042,
+  "alpha": false
+ },
+ {
+  "id": "tabory/1999-tabor-budik-1999-3-2",
+  "file": "tabory/1999-tabor-budik-1999-3-2.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/1999-tabor-budik/1999-3-2.tif",
+  "width": 1032,
+  "height": 1491,
+  "alpha": false
+ },
+ {
+  "id": "tabory/1999-tabor-budik-1999-ziskavani-zprav",
+  "file": "tabory/1999-tabor-budik-1999-ziskavani-zprav.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/1999-tabor-budik/1999-ziskavani-zprav.psd",
+  "width": 2000,
+  "height": 1400,
+  "alpha": false
+ },
+ {
+  "id": "tabory/2001-tabor-budik-04cododat",
+  "file": "tabory/2001-tabor-budik-04cododat.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/2001-tabor-budik/04CoDodat.tif",
+  "width": 989,
+  "height": 1324,
+  "alpha": false
+ },
+ {
+  "id": "tabory/2001-tabor-budik-56vedeni",
+  "file": "tabory/2001-tabor-budik-56vedeni.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/2001-tabor-budik/56Vedeni.jpg",
+  "width": 2000,
+  "height": 1396,
+  "alpha": false
+ },
+ {
+  "id": "tabory/2002-tabor-budik-11",
+  "file": "tabory/2002-tabor-budik-11.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/2002-tabor-budik/11.tif",
+  "width": 2000,
+  "height": 1151,
+  "alpha": false
+ },
+ {
+  "id": "tabory/2002-tabor-budik-13prisliobchodnici",
+  "file": "tabory/2002-tabor-budik-13prisliobchodnici.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/2002-tabor-budik/13PrisliObchodnici.jpg",
+  "width": 1818,
+  "height": 1228,
+  "alpha": false
+ },
+ {
+  "id": "tabory/2004-tabor-vse-f1000019",
+  "file": "tabory/2004-tabor-vse-f1000019.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/2004-tabor-vse/F1000019.tif",
+  "width": 1840,
+  "height": 1232,
+  "alpha": false
+ },
+ {
+  "id": "tabory/2005-tabor-vse-p1010334",
+  "file": "tabory/2005-tabor-vse-p1010334.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/2005-tabor-vse/P1010334.jpg",
+  "width": 1984,
+  "height": 1488,
+  "alpha": false
+ },
+ {
+  "id": "tabory/2006-tabor-budik-dsc-0083",
+  "file": "tabory/2006-tabor-budik-dsc-0083.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/2006-tabor-budik/DSC_0083.tif",
+  "width": 2000,
+  "height": 1330,
+  "alpha": false
+ },
+ {
+  "id": "tabory/2010-tabor-budik-2589",
+  "file": "tabory/2010-tabor-budik-2589.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/2010-tabor-budik/2589.tif",
+  "width": 2000,
+  "height": 1330,
+  "alpha": false
+ },
+ {
+  "id": "tabory/2010-tabor-budik-2591",
+  "file": "tabory/2010-tabor-budik-2591.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/2010-tabor-budik/2591.tif",
+  "width": 2000,
+  "height": 1468,
+  "alpha": false
+ },
+ {
+  "id": "tabory/2013-tabor-vse-img-0744-2",
+  "file": "tabory/2013-tabor-vse-img-0744-2.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/2013-tabor-vse/IMG_0744-2.jpg",
+  "width": 2000,
+  "height": 1500,
+  "alpha": false
+ },
+ {
+  "id": "tabory/2017-tabor-vse-img-2793-2",
+  "file": "tabory/2017-tabor-vse-img-2793-2.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/2017-tabor-vse/IMG_2793-2.jpg",
+  "width": 2000,
+  "height": 1333,
+  "alpha": false
+ },
+ {
+  "id": "tabory/2017-tabor-vse-img-2969-2",
+  "file": "tabory/2017-tabor-vse-img-2969-2.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/2017-tabor-vse/IMG_2969-2.jpg",
+  "width": 2000,
+  "height": 1333,
+  "alpha": false
+ },
+ {
+  "id": "tabory/2017-tabor-vse-img-3305-2",
+  "file": "tabory/2017-tabor-vse-img-3305-2.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/2017-tabor-vse/IMG_3305-2.jpg",
+  "width": 2000,
+  "height": 1333,
+  "alpha": false
+ },
+ {
+  "id": "tabory/2018-tabor-vse-137-2",
+  "file": "tabory/2018-tabor-vse-137-2.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/2018-tabor-vse/137-2.psd",
+  "width": 2000,
+  "height": 1333,
+  "alpha": false
+ },
+ {
+  "id": "tabory/2019-tabor-padik-154-tabor-2019",
+  "file": "tabory/2019-tabor-padik-154-tabor-2019.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/2019-tabor-padik/154_tabor-2019.psd",
+  "width": 1818,
+  "height": 1228,
+  "alpha": false
+ },
+ {
+  "id": "tabory/2019-tabor-padik-178-tabor-2019",
+  "file": "tabory/2019-tabor-padik-178-tabor-2019.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/2019-tabor-padik/178_tabor-2019.TIF",
+  "width": 1228,
+  "height": 1818,
+  "alpha": false
+ },
+ {
+  "id": "tabory/2019-tabor-padik-186-tabor-2019",
+  "file": "tabory/2019-tabor-padik-186-tabor-2019.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/2019-tabor-padik/186_tabor-2019.TIF",
+  "width": 1818,
+  "height": 1228,
+  "alpha": false
+ },
+ {
+  "id": "tabory/2019-tabor-padik-190-tabor-2019",
+  "file": "tabory/2019-tabor-padik-190-tabor-2019.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/2019-tabor-padik/190_tabor-2019.TIF",
+  "width": 1818,
+  "height": 1228,
+  "alpha": false
+ },
+ {
+  "id": "tabory/2020-tabor-mirek-img-5049",
+  "file": "tabory/2020-tabor-mirek-img-5049.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/2020-tabor-mirek/IMG_5049.psd",
+  "width": 2000,
+  "height": 1333,
+  "alpha": false
+ },
+ {
+  "id": "tabory/2020-tabor-mirek-img-5350",
+  "file": "tabory/2020-tabor-mirek-img-5350.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/2020-tabor-mirek/IMG_5350.JPG",
+  "width": 2000,
+  "height": 1333,
+  "alpha": false
+ },
+ {
+  "id": "tabory/dalsi-80-tabor-2019",
+  "file": "tabory/dalsi-80-tabor-2019.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Dalsi/80_tabor-2019.tif",
+  "width": 2000,
+  "height": 1339,
+  "alpha": false
+ },
+ {
+  "id": "tabory/edit-mg-2898",
+  "file": "tabory/edit-mg-2898.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/2021-tabor-padik/edit/_MG_2898.jpg",
+  "width": 2000,
+  "height": 1333,
+  "alpha": false
+ },
+ {
+  "id": "tabory/konec-dsc-0004",
+  "file": "tabory/konec-dsc-0004.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/2006-tabor-budik/konec/DSC_0004.tif",
+  "width": 2000,
+  "height": 1330,
+  "alpha": false
+ },
+ {
+  "id": "tabory/tabory-2017-07-16-02-36-15-1-2",
+  "file": "tabory/tabory-2017-07-16-02-36-15-1-2.jpg",
+  "category": "tabory",
+  "source": "Materialy/Foto/Tabory/2017-07-16 02.36.15 1-2.jpg",
+  "width": 1500,
+  "height": 2000,
+  "alpha": false
+ },
+ {
+  "id": "tradice/sekera-img-3252",
+  "file": "tradice/sekera-img-3252.jpg",
+  "category": "tradice",
+  "source": "Materialy/Ostatni/Tradice_artefakty/Sekera/IMG_3252.jpg",
+  "width": 2000,
+  "height": 1333,
+  "alpha": false
+ },
+ {
+  "id": "tradice/sekera-img-3415",
+  "file": "tradice/sekera-img-3415.jpg",
+  "category": "tradice",
+  "source": "Materialy/Ostatni/Tradice_artefakty/Sekera/IMG_3415.jpg",
+  "width": 1333,
+  "height": 2000,
+  "alpha": false
+ },
+ {
+  "id": "tradice/vlajka-2570",
+  "file": "tradice/vlajka-2570.jpg",
+  "category": "tradice",
+  "source": "Materialy/Ostatni/Tradice_artefakty/Vlajka/2570.psd",
+  "width": 1952,
+  "height": 1724,
+  "alpha": false
+ },
+ {
+  "id": "tradice/vlajka-2574",
+  "file": "tradice/vlajka-2574.jpg",
+  "category": "tradice",
+  "source": "Materialy/Ostatni/Tradice_artefakty/Vlajka/2574.psd",
+  "width": 2000,
+  "height": 1443,
+  "alpha": false
+ },
+ {
+  "id": "tradice/vlajka-mg-3133",
+  "file": "tradice/vlajka-mg-3133.webp",
+  "category": "tradice",
+  "source": "Materialy/Ostatni/Tradice_artefakty/Vlajka/_MG_3133.psd",
+  "width": 2000,
+  "height": 1434,
+  "alpha": true
+ },
+ {
+  "id": "tradice/vlajka-mg-3138",
+  "file": "tradice/vlajka-mg-3138.webp",
+  "category": "tradice",
+  "source": "Materialy/Ostatni/Tradice_artefakty/Vlajka/_MG_3138.psd",
+  "width": 2000,
+  "height": 1487,
+  "alpha": true
+ },
+ {
+  "id": "tradice/vlajka-vlajka106",
+  "file": "tradice/vlajka-vlajka106.jpg",
+  "category": "tradice",
+  "source": "Materialy/Ostatni/Tradice_artefakty/Vlajka/vlajka106.psd",
+  "width": 1511,
+  "height": 1522,
+  "alpha": false
+ },
+ {
+  "id": "tradice/vlajka-vlajka107",
+  "file": "tradice/vlajka-vlajka107.jpg",
+  "category": "tradice",
+  "source": "Materialy/Ostatni/Tradice_artefakty/Vlajka/vlajka107.psd",
+  "width": 1506,
+  "height": 1555,
+  "alpha": false
+ },
+ {
+  "id": "vedeni/predavani-oddilu-43",
+  "file": "vedeni/predavani-oddilu-43.jpg",
+  "category": "vedeni",
+  "source": "Materialy/Foto/Predavani oddilu/43.tif",
+  "width": 2000,
+  "height": 1333,
+  "alpha": false
+ },
+ {
+  "id": "vedeni/predavani-oddilu-b1c9f49f-a6a6-41f4-a19f-2ecf52268b2a",
+  "file": "vedeni/predavani-oddilu-b1c9f49f-a6a6-41f4-a19f-2ecf52268b2a.jpg",
+  "category": "vedeni",
+  "source": "Materialy/Foto/Predavani oddilu/B1C9F49F-A6A6-41F4-A19F-2ECF52268B2A.jpg",
+  "width": 1333,
+  "height": 2000,
+  "alpha": false
+ },
+ {
+  "id": "vedeni/predavani-oddilu-dubinek",
+  "file": "vedeni/predavani-oddilu-dubinek.jpg",
+  "category": "vedeni",
+  "source": "Materialy/Foto/Predavani oddilu/Dubinek.psd",
+  "width": 2000,
+  "height": 1333,
+  "alpha": false
+ },
+ {
+  "id": "vedeni/predavani-oddilu-image-013",
+  "file": "vedeni/predavani-oddilu-image-013.jpg",
+  "category": "vedeni",
+  "source": "Materialy/Foto/Predavani oddilu/Image 013.tif",
+  "width": 1385,
+  "height": 2000,
+  "alpha": false
+ },
+ {
+  "id": "vedeni/predavani-oddilu-image-200",
+  "file": "vedeni/predavani-oddilu-image-200.jpg",
+  "category": "vedeni",
+  "source": "Materialy/Foto/Predavani oddilu/Image 200.psd",
+  "width": 2000,
+  "height": 1345,
+  "alpha": false
+ },
+ {
+  "id": "vedeni/predavani-oddilu-image-203",
+  "file": "vedeni/predavani-oddilu-image-203.jpg",
+  "category": "vedeni",
+  "source": "Materialy/Foto/Predavani oddilu/Image 203.psd",
+  "width": 2000,
+  "height": 1387,
+  "alpha": false
+ },
+ {
+  "id": "web2021-books/1",
+  "file": "web2021-books/1.webp",
+  "category": "web2021-books",
+  "source": "App/public/images/books/1.png",
+  "width": 300,
+  "height": 420,
+  "alpha": true
+ },
+ {
+  "id": "web2021-books/10",
+  "file": "web2021-books/10.webp",
+  "category": "web2021-books",
+  "source": "App/public/images/books/10.png",
+  "width": 300,
+  "height": 420,
+  "alpha": true
+ },
+ {
+  "id": "web2021-books/11",
+  "file": "web2021-books/11.webp",
+  "category": "web2021-books",
+  "source": "App/public/images/books/11.png",
+  "width": 300,
+  "height": 420,
+  "alpha": true
+ },
+ {
+  "id": "web2021-books/12",
+  "file": "web2021-books/12.webp",
+  "category": "web2021-books",
+  "source": "App/public/images/books/12.png",
+  "width": 300,
+  "height": 420,
+  "alpha": true
+ },
+ {
+  "id": "web2021-books/13",
+  "file": "web2021-books/13.webp",
+  "category": "web2021-books",
+  "source": "App/public/images/books/13.png",
+  "width": 300,
+  "height": 420,
+  "alpha": true
+ },
+ {
+  "id": "web2021-books/14",
+  "file": "web2021-books/14.webp",
+  "category": "web2021-books",
+  "source": "App/public/images/books/14.png",
+  "width": 300,
+  "height": 420,
+  "alpha": true
+ },
+ {
+  "id": "web2021-books/15",
+  "file": "web2021-books/15.webp",
+  "category": "web2021-books",
+  "source": "App/public/images/books/15.png",
+  "width": 300,
+  "height": 420,
+  "alpha": true
+ },
+ {
+  "id": "web2021-books/2",
+  "file": "web2021-books/2.webp",
+  "category": "web2021-books",
+  "source": "App/public/images/books/2.png",
+  "width": 300,
+  "height": 420,
+  "alpha": true
+ },
+ {
+  "id": "web2021-books/3",
+  "file": "web2021-books/3.webp",
+  "category": "web2021-books",
+  "source": "App/public/images/books/3.png",
+  "width": 300,
+  "height": 420,
+  "alpha": true
+ },
+ {
+  "id": "web2021-books/4",
+  "file": "web2021-books/4.webp",
+  "category": "web2021-books",
+  "source": "App/public/images/books/4.png",
+  "width": 300,
+  "height": 420,
+  "alpha": true
+ },
+ {
+  "id": "web2021-books/5",
+  "file": "web2021-books/5.webp",
+  "category": "web2021-books",
+  "source": "App/public/images/books/5.png",
+  "width": 300,
+  "height": 420,
+  "alpha": true
+ },
+ {
+  "id": "web2021-books/6",
+  "file": "web2021-books/6.webp",
+  "category": "web2021-books",
+  "source": "App/public/images/books/6.png",
+  "width": 300,
+  "height": 420,
+  "alpha": true
+ },
+ {
+  "id": "web2021-books/7",
+  "file": "web2021-books/7.webp",
+  "category": "web2021-books",
+  "source": "App/public/images/books/7.png",
+  "width": 300,
+  "height": 420,
+  "alpha": true
+ },
+ {
+  "id": "web2021-books/8",
+  "file": "web2021-books/8.webp",
+  "category": "web2021-books",
+  "source": "App/public/images/books/8.png",
+  "width": 300,
+  "height": 420,
+  "alpha": true
+ },
+ {
+  "id": "web2021-books/9",
+  "file": "web2021-books/9.webp",
+  "category": "web2021-books",
+  "source": "App/public/images/books/9.png",
+  "width": 300,
+  "height": 420,
+  "alpha": true
+ },
+ {
+  "id": "web2021-preview/1945-0",
+  "file": "web2021-preview/1945-0.jpg",
+  "category": "web2021-preview",
+  "source": "App/public/images/preview/1945-0.jpg",
+  "width": 600,
+  "height": 620,
+  "alpha": false
+ },
+ {
+  "id": "web2021-preview/1946-0",
+  "file": "web2021-preview/1946-0.jpg",
+  "category": "web2021-preview",
+  "source": "App/public/images/preview/1946-0.jpg",
+  "width": 600,
+  "height": 426,
+  "alpha": false
+ },
+ {
+  "id": "web2021-preview/1946-1",
+  "file": "web2021-preview/1946-1.jpg",
+  "category": "web2021-preview",
+  "source": "App/public/images/preview/1946-1.jpg",
+  "width": 600,
+  "height": 366,
+  "alpha": false
+ },
+ {
+  "id": "web2021-preview/1947-0",
+  "file": "web2021-preview/1947-0.jpg",
+  "category": "web2021-preview",
+  "source": "App/public/images/preview/1947-0.jpg",
+  "width": 600,
+  "height": 374,
+  "alpha": false
+ },
+ {
+  "id": "web2021-preview/1947-1",
+  "file": "web2021-preview/1947-1.jpg",
+  "category": "web2021-preview",
+  "source": "App/public/images/preview/1947-1.jpg",
+  "width": 595,
+  "height": 350,
+  "alpha": false
+ },
+ {
+  "id": "web2021-preview/1947-2",
+  "file": "web2021-preview/1947-2.jpg",
+  "category": "web2021-preview",
+  "source": "App/public/images/preview/1947-2.jpg",
+  "width": 600,
+  "height": 386,
+  "alpha": false
+ },
+ {
+  "id": "web2021-preview/1949-0",
+  "file": "web2021-preview/1949-0.jpg",
+  "category": "web2021-preview",
+  "source": "App/public/images/preview/1949-0.jpg",
+  "width": 600,
+  "height": 662,
+  "alpha": false
+ },
+ {
+  "id": "web2021-preview/1950-0",
+  "file": "web2021-preview/1950-0.jpg",
+  "category": "web2021-preview",
+  "source": "App/public/images/preview/1950-0.jpg",
+  "width": 600,
+  "height": 405,
+  "alpha": false
+ },
+ {
+  "id": "web2021-preview/1951-0",
+  "file": "web2021-preview/1951-0.jpg",
+  "category": "web2021-preview",
+  "source": "App/public/images/preview/1951-0.jpg",
+  "width": 600,
+  "height": 392,
+  "alpha": false
+ },
+ {
+  "id": "web2021-preview/1952-0",
+  "file": "web2021-preview/1952-0.jpg",
+  "category": "web2021-preview",
+  "source": "App/public/images/preview/1952-0.jpg",
+  "width": 600,
+  "height": 851,
+  "alpha": false
+ },
+ {
+  "id": "web2021-preview/1953-0",
+  "file": "web2021-preview/1953-0.jpg",
+  "category": "web2021-preview",
+  "source": "App/public/images/preview/1953-0.jpg",
+  "width": 600,
+  "height": 405,
+  "alpha": false
+ },
+ {
+  "id": "web2021-preview/1954-0",
+  "file": "web2021-preview/1954-0.jpg",
+  "category": "web2021-preview",
+  "source": "App/public/images/preview/1954-0.jpg",
+  "width": 600,
+  "height": 428,
+  "alpha": false
+ },
+ {
+  "id": "web2021-preview/1955-0",
+  "file": "web2021-preview/1955-0.jpg",
+  "category": "web2021-preview",
+  "source": "App/public/images/preview/1955-0.jpg",
+  "width": 600,
+  "height": 511,
+  "alpha": false
+ },
+ {
+  "id": "web2021-preview/1956-0",
+  "file": "web2021-preview/1956-0.jpg",
+  "category": "web2021-preview",
+  "source": "App/public/images/preview/1956-0.jpg",
+  "width": 600,
+  "height": 354,
+  "alpha": false
+ },
+ {
+  "id": "web2021-preview/1957-0",
+  "file": "web2021-preview/1957-0.jpg",
+  "category": "web2021-preview",
+  "source": "App/public/images/preview/1957-0.jpg",
+  "width": 600,
+  "height": 837,
+  "alpha": false
+ },
+ {
+  "id": "web2021-preview/1958-0",
+  "file": "web2021-preview/1958-0.jpg",
+  "category": "web2021-preview",
+  "source": "App/public/images/preview/1958-0.jpg",
+  "width": 600,
+  "height": 397,
+  "alpha": false
+ },
+ {
+  "id": "web2021-preview/1958-1",
+  "file": "web2021-preview/1958-1.jpg",
+  "category": "web2021-preview",
+  "source": "App/public/images/preview/1958-1.jpg",
+  "width": 1000,
+  "height": 649,
+  "alpha": false
+ },
+ {
+  "id": "web2021-preview/1958-2",
+  "file": "web2021-preview/1958-2.jpg",
+  "category": "web2021-preview",
+  "source": "App/public/images/preview/1958-2.jpg",
+  "width": 600,
+  "height": 783,
+  "alpha": false
+ },
+ {
+  "id": "web2021-preview/1959-0",
+  "file": "web2021-preview/1959-0.jpg",
+  "category": "web2021-preview",
+  "source": "App/public/images/preview/1959-0.jpg",
+  "width": 600,
+  "height": 643,
+  "alpha": false
+ },
+ {
+  "id": "web2021-preview/1961-0",
+  "file": "web2021-preview/1961-0.jpg",
+  "category": "web2021-preview",
+  "source": "App/public/images/preview/1961-0.jpg",
+  "width": 600,
+  "height": 443,
+  "alpha": false
+ },
+ {
+  "id": "web2021-preview/1962-0",
+  "file": "web2021-preview/1962-0.jpg",
+  "category": "web2021-preview",
+  "source": "App/public/images/preview/1962-0.jpg",
+  "width": 600,
+  "height": 360,
+  "alpha": false
+ },
+ {
+  "id": "web2021-preview/1962-1",
+  "file": "web2021-preview/1962-1.jpg",
+  "category": "web2021-preview",
+  "source": "App/public/images/preview/1962-1.jpg",
+  "width": 600,
+  "height": 413,
+  "alpha": false
+ },
+ {
+  "id": "web2021-preview/1964-0",
+  "file": "web2021-preview/1964-0.jpg",
+  "category": "web2021-preview",
+  "source": "App/public/images/preview/1964-0.jpg",
+  "width": 600,
+  "height": 426,
+  "alpha": false
+ },
+ {
+  "id": "web2021-preview/1968-0",
+  "file": "web2021-preview/1968-0.jpg",
+  "category": "web2021-preview",
+  "source": "App/public/images/preview/1968-0.jpg",
+  "width": 600,
+  "height": 880,
+  "alpha": false
+ },
+ {
+  "id": "web2021-preview/1968-1",
+  "file": "web2021-preview/1968-1.jpg",
+  "category": "web2021-preview",
+  "source": "App/public/images/preview/1968-1.jpg",
+  "width": 600,
+  "height": 454,
+  "alpha": false
+ },
+ {
+  "id": "web2021-preview/1971-0",
+  "file": "web2021-preview/1971-0.jpg",
+  "category": "web2021-preview",
+  "source": "App/public/images/preview/1971-0.jpg",
+  "width": 600,
+  "height": 785,
+  "alpha": false
+ },
+ {
+  "id": "web2021-preview/1977-0",
+  "file": "web2021-preview/1977-0.jpg",
+  "category": "web2021-preview",
+  "source": "App/public/images/preview/1977-0.jpg",
+  "width": 600,
+  "height": 419,
+  "alpha": false
+ },
+ {
+  "id": "web2021-preview/1980-0",
+  "file": "web2021-preview/1980-0.jpg",
+  "category": "web2021-preview",
+  "source": "App/public/images/preview/1980-0.jpg",
+  "width": 600,
+  "height": 421,
+  "alpha": false
+ },
+ {
+  "id": "web2021-preview/1985-0",
+  "file": "web2021-preview/1985-0.jpg",
+  "category": "web2021-preview",
+  "source": "App/public/images/preview/1985-0.jpg",
+  "width": 600,
+  "height": 402,
+  "alpha": false
+ },
+ {
+  "id": "web2021-preview/1989-0",
+  "file": "web2021-preview/1989-0.jpg",
+  "category": "web2021-preview",
+  "source": "App/public/images/preview/1989-0.jpg",
+  "width": 600,
+  "height": 571,
+  "alpha": false
+ },
+ {
+  "id": "web2021-preview/1990-0",
+  "file": "web2021-preview/1990-0.jpg",
+  "category": "web2021-preview",
+  "source": "App/public/images/preview/1990-0.jpg",
+  "width": 600,
+  "height": 404,
+  "alpha": false
+ },
+ {
+  "id": "web2021-preview/1990-1",
+  "file": "web2021-preview/1990-1.jpg",
+  "category": "web2021-preview",
+  "source": "App/public/images/preview/1990-1.jpg",
+  "width": 600,
+  "height": 408,
+  "alpha": false
+ },
+ {
+  "id": "web2021-preview/1991-0",
+  "file": "web2021-preview/1991-0.jpg",
+  "category": "web2021-preview",
+  "source": "App/public/images/preview/1991-0.jpg",
+  "width": 600,
+  "height": 428,
+  "alpha": false
+ },
+ {
+  "id": "web2021-preview/1992-0",
+  "file": "web2021-preview/1992-0.jpg",
+  "category": "web2021-preview",
+  "source": "App/public/images/preview/1992-0.jpg",
+  "width": 600,
+  "height": 407,
+  "alpha": false
+ },
+ {
+  "id": "web2021-preview/1994-0",
+  "file": "web2021-preview/1994-0.jpg",
+  "category": "web2021-preview",
+  "source": "App/public/images/preview/1994-0.jpg",
+  "width": 600,
+  "height": 438,
+  "alpha": false
+ },
+ {
+  "id": "web2021-preview/1996-0",
+  "file": "web2021-preview/1996-0.jpg",
+  "category": "web2021-preview",
+  "source": "App/public/images/preview/1996-0.jpg",
+  "width": 600,
+  "height": 866,
+  "alpha": false
+ },
+ {
+  "id": "web2021-preview/2001-0",
+  "file": "web2021-preview/2001-0.jpg",
+  "category": "web2021-preview",
+  "source": "App/public/images/preview/2001-0.jpg",
+  "width": 600,
+  "height": 419,
+  "alpha": false
+ },
+ {
+  "id": "web2021-preview/2005-0",
+  "file": "web2021-preview/2005-0.jpg",
+  "category": "web2021-preview",
+  "source": "App/public/images/preview/2005-0.jpg",
+  "width": 600,
+  "height": 534,
+  "alpha": false
+ },
+ {
+  "id": "web2021-preview/2008-0",
+  "file": "web2021-preview/2008-0.jpg",
+  "category": "web2021-preview",
+  "source": "App/public/images/preview/2008-0.jpg",
+  "width": 600,
+  "height": 399,
+  "alpha": false
+ },
+ {
+  "id": "web2021-preview/2011-0",
+  "file": "web2021-preview/2011-0.jpg",
+  "category": "web2021-preview",
+  "source": "App/public/images/preview/2011-0.jpg",
+  "width": 600,
+  "height": 800,
+  "alpha": false
+ },
+ {
+  "id": "web2021-preview/2011-1",
+  "file": "web2021-preview/2011-1.jpg",
+  "category": "web2021-preview",
+  "source": "App/public/images/preview/2011-1.jpg",
+  "width": 600,
+  "height": 400,
+  "alpha": false
+ },
+ {
+  "id": "web2021-preview/2015-0",
+  "file": "web2021-preview/2015-0.jpg",
+  "category": "web2021-preview",
+  "source": "App/public/images/preview/2015-0.jpg",
+  "width": 600,
+  "height": 400,
+  "alpha": false
+ },
+ {
+  "id": "web2021-preview/2019-0",
+  "file": "web2021-preview/2019-0.jpg",
+  "category": "web2021-preview",
+  "source": "App/public/images/preview/2019-0.jpg",
+  "width": 600,
+  "height": 444,
+  "alpha": false
+ },
+ {
+  "id": "web2021-preview/2020-0",
+  "file": "web2021-preview/2020-0.jpg",
+  "category": "web2021-preview",
+  "source": "App/public/images/preview/2020-0.jpg",
+  "width": 600,
+  "height": 400,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/h-1945-0",
+  "file": "web2021-timeline/h-1945-0.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/h-1945-0.jpg",
+  "width": 1000,
+  "height": 710,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/h-1945-1",
+  "file": "web2021-timeline/h-1945-1.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/h-1945-1.jpg",
+  "width": 1000,
+  "height": 1007,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/h-1945-2",
+  "file": "web2021-timeline/h-1945-2.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/h-1945-2.jpg",
+  "width": 1000,
+  "height": 1033,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/h-1947-0",
+  "file": "web2021-timeline/h-1947-0.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/h-1947-0.jpg",
+  "width": 1000,
+  "height": 623,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/h-1947-1",
+  "file": "web2021-timeline/h-1947-1.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/h-1947-1.jpg",
+  "width": 1000,
+  "height": 626,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/h-1958-0",
+  "file": "web2021-timeline/h-1958-0.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/h-1958-0.jpg",
+  "width": 1000,
+  "height": 600,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/h-1958-1",
+  "file": "web2021-timeline/h-1958-1.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/h-1958-1.jpg",
+  "width": 1000,
+  "height": 567,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/h-1968-0",
+  "file": "web2021-timeline/h-1968-0.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/h-1968-0.jpg",
+  "width": 1000,
+  "height": 1467,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/h-1968-1",
+  "file": "web2021-timeline/h-1968-1.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/h-1968-1.jpg",
+  "width": 1000,
+  "height": 1456,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/h-1989-0",
+  "file": "web2021-timeline/h-1989-0.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/h-1989-0.jpg",
+  "width": 1000,
+  "height": 467,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/h-1989-1",
+  "file": "web2021-timeline/h-1989-1.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/h-1989-1.jpg",
+  "width": 1000,
+  "height": 878,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/h-1989-2",
+  "file": "web2021-timeline/h-1989-2.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/h-1989-2.jpg",
+  "width": 1000,
+  "height": 952,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/p-1947-0",
+  "file": "web2021-timeline/p-1947-0.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/p-1947-0.jpg",
+  "width": 1000,
+  "height": 644,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/p-1947-1",
+  "file": "web2021-timeline/p-1947-1.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/p-1947-1.jpg",
+  "width": 1000,
+  "height": 634,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/p-1947-2",
+  "file": "web2021-timeline/p-1947-2.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/p-1947-2.jpg",
+  "width": 1000,
+  "height": 645,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/p-1947-3",
+  "file": "web2021-timeline/p-1947-3.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/p-1947-3.jpg",
+  "width": 1000,
+  "height": 623,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/p-1947-4",
+  "file": "web2021-timeline/p-1947-4.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/p-1947-4.jpg",
+  "width": 1000,
+  "height": 633,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/p-1951-0",
+  "file": "web2021-timeline/p-1951-0.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/p-1951-0.jpg",
+  "width": 1000,
+  "height": 653,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/p-1951-1",
+  "file": "web2021-timeline/p-1951-1.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/p-1951-1.jpg",
+  "width": 1000,
+  "height": 677,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/p-1951-2",
+  "file": "web2021-timeline/p-1951-2.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/p-1951-2.jpg",
+  "width": 1000,
+  "height": 699,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/p-1951-3",
+  "file": "web2021-timeline/p-1951-3.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/p-1951-3.jpg",
+  "width": 1000,
+  "height": 712,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/p-1952-0",
+  "file": "web2021-timeline/p-1952-0.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/p-1952-0.jpg",
+  "width": 1000,
+  "height": 667,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/p-1952-1",
+  "file": "web2021-timeline/p-1952-1.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/p-1952-1.jpg",
+  "width": 1000,
+  "height": 1419,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/p-1953-0",
+  "file": "web2021-timeline/p-1953-0.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/p-1953-0.jpg",
+  "width": 1000,
+  "height": 674,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/p-1953-1",
+  "file": "web2021-timeline/p-1953-1.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/p-1953-1.jpg",
+  "width": 1000,
+  "height": 1360,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/p-1953-2",
+  "file": "web2021-timeline/p-1953-2.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/p-1953-2.jpg",
+  "width": 1000,
+  "height": 677,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/p-1955-0",
+  "file": "web2021-timeline/p-1955-0.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/p-1955-0.jpg",
+  "width": 1000,
+  "height": 852,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/p-1955-1",
+  "file": "web2021-timeline/p-1955-1.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/p-1955-1.jpg",
+  "width": 1000,
+  "height": 1491,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/p-1958-0",
+  "file": "web2021-timeline/p-1958-0.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/p-1958-0.jpg",
+  "width": 1000,
+  "height": 1304,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/p-1958-1",
+  "file": "web2021-timeline/p-1958-1.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/p-1958-1.jpg",
+  "width": 1000,
+  "height": 653,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/p-1958-2",
+  "file": "web2021-timeline/p-1958-2.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/p-1958-2.jpg",
+  "width": 1000,
+  "height": 705,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/p-1958-3",
+  "file": "web2021-timeline/p-1958-3.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/p-1958-3.jpg",
+  "width": 1000,
+  "height": 701,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/p-1959-0",
+  "file": "web2021-timeline/p-1959-0.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/p-1959-0.jpg",
+  "width": 1000,
+  "height": 718,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/p-1959-1",
+  "file": "web2021-timeline/p-1959-1.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/p-1959-1.jpg",
+  "width": 1000,
+  "height": 745,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/p-1959-2",
+  "file": "web2021-timeline/p-1959-2.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/p-1959-2.jpg",
+  "width": 1000,
+  "height": 1060,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/p-1959-3",
+  "file": "web2021-timeline/p-1959-3.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/p-1959-3.jpg",
+  "width": 1000,
+  "height": 1072,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/p-1961-0",
+  "file": "web2021-timeline/p-1961-0.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/p-1961-0.jpg",
+  "width": 1000,
+  "height": 874,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/p-1961-1",
+  "file": "web2021-timeline/p-1961-1.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/p-1961-1.jpg",
+  "width": 1000,
+  "height": 739,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/p-1962-0",
+  "file": "web2021-timeline/p-1962-0.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/p-1962-0.jpg",
+  "width": 1000,
+  "height": 1393,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/p-1962-1",
+  "file": "web2021-timeline/p-1962-1.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/p-1962-1.jpg",
+  "width": 1000,
+  "height": 689,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/p-1964-0",
+  "file": "web2021-timeline/p-1964-0.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/p-1964-0.jpg",
+  "width": 1000,
+  "height": 561,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/p-1964-1",
+  "file": "web2021-timeline/p-1964-1.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/p-1964-1.jpg",
+  "width": 1000,
+  "height": 710,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/p-1980-0",
+  "file": "web2021-timeline/p-1980-0.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/p-1980-0.jpg",
+  "width": 1000,
+  "height": 688,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/p-1980-1",
+  "file": "web2021-timeline/p-1980-1.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/p-1980-1.jpg",
+  "width": 1000,
+  "height": 704,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/p-1980-2",
+  "file": "web2021-timeline/p-1980-2.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/p-1980-2.jpg",
+  "width": 1000,
+  "height": 704,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/p-1980-3",
+  "file": "web2021-timeline/p-1980-3.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/p-1980-3.jpg",
+  "width": 1000,
+  "height": 701,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/t-1946-0",
+  "file": "web2021-timeline/t-1946-0.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/t-1946-0.jpg",
+  "width": 1000,
+  "height": 610,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/t-1947-0",
+  "file": "web2021-timeline/t-1947-0.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/t-1947-0.jpg",
+  "width": 1000,
+  "height": 696,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/t-1947-1",
+  "file": "web2021-timeline/t-1947-1.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/t-1947-1.jpg",
+  "width": 1000,
+  "height": 654,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/t-1949-0",
+  "file": "web2021-timeline/t-1949-0.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/t-1949-0.jpg",
+  "width": 1000,
+  "height": 1488,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/t-1950-0",
+  "file": "web2021-timeline/t-1950-0.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/t-1950-0.jpg",
+  "width": 1000,
+  "height": 713,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/t-1954-0",
+  "file": "web2021-timeline/t-1954-0.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/t-1954-0.jpg",
+  "width": 1000,
+  "height": 681,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/t-1954-1",
+  "file": "web2021-timeline/t-1954-1.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/t-1954-1.jpg",
+  "width": 1000,
+  "height": 714,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/t-1954-2",
+  "file": "web2021-timeline/t-1954-2.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/t-1954-2.jpg",
+  "width": 1000,
+  "height": 714,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/t-1956-0",
+  "file": "web2021-timeline/t-1956-0.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/t-1956-0.jpg",
+  "width": 1000,
+  "height": 590,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/t-1956-1",
+  "file": "web2021-timeline/t-1956-1.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/t-1956-1.jpg",
+  "width": 1000,
+  "height": 1600,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/t-1957-0",
+  "file": "web2021-timeline/t-1957-0.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/t-1957-0.jpg",
+  "width": 1000,
+  "height": 716,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/t-1957-1",
+  "file": "web2021-timeline/t-1957-1.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/t-1957-1.jpg",
+  "width": 1000,
+  "height": 713,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/t-1957-2",
+  "file": "web2021-timeline/t-1957-2.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/t-1957-2.jpg",
+  "width": 1000,
+  "height": 721,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/t-1957-3",
+  "file": "web2021-timeline/t-1957-3.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/t-1957-3.jpg",
+  "width": 1000,
+  "height": 1395,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/t-1958-0",
+  "file": "web2021-timeline/t-1958-0.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/t-1958-0.jpg",
+  "width": 1000,
+  "height": 1291,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/t-1958-1",
+  "file": "web2021-timeline/t-1958-1.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/t-1958-1.jpg",
+  "width": 1000,
+  "height": 694,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/t-1958-2",
+  "file": "web2021-timeline/t-1958-2.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/t-1958-2.jpg",
+  "width": 1000,
+  "height": 1397,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/t-1958-3",
+  "file": "web2021-timeline/t-1958-3.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/t-1958-3.jpg",
+  "width": 1000,
+  "height": 690,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/t-1968-0",
+  "file": "web2021-timeline/t-1968-0.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/t-1968-0.jpg",
+  "width": 1000,
+  "height": 729,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/t-1968-1",
+  "file": "web2021-timeline/t-1968-1.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/t-1968-1.jpg",
+  "width": 1000,
+  "height": 757,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/t-1968-2",
+  "file": "web2021-timeline/t-1968-2.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/t-1968-2.jpg",
+  "width": 1000,
+  "height": 1519,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/t-1971-0",
+  "file": "web2021-timeline/t-1971-0.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/t-1971-0.jpg",
+  "width": 1000,
+  "height": 1308,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/t-1977-0",
+  "file": "web2021-timeline/t-1977-0.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/t-1977-0.jpg",
+  "width": 1000,
+  "height": 699,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/t-1977-1",
+  "file": "web2021-timeline/t-1977-1.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/t-1977-1.jpg",
+  "width": 1000,
+  "height": 649,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/t-1985-0",
+  "file": "web2021-timeline/t-1985-0.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/t-1985-0.jpg",
+  "width": 1000,
+  "height": 1368,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/t-1985-1",
+  "file": "web2021-timeline/t-1985-1.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/t-1985-1.jpg",
+  "width": 1000,
+  "height": 1430,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/t-1985-2",
+  "file": "web2021-timeline/t-1985-2.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/t-1985-2.jpg",
+  "width": 1000,
+  "height": 660,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/t-1985-3",
+  "file": "web2021-timeline/t-1985-3.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/t-1985-3.jpg",
+  "width": 1000,
+  "height": 1461,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/t-1985-4",
+  "file": "web2021-timeline/t-1985-4.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/t-1985-4.jpg",
+  "width": 1000,
+  "height": 670,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/t-1990-0",
+  "file": "web2021-timeline/t-1990-0.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/t-1990-0.jpg",
+  "width": 1000,
+  "height": 632,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/t-1990-1",
+  "file": "web2021-timeline/t-1990-1.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/t-1990-1.jpg",
+  "width": 1000,
+  "height": 679,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/t-1990-2",
+  "file": "web2021-timeline/t-1990-2.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/t-1990-2.jpg",
+  "width": 1000,
+  "height": 668,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/t-1991-0",
+  "file": "web2021-timeline/t-1991-0.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/t-1991-0.jpg",
+  "width": 1000,
+  "height": 626,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/t-1991-1",
+  "file": "web2021-timeline/t-1991-1.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/t-1991-1.jpg",
+  "width": 1000,
+  "height": 642,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/t-1991-2",
+  "file": "web2021-timeline/t-1991-2.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/t-1991-2.jpg",
+  "width": 1000,
+  "height": 661,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/t-1991-3",
+  "file": "web2021-timeline/t-1991-3.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/t-1991-3.jpg",
+  "width": 1000,
+  "height": 1426,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/t-1991-4",
+  "file": "web2021-timeline/t-1991-4.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/t-1991-4.jpg",
+  "width": 1000,
+  "height": 714,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/t-1992-0",
+  "file": "web2021-timeline/t-1992-0.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/t-1992-0.jpg",
+  "width": 1000,
+  "height": 680,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/t-1992-1",
+  "file": "web2021-timeline/t-1992-1.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/t-1992-1.jpg",
+  "width": 1000,
+  "height": 678,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/t-1992-2",
+  "file": "web2021-timeline/t-1992-2.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/t-1992-2.jpg",
+  "width": 1000,
+  "height": 1480,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/t-1995-0",
+  "file": "web2021-timeline/t-1995-0.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/t-1995-0.jpg",
+  "width": 1000,
+  "height": 700,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/t-1995-1",
+  "file": "web2021-timeline/t-1995-1.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/t-1995-1.jpg",
+  "width": 1000,
+  "height": 1493,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/t-1995-2",
+  "file": "web2021-timeline/t-1995-2.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/t-1995-2.jpg",
+  "width": 1000,
+  "height": 1441,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/t-1995-3",
+  "file": "web2021-timeline/t-1995-3.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/t-1995-3.jpg",
+  "width": 1000,
+  "height": 704,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/t-1995-4",
+  "file": "web2021-timeline/t-1995-4.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/t-1995-4.jpg",
+  "width": 1000,
+  "height": 729,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/t-1995-5",
+  "file": "web2021-timeline/t-1995-5.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/t-1995-5.jpg",
+  "width": 1000,
+  "height": 708,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/t-1995-6",
+  "file": "web2021-timeline/t-1995-6.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/t-1995-6.jpg",
+  "width": 1000,
+  "height": 700,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/t-1995-7",
+  "file": "web2021-timeline/t-1995-7.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/t-1995-7.jpg",
+  "width": 1000,
+  "height": 1445,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/t-1995-8",
+  "file": "web2021-timeline/t-1995-8.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/t-1995-8.jpg",
+  "width": 1000,
+  "height": 733,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/t-1995-9",
+  "file": "web2021-timeline/t-1995-9.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/t-1995-9.jpg",
+  "width": 1000,
+  "height": 741,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/t-2011-0",
+  "file": "web2021-timeline/t-2011-0.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/t-2011-0.jpg",
+  "width": 1000,
+  "height": 667,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/t-2011-1",
+  "file": "web2021-timeline/t-2011-1.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/t-2011-1.jpg",
+  "width": 1000,
+  "height": 667,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/t-2011-2",
+  "file": "web2021-timeline/t-2011-2.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/t-2011-2.jpg",
+  "width": 1000,
+  "height": 750,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/t-2011-3",
+  "file": "web2021-timeline/t-2011-3.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/t-2011-3.jpg",
+  "width": 1000,
+  "height": 667,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/t-2019-0",
+  "file": "web2021-timeline/t-2019-0.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/t-2019-0.jpg",
+  "width": 1000,
+  "height": 675,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/t-2019-1",
+  "file": "web2021-timeline/t-2019-1.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/t-2019-1.jpg",
+  "width": 1000,
+  "height": 675,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/t-2019-2",
+  "file": "web2021-timeline/t-2019-2.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/t-2019-2.jpg",
+  "width": 1000,
+  "height": 675,
+  "alpha": false
+ },
+ {
+  "id": "web2021-timeline/t-2019-3",
+  "file": "web2021-timeline/t-2019-3.jpg",
+  "category": "web2021-timeline",
+  "source": "App/public/images/timeline/t-2019-3.jpg",
+  "width": 1000,
+  "height": 667,
+  "alpha": false
+ }
+]

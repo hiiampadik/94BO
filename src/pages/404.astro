@@ -1,0 +1,22 @@
+---
+import Base from '~/layouts/Base.astro';
+import Photo from '~/components/Photo.astro';
+import { href } from '~/lib/url';
+---
+<Base title="Stránka se ztratila">
+  <div class="wrap lost">
+    <div>
+      <p class="display lost__n">404</p>
+      <h1>Tahle stránka z kroniky vypadla</h1>
+      <p>To se stává i u kronik – nevlepené materiály mohou vypadnout.</p>
+      <a class="btn" href={href('/')}>Zpět na úvod</a>
+    </div>
+    <Photo id="dolepy/zpracovane-tatry48" rotate={-5} sizes="30vw" />
+  </div>
+</Base>
+
+<style>
+  .lost { display: grid; grid-template-columns: 1fr minmax(14rem, 24rem); gap: 3rem; align-items: center; padding-top: 3rem; }
+  .lost__n { font-size: clamp(6rem, 18vw, 14rem); color: var(--c-red); margin: 0; }
+  @media (max-width: 700px) { .lost { grid-template-columns: 1fr; } }
+</style>

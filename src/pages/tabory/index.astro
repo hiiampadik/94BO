@@ -1,0 +1,111 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '~/layouts/Base.astro';
+import Photo from '~/components/Photo.astro';
+import Note from '~/components/Note.astro';
+import CampMap, { type CampPoint } from '~/islands/CampMap';
+import { czskMap, spreadLabels } from '~/lib/map';
+import { clientImage } from '~/lib/images';
+import { href } from '~/lib/url';
+import '~/styles/campmap.css';
+
+const all = (await getCollection('tabory')).sort((a, b) => a.data.yearFrom - b.data.yearFrom || (a.data.number ?? 99) - (b.data.number ?? 99));
+const camps = all.filter((c) => c.data.kind === 'stanovy');
+const trips = all.filter((c) => c.data.kind === 'putovni' || c.data.kind === 'vanoce');
+const skipped = all.find((c) => c.data.kind === 'neprobehl');
+
+const BRNO: [number, number] = [49.195, 16.608];
+const map = czskMap(1000, [...camps.map((c) => [c.data.lat!, c.data.lon!] as [number, number]), BRNO], 0.52);
+const truePos = camps.map((c) => map.project(c.data.lat!, c.data.lon!));
+const labels = spreadLabels(truePos, 30);
+const points: CampPoint[] = await Promise.all(
+  camps.map(async (c, i) => {
+    const [px, py] = truePos[i];
+    const [x, y] = labels[i];
+    const first = c.data.images[0];
+    return {
+      slug: c.id, number: c.data.number!, title: c.data.title, district: c.data.district,
+      yearFrom: c.data.yearFrom, yearTo: c.data.yearTo, yearsLabel: c.data.yearsLabel, x, y, px, py,
+      thumb: first ? await clientImage(first.id, 360) : undefined,
+    };
+  }),
+);
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+<Base title="Tábory a výpravy" description="21 tábořišť 94. oddílu od louky Havran (1946) po Kdousov, putovní tábory na kolech a motorkách a první oddílové Vánoce.">
+  <header class="wrap head">
+    <h1>Tábory a výpravy</h1>
+    <p class="lead">Tábor je vyvrcholení skautského roku. Za 75 let se oddíl utábořil na 21 místech – a mezi tím projel Slovensko na kolech i na motorkách.</p>
+  </header>
+
+  <section class="wrap" aria-labelledby="mapa">
+    <h2 id="mapa" class="visually-hidden">Mapa tábořišť</h2>
+    <CampMap client:visible width={map.width} height={map.height} base={base}
+      shapes={map.shapes.map(({ id, sketch, focus }) => ({ id, sketch, focus }))}
+      camps={points} brno={map.project(...BRNO)} />
+    <Note arrow="up" rotate={-2} class="map-note">posuň rokem a uvidíš, kde se zrovna tábořilo</Note>
+  </section>
+
+  <section class="wrap camps" aria-labelledby="stanove">
+    <h2 id="stanove">Stanové tábory</h2>
+    <ol class="camps__list">
+      {camps.map((c) => (
+        <li>
+          <a href={href(`/tabory/${c.id}`)} class="camp">
+            <span class="camp__n num">{c.data.number}</span>
+            <span class="camp__years hand">{c.data.yearsLabel}</span>
+            <span class="camp__title">{c.data.title}</span>
+            <span class="meta">okres {c.data.district}</span>
+            {c.data.themes.filter((t) => t.theme).length > 0 && (
+              <span class="camp__themes">{c.data.themes.filter((t) => t.theme).map((t) => t.theme).join(' · ')}</span>
+            )}
+            {c.data.noPhotos && <span class="camp__nophoto hand">fotografie se nedochovaly</span>}
+          </a>
+        </li>
+      ))}
+    </ol>
+    {skipped && (
+      <p class="skipped"><a href={href(`/tabory/${skipped.id}`)}>1948 – tábor neproběhl</a> <span class="meta">(proč, to popisuje kronika)</span></p>
+    )}
+  </section>
+
+  <section class="wrap trips" aria-labelledby="putovni">
+    <h2 id="putovni">Putovní tábory a vybrané výpravy</h2>
+    <ul class="trips__grid">
+      {trips.map((t, i) => (
+        <li style={`--d:${i % 3}`}>
+          <a href={href(`/tabory/${t.id}`)} class="trip">
+            {t.data.images[0] ? <Photo id={t.data.images[0].id} sizes="(max-width: 700px) 90vw, 25vw" /> : <span class="trip__blank hand">bez fotky</span>}
+            <span class="trip__year display">{t.data.yearsLabel}</span>
+            <span class="trip__title">{t.data.title}</span>
+            <span class="meta">{t.data.subtitle}{t.data.distance && `, ${t.data.distance}`}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+</Base>
+
+<style>
+  .head { padding-block: 2rem 1rem; }
+  .lead { max-width: 38rem; font-size: 1.15rem; }
+  .map-note { margin-left: 55%; }
+  .camps, .trips { margin-top: 5rem; }
+  .camps__list { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); gap: 0; border-top: 2px solid var(--ink); }
+  .camp { display: grid; grid-template-columns: 3.2rem 1fr; grid-template-areas: 'n years' 'n title' 'n meta' 'n themes' 'n nophoto'; column-gap: .8rem; padding: 1rem .8rem 1.2rem 0; border-bottom: 1px dashed var(--line); text-decoration: none; height: 100%; }
+  .camp:hover { background: rgba(47,122,79,.08); }
+  .camp__n { grid-area: n; font-size: 3rem; color: var(--c-green); }
+  .camp__years { grid-area: years; font-size: 1.4rem; color: var(--c-blue); }
+  .camp__title { grid-area: title; font-size: 1.25rem; line-height: 1.15; }
+  .camp .meta { grid-area: meta; }
+  .camp__themes { grid-area: themes; font-size: .8rem; color: var(--ink-2); margin-top: .4rem; }
+  .camp__nophoto { grid-area: nophoto; color: var(--c-red); font-size: 1.2rem; }
+  .skipped { margin-top: 1.5rem; }
+  .trips__grid { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 3rem 2rem; }
+  .trips__grid li { transform: translateY(calc(var(--d) * 1.2rem)); }
+  .trip { display: block; text-decoration: none; }
+  .trip :global(img) { aspect-ratio: 4/3; object-fit: cover; }
+  .trip__blank { display: grid; place-items: center; aspect-ratio: 4/3; border: 2px dashed var(--line); color: var(--ink-3); font-size: 1.6rem; }
+  .trip__year { display: block; font-size: 2.6rem; color: var(--c-red); margin-top: .8rem; }
+  .trip__title { display: block; font-size: 1.2rem; }
+</style>

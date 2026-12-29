@@ -1,0 +1,13 @@
+{
+  "title": "Jak psát do kroniky a pečovat o ni",
+  "pdf": "dokumenty/jak-psat-do-kroniky.pdf",
+  "pages": ["dokumenty/prirucka-1", "dokumenty/prirucka-2"],
+  "anatomy": {
+    "left": [{"label": "Nadpis", "at": "top"}, {"label": "Zápis", "at": "body"}, {"label": "Ilustrace nebo fotka", "note": "(není nutná, ale potěší)", "at": "bottom"}],
+    "right": [{"label": "Datum", "note": "včetně roku", "at": "top"}, {"label": "Podpis", "at": "bottom"}],
+    "footnote": "Uspořádání jednotlivých částí je pouze doporučené"
+  },
+  "doporuceni": ["Zápis si udělej **nanečisto**, při psaní do kroniky využij lenocha", "S **nadpisem** si můžeš taky vyhrát"],
+  "pozor": ["Některé fixy a barvy propijí", "Nevlepené materiály mohou vypadnout", "Při předávání informuj kronikáře"],
+  "vkladani": ["Velké papíry vkládej nalepené za úzký ohnutý pruh ke středu kroniky", "Fotografie a malé papíry vlepuj celé bez ohnutí", "Snaž se vyvarovat vlepování tlustých předmětů"]
+}

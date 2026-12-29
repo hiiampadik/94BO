@@ -1,0 +1,32 @@
+---
+// Ručně připsaná poznámka se šipkou, jako na okraji kroniky.
+interface Props {
+  arrow?: 'left' | 'right' | 'down' | 'up' | 'none';
+  rotate?: number;
+  color?: string;
+  class?: string;
+  style?: string;
+}
+const { arrow = 'none', rotate = -3, color = 'var(--c-blue)', class: cls, style = '' } = Astro.props;
+const arrows = {
+  left: 'M58 8 C40 4 18 10 6 24 M6 24 L18 22 M6 24 L9 12',
+  right: 'M4 8 C22 4 44 10 56 24 M56 24 L44 22 M56 24 L53 12',
+  down: 'M10 2 C4 18 10 34 26 42 M26 42 L14 42 M26 42 L20 31',
+  up: 'M26 42 C10 34 4 18 10 2 M10 2 L4 13 M10 2 L18 11',
+};
+---
+<span class:list={['note hand', `note--${arrow}`, cls]} style={`--r:${rotate}deg; color:${color}; ${style}`}>
+  {arrow !== 'none' && (arrow === 'left' || arrow === 'up') && (
+    <svg viewBox="0 0 62 46" class="note__arrow" aria-hidden="true"><path d={arrows[arrow]} /></svg>
+  )}
+  <span class="note__text"><slot /></span>
+  {arrow !== 'none' && (arrow === 'right' || arrow === 'down') && (
+    <svg viewBox="0 0 62 46" class="note__arrow" aria-hidden="true"><path d={arrows[arrow]} /></svg>
+  )}
+</span>
+
+<style>
+  .note { display: inline-flex; align-items: flex-start; gap: .3rem; font-size: clamp(1.25rem, 1.1rem + .5vw, 1.7rem); transform: rotate(var(--r)); }
+  .note--down, .note--up { flex-direction: column; align-items: flex-start; }
+  .note__arrow { width: 3.2rem; flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+</style>

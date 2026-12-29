@@ -1,0 +1,70 @@
+---
+import Base from '~/layouts/Base.astro';
+import Photo from '~/components/Photo.astro';
+import { europeMap } from '~/lib/map';
+import akce from '~/data/mezinarodni.json';
+
+const map = europeMap(1000);
+const brno = map.project(49.195, 16.608);
+const pts = akce.map((a) => ({ ...a, p: map.project(a.lat, a.lon) }));
+---
+<Base title="Mezinárodní akce" description="Jamboree 2007, Roverway na Islandu, ve Francii a v Nizozemsku a Intercamp 2019 – mezinárodní akce členů 94. oddílu.">
+  <header class="wrap head">
+    <h1>Mezinárodní akce</h1>
+    <p class="lead">Od roku 2007 vyjíždějí členové oddílu i na velké mezinárodní skautské akce. Domů si vozí nášivky – a kamarády z celé Evropy.</p>
+  </header>
+
+  <section class="wrap world">
+    <svg class="world__map" viewBox={`0 0 ${map.width} ${map.height}`} role="img" aria-label="Mapa mezinárodních akcí v Evropě">
+      <g class="world__land">{map.shapes.map((s) => s.sketch.map((d) => <path d={d} class={s.focus ? 'is-focus' : ''} />))}</g>
+      {pts.map((a) => (
+        <path class="world__trip" d={`M${brno[0]},${brno[1]} Q${(brno[0] + a.p[0]) / 2},${Math.min(brno[1], a.p[1]) - 80} ${a.p[0]},${a.p[1]}`} />
+      ))}
+      <g transform={`translate(${brno[0]} ${brno[1]})`} class="world__brno"><rect x="-6" y="-6" width="12" height="12" transform="rotate(45)" /><text x="12" y="20">Brno</text></g>
+      {pts.map((a) => (
+        <a href={`#akce-${a.number}`}>
+          <g class="world__pt" transform={`translate(${a.p[0]} ${a.p[1]})`}><circle r="17" /><text y="6">{a.number}</text></g>
+        </a>
+      ))}
+    </svg>
+
+    <ol class="world__list">
+      {akce.map((a, i) => (
+        <li id={`akce-${a.number}`} class="event" style={`--r:${i % 2 ? 2 : -2}deg`}>
+          <div class="event__badge"><Photo id={a.badge} frame="cutout" rotate={i % 2 ? 6 : -5} sizes="10rem" /></div>
+          <div>
+            <p class="event__n num">{a.number}</p>
+            <h2>{a.event} <span class="event__y">{a.year}</span></h2>
+            <p>{a.country} – {a.place}</p>
+            <p class="event__who"><span class="meta">Účastníci</span> <span class="hand">{a.participants.join(', ')}</span></p>
+          </div>
+        </li>
+      ))}
+    </ol>
+  </section>
+</Base>
+
+<style>
+  .head { padding-block: 2rem 1rem; }
+  .lead { max-width: 36rem; font-size: 1.15rem; }
+  .world { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(18rem, 1fr); gap: 3rem; align-items: start; }
+  .world__map { width: 100%; height: auto; position: sticky; top: 5rem; }
+  .world__land path { fill: none; stroke: var(--ink-3); stroke-width: 1; opacity: .6; }
+  .world__land path.is-focus { stroke: var(--ink); opacity: 1; stroke-width: 1.3; }
+  .world__trip { fill: none; stroke: var(--c-sky); stroke-width: 2.5; stroke-dasharray: 4 7; stroke-linecap: round; }
+  .world__brno rect { fill: var(--c-red); }
+  .world__brno text { font-family: var(--f-hand); font-size: 28px; fill: var(--c-red); }
+  .world__pt circle { fill: var(--c-blue); stroke: var(--paper); stroke-width: 3; transition: transform .2s; }
+  .world__pt text { fill: #fff; font: 600 16px var(--f-sans); text-anchor: middle; }
+  .world a:hover .world__pt circle, .world a:focus-visible .world__pt circle { transform: scale(1.25); fill: var(--c-red); }
+  .world__list { list-style: none; padding: 0; margin: 0; display: grid; gap: 2.5rem; }
+  .event { display: grid; grid-template-columns: 8rem 1fr; gap: 1.2rem; align-items: start; scroll-margin-top: 6rem; }
+  .event__badge { width: 8rem; }
+  .event__n { font-size: 2.6rem; color: var(--c-blue); margin: 0; }
+  .event h2 { font-size: 1.6rem; margin: .1rem 0 .2rem; }
+  .event__y { color: var(--ink-3); }
+  .event p { margin: 0 0 .3rem; }
+  .event__who .hand { font-size: 1.4rem; color: var(--c-blue); }
+  .event:target h2 { color: var(--c-red); }
+  @media (max-width: 900px) { .world { grid-template-columns: 1fr; } .world__map { position: static; } }
+</style>

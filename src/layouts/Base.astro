@@ -1,0 +1,150 @@
+---
+import '~/styles/global.css';
+import { sections } from '~/lib/nav';
+import { href, isCurrent } from '~/lib/url';
+
+interface Props {
+  title?: string;
+  description?: string;
+  /** barva záložky aktuální sekce */
+  accent?: string;
+  bodyClass?: string;
+}
+const { title, description = 'Historie 94. skautského oddílu Mirka Klepáče z Brna, 1946 až dodnes. Kronika, tábory, tradice a archiv.', accent, bodyClass } = Astro.props;
+const fullTitle = title ? `${title} · 94. oddíl Mirka Klepáče` : '94. oddíl Mirka Klepáče · Historie od roku 1946';
+const path = Astro.url.pathname;
+const current = sections.find((s) => isCurrent(path, s.path));
+---
+<!doctype html>
+<html lang="cs">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:locale" content="cs_CZ" />
+    <meta name="theme-color" content="#f2ede3" />
+    <link rel="icon" href={href('/favicon.svg')} type="image/svg+xml" />
+    <link rel="preload" href={href('/fonts/OTNeueMontreal-BookSemiSqueezed.woff2')} as="font" type="font/woff2" crossorigin />
+  </head>
+  <body class={bodyClass} style={`--accent:${accent ?? current?.color ?? 'var(--c-red)'}`}>
+    <a class="skip" href="#obsah">Přeskočit na obsah</a>
+
+    <header class="bar">
+      <a class="bar__home" href={href('/')} aria-label="Úvod – 94. oddíl Mirka Klepáče">
+        <span class="display">94</span>
+        <span class="bar__name">oddíl Mirka Klepáče<br /><span class="meta">Brno, od 1946</span></span>
+      </a>
+      {current && <span class="bar__where hand">{current.label}</span>}
+      <button class="bar__menu btn" aria-expanded="false" aria-controls="zalozky">Obsah</button>
+    </header>
+
+    <nav id="zalozky" class="tabs" aria-label="Hlavní navigace">
+      <ul>
+        {sections.map((s, i) => (
+          <li style={`--tab:${s.color}; --tab-ink:${s.ink}; --i:${i}`}>
+            <a href={href(s.path)} aria-current={isCurrent(path, s.path) ? 'page' : undefined}>
+              <span class="tabs__short">{s.short}</span><span class="tabs__long">{s.label}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+
+    <main id="obsah">
+      <slot />
+    </main>
+
+    <footer class="foot">
+      <div class="wrap foot__inner">
+        <p class="hand foot__hand">Buď připraven!</p>
+        <div>
+          <p>94. oddíl Mirka Klepáče, 10. středisko Mafeking, Junák – český skaut, Brno.</p>
+          <p class="meta">
+            Obsah vychází z almanachu 94. oddílu (2021). Na fotku z oddílu, kterou chcete stáhnout nebo doplnit,
+            nás upozorněte – <a href={href('/o-almanachu#fotografie')}>jak na to</a>.
+          </p>
+        </div>
+        <ul class="foot__links meta">
+          <li><a href={href('/o-almanachu')}>O almanachu</a></li>
+          <li><a href={href('/dokumenty')}>Dokumenty</a></li>
+        </ul>
+      </div>
+    </footer>
+
+    <script>
+      const btn = document.querySelector<HTMLButtonElement>('.bar__menu');
+      const nav = document.getElementById('zalozky');
+      btn?.addEventListener('click', () => {
+        const open = btn.getAttribute('aria-expanded') !== 'true';
+        btn.setAttribute('aria-expanded', String(open));
+        nav?.classList.toggle('is-open', open);
+        document.body.classList.toggle('menu-open', open);
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && nav?.classList.contains('is-open')) btn?.click();
+      });
+    </script>
+
+    <style>
+      .skip { position: absolute; left: -999px; top: .5rem; background: var(--ink); color: var(--paper); padding: .5rem 1rem; z-index: 2000; }
+      .skip:focus { left: .5rem; }
+
+      .bar {
+        position: sticky; top: 0; z-index: 50;
+        display: flex; align-items: center; gap: 1rem;
+        padding: .7rem var(--gutter);
+        background: linear-gradient(var(--paper) 70%, transparent);
+      }
+      .bar__home { display: flex; align-items: center; gap: .6rem; text-decoration: none; }
+      .bar__home .display { font-size: 2.6rem; color: var(--c-red); }
+      .bar__name { font-size: .85rem; line-height: 1.15; }
+      .bar__where { margin-left: auto; font-size: 1.6rem; color: var(--accent); transform: rotate(-2deg); }
+      .bar__menu { margin-left: auto; }
+      .bar__where + .bar__menu { margin-left: 0; }
+
+      /* záložky na pravém okraji (desktop) */
+      .tabs ul { list-style: none; margin: 0; padding: 0; }
+      @media (min-width: 1100px) {
+        .bar__menu { display: none; }
+        .bar__where { margin-right: 8rem; }
+        .tabs { position: fixed; right: 0; top: 50%; transform: translateY(-50%); z-index: 60; }
+        .tabs li { margin: 0 0 .35rem; }
+        .tabs a {
+          display: block; padding: .45rem .9rem .45rem 1rem; min-width: 6.5rem;
+          background: var(--tab); color: var(--tab-ink);
+          font-size: .82rem; font-weight: 500; text-decoration: none;
+          border-radius: .5rem 0 0 .5rem;
+          box-shadow: -2px 2px 0 rgba(0,0,0,.06);
+          transform: translateX(.4rem);
+          transition: transform .3s var(--ease), padding .3s var(--ease);
+        }
+        .tabs__long { display: none; }
+        .tabs a:hover, .tabs a:focus-visible, .tabs a[aria-current='page'] { transform: translateX(0); padding-left: 1.4rem; }
+        .tabs a:hover .tabs__long, .tabs a:focus-visible .tabs__long { display: inline; }
+        .tabs a:hover .tabs__short, .tabs a:focus-visible .tabs__short { display: none; }
+        .tabs a[aria-current='page'] { box-shadow: -4px 3px 0 rgba(0,0,0,.12); }
+      }
+      /* mobil: celoobrazovkový rejstřík */
+      @media (max-width: 1099px) {
+        .bar__where { display: none; }
+        .tabs { position: fixed; inset: 0; z-index: 40; background: var(--paper); padding: 5.5rem var(--gutter) 2rem; transform: translateY(-102%); transition: transform .45s var(--ease); overflow-y: auto; }
+        .tabs.is-open { transform: none; }
+        .tabs li { border-top: 1px solid var(--line); }
+        .tabs a { display: flex; align-items: center; gap: .8rem; padding: .9rem 0; font-size: 1.6rem; text-decoration: none; }
+        .tabs a::before { content: ''; width: 1rem; height: 1.6rem; background: var(--tab); border-radius: .25rem; flex: none; }
+        .tabs__short { display: none; }
+        :global(body.menu-open) { overflow: hidden; }
+      }
+      @media (prefers-reduced-motion: reduce) { .tabs, .tabs a { transition: none; } }
+
+      .foot { margin-top: 8rem; border-top: 1px dashed var(--ink-3); padding: 3rem 0 4rem; }
+      .foot__inner { display: grid; gap: 2rem; grid-template-columns: auto 1fr auto; align-items: start; }
+      .foot__hand { font-size: 2.4rem; color: var(--c-red); transform: rotate(-4deg); margin: 0; }
+      .foot__links { list-style: none; padding: 0; margin: 0; display: grid; gap: .4rem; }
+      @media (max-width: 760px) { .foot__inner { grid-template-columns: 1fr; } }
+    </style>
+  </body>
+</html>

@@ -1,0 +1,20 @@
+---
+import { blobPath } from '~/lib/blob';
+
+interface Props {
+  seed: string;
+  color?: string;
+  size?: string;
+  style?: string;
+  class?: string;
+  wobble?: number;
+}
+const { seed, color = 'var(--c-ochre)', size = '20rem', style = '', class: cls, wobble = 0.18 } = Astro.props;
+---
+<svg class:list={['blob', cls]} viewBox="0 0 1 1" aria-hidden="true" style={`width:${size};${style}`}>
+  <path d={blobPath(seed, { wobble })} fill={color} />
+</svg>
+
+<style>
+  .blob { position: absolute; z-index: 0; pointer-events: none; overflow: visible; mix-blend-mode: multiply; opacity: .92; }
+</style>

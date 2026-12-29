@@ -1,0 +1,63 @@
+---
+import { getEntry, render } from 'astro:content';
+import Base from '~/layouts/Base.astro';
+import Photo from '~/components/Photo.astro';
+import Note from '~/components/Note.astro';
+import tiraz from '~/data/tiraz.json';
+
+const page = await getEntry('stranky', 'o-almanachu');
+const { Content } = await render(page!);
+---
+<Base title="O almanachu" description="Almanach 94. oddílu Mirka Klepáče vyšel v roce 2021 k 75. výročí oddílu. Tento web z něj vychází.">
+  <div class="wrap about">
+    <div class="about__cover">
+      <Photo id="obalka/obal" tape="corners" loading="eager" sizes="(max-width: 800px) 80vw, 30vw" />
+      <Photo id="obalka/obal2" rotate={6} tape="top" class="about__cover2" sizes="(max-width: 800px) 60vw, 20vw" />
+    </div>
+    <div>
+      <h1>{page!.data.title}</h1>
+      <div class="prose"><Content /></div>
+      <p class="hand about__sign">{page!.data.author}</p>
+
+      <section id="fotografie" class="photos">
+        <h2>Fotografie a osobní údaje</h2>
+        <p>
+          Fotografie na webu pocházejí z oddílových kronik a alb a zachycují život oddílu od roku 1946. Zveřejňujeme je jako
+          součást historie oddílu. Pokud jste na některé z nich a nechcete, aby tu byla, nebo naopak víte, kdo na ní je
+          a kdy vznikla, napište nám – fotku rychle stáhneme nebo doplníme popisek.
+        </p>
+        <p class="meta">Kontakt doplní vedení oddílu.</p>
+      </section>
+
+      <section class="credits">
+        <h2>Tiráž almanachu</h2>
+        <dl>
+          <dt>Poskytnutí materiálů a textů</dt><dd>{tiraz.materialy.join(', ')}</dd>
+          <dt>Jazyková korektura</dt><dd>{tiraz.korektura.join(', ')}</dd>
+          <dt>Grafická úprava, sazba</dt><dd>{tiraz.grafika.join(', ')}</dd>
+          <dt>Tisk</dt><dd>{tiraz.tisk}, {tiraz.naklad}</dd>
+          <dt>Vydání</dt><dd>{tiraz.vydani}</dd>
+        </dl>
+        <Note arrow="up" rotate={-2}>dík všem, kdo kroniky psali</Note>
+      </section>
+    </div>
+  </div>
+</Base>
+
+<style>
+  .about { display: grid; grid-template-columns: minmax(14rem, 26rem) minmax(0, 1fr); gap: clamp(2rem, 6vw, 6rem); padding-top: 2rem; align-items: start; }
+  .about__cover { position: sticky; top: 6rem; }
+  .about__cover :global(.about__cover2) { width: 60% !important; margin: -40% 0 0 45%; }
+  .about__sign { font-size: 2.2rem; color: var(--c-blue); transform: rotate(-3deg); }
+  .photos, .credits { margin-top: 4rem; max-width: var(--measure); }
+  .photos { border: 2px dashed var(--c-red); padding: 1.5rem; transform: rotate(-.6deg); }
+  .credits dl { display: grid; grid-template-columns: 12rem 1fr; gap: .6rem 1.5rem; }
+  .credits dt { color: var(--ink-2); font-size: .9rem; }
+  .credits dd { margin: 0; }
+  @media (max-width: 800px) {
+    .about { grid-template-columns: 1fr; }
+    .about__cover { position: static; max-width: 20rem; }
+    .credits dl { grid-template-columns: 1fr; }
+    .credits dd { margin-bottom: .6rem; }
+  }
+</style>

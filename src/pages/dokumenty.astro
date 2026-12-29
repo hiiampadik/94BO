@@ -1,0 +1,85 @@
+---
+import Base from '~/layouts/Base.astro';
+import Photo from '~/components/Photo.astro';
+import Note from '~/components/Note.astro';
+import { href } from '~/lib/url';
+import p from '~/data/prirucka.json';
+
+const md = (s: string) => s.replace(/\*\*(.+?)\*\*/g, '<mark>$1</mark>');
+---
+<Base title="Dokumenty" description="Jak psát do kroniky a pečovat o ni – pomůcka pro kronikáře 94. oddílu.">
+  <header class="wrap head">
+    <h1>Dokumenty</h1>
+  </header>
+
+  <article class="wrap doc" aria-labelledby="prirucka">
+    <div class="doc__main">
+      <h2 id="prirucka" class="doc__title">{p.title}</h2>
+      <a class="btn" href={href(p.pdf)} download>Stáhnout PDF k vytištění</a>
+
+      <h3>Obsah zápisu</h3>
+      <div class="anatomy" role="img" aria-label="Schéma zápisu: nahoře nadpis a datum včetně roku, uprostřed zápis, dole ilustrace nebo fotka a podpis.">
+        <div class="anatomy__side anatomy__side--l">
+          {p.anatomy.left.map((a) => <p class:list={['tag', `tag--${a.at}`]}>{a.label}{a.note && <small>{a.note}</small>}<span class="arrow arrow--r" /></p>)}
+        </div>
+        <div class="anatomy__page">
+          <span class="ln ln--title hand">Výprava na Locandu</span>
+          <span class="ln ln--date hand">12. 3. 2022</span>
+          <span class="ln" /><span class="ln" /><span class="ln" /><span class="ln ln--short" />
+          <span class="ln ln--indent" /><span class="ln" /><span class="ln" /><span class="ln ln--short" />
+          <span class="ln--pic" />
+          <span class="ln--sign hand">Dubínek</span>
+        </div>
+        <div class="anatomy__side anatomy__side--r">
+          {p.anatomy.right.map((a) => <p class:list={['tag', `tag--${a.at}`]}><span class="arrow arrow--l" />{a.label}{a.note && <small>{a.note}</small>}</p>)}
+        </div>
+      </div>
+      <p class="meta">* {p.anatomy.footnote}</p>
+
+      <div class="rules">
+        <section><h3>Doporučení</h3><ul>{p.doporuceni.map((x) => <li set:html={md(x)} />)}</ul></section>
+        <section><h3>Na co si dát pozor</h3><ul>{p.pozor.map((x) => <li>{x}</li>)}</ul></section>
+        <section><h3>Vkládání materiálů</h3><ul>{p.vkladani.map((x) => <li>{x}</li>)}</ul></section>
+      </div>
+    </div>
+
+    <aside class="doc__pages" aria-label="Náhled tištěné verze">
+      {p.pages.map((id) => <Photo id={id} tape="top" sizes="(max-width: 900px) 80vw, 22vw" />)}
+      <Note arrow="up" rotate={3}>pověs do klubovny</Note>
+    </aside>
+  </article>
+</Base>
+
+<style>
+  .head { padding-block: 2rem 0; }
+  .doc { display: grid; grid-template-columns: minmax(0, 1fr) minmax(14rem, 20rem); gap: 4rem; }
+  .doc__title { font-size: clamp(2rem, 1.4rem + 2.5vw, 3.6rem); max-width: 14em; }
+  .doc h3 { font-size: 1.8rem; margin-top: 3rem; }
+  .anatomy { display: grid; grid-template-columns: 1fr 16rem 1fr; gap: 1rem; margin-top: 1.5rem; max-width: 46rem; }
+  .anatomy__page { position: relative; background: #f6f5f2; border: 1.5px solid var(--ink); border-radius: 6px; aspect-ratio: 0.7; padding: 1.4rem 1.2rem; display: flex; flex-direction: column; gap: .45rem; }
+  .ln { display: block; height: .55rem; background: #cfcfcf; }
+  .ln--short { width: 60%; }
+  .ln--indent { margin-left: 10%; }
+  .ln--title { height: auto; background: none; font-size: 1.3rem; color: var(--c-red); }
+  .ln--date { position: absolute; right: 1rem; top: 1.5rem; height: auto; background: none; font-size: 1rem; }
+  .ln--pic { margin-top: auto; width: 45%; aspect-ratio: 4/3; border: 1.5px dashed var(--ink-3); }
+  .ln--sign { position: absolute; right: 1.2rem; bottom: 1.6rem; font-size: 1.3rem; }
+  .anatomy__side { position: relative; }
+  .tag { position: absolute; margin: 0; font-size: 1rem; display: flex; align-items: center; gap: .5rem; width: 100%; }
+  .anatomy__side--l .tag { justify-content: flex-end; text-align: right; }
+  .tag small { display: block; font-size: .8rem; color: var(--ink-2); }
+  .tag--top { top: 1.4rem; } .tag--body { top: 4.5rem; } .tag--bottom { bottom: 3rem; }
+  .arrow { flex: none; width: 2.5rem; height: 1px; background: var(--c-red); position: relative; }
+  .arrow--r::after, .arrow--l::after { content: ''; position: absolute; top: -4px; width: 8px; height: 8px; border: solid var(--c-red); border-width: 1px 1px 0 0; }
+  .arrow--r::after { right: 0; transform: rotate(45deg); }
+  .arrow--l::after { left: 0; transform: rotate(-135deg); }
+  .rules { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: 0 2.5rem; }
+  .rules ul { padding-left: 1.1rem; }
+  .rules li { margin-bottom: .5rem; }
+  .rules :global(mark) { background: none; color: var(--c-red); }
+  .doc__pages { display: grid; gap: 2.5rem; align-content: start; }
+  @media (max-width: 900px) {
+    .doc { grid-template-columns: 1fr; }
+    .anatomy { grid-template-columns: 1fr 12rem 1fr; font-size: .85rem; }
+  }
+</style>

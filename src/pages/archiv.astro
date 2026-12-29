@@ -1,0 +1,151 @@
+---
+import { Image } from 'astro:assets';
+import Base from '~/layouts/Base.astro';
+import Photo from '~/components/Photo.astro';
+import Note from '~/components/Note.astro';
+import { image } from '~/lib/images';
+import { tilt } from '~/lib/seed';
+import archiv from '~/data/archiv.json';
+import pohledy from '~/data/pohledy.json';
+import dolepy from '~/data/dolepy.json';
+---
+<Base title="Archiv" description="Kroniky, fotoalba a pohledy z archivu 94. oddílu Mirka Klepáče.">
+  <header class="wrap head">
+    <h1>Archiv 94. oddílu</h1>
+    <p class="lead">Šestnáct kronik různých dob a různých generací. Každý zápis je originál – a i když často chybí datum i autor, sdělení zůstává.</p>
+  </header>
+
+  <section class="wrap" aria-labelledby="kroniky">
+    <h2 id="kroniky">Kroniky 94. oddílu</h2>
+    <ol class="shelf">
+      {archiv.kroniky.map((k) => (
+        <li style={`--r:${tilt(k.image, 2)}deg`}>
+          <figure class="book" tabindex="0">
+            <Image src={image(k.image)} alt={`Obálka: ${k.title}, ${k.years}`} width={360} format="webp" quality={78} />
+            <figcaption>
+              <span class="book__n num">{k.number}</span>
+              <span>{k.title}</span>
+              <span class="meta">{k.years}, {k.format}</span>
+            </figcaption>
+          </figure>
+        </li>
+      ))}
+    </ol>
+    <p class="meta note">{archiv.note}</p>
+  </section>
+
+  <section class="wrap" aria-labelledby="alba">
+    <h2 id="alba">Fotoalba tištěná</h2>
+    <ol class="shelf shelf--albums">
+      {archiv.alba.map((a) => (
+        <li style={`--r:${tilt(a.image, 2)}deg`}>
+          <figure class="book" tabindex="0">
+            <Image src={image(a.image)} alt={`Obálka: ${a.title}, ${a.years}`} width={420} format="webp" quality={78} />
+            <figcaption><span>{a.title}</span><span class="meta">{a.years}, {a.format}</span></figcaption>
+          </figure>
+        </li>
+      ))}
+    </ol>
+    <h3 class="hand digital-h">a digitálně</h3>
+    <ul class="digital">
+      {archiv.digitalni.map((a) => <li>{a.title} <span class="meta">{a.years}</span></li>)}
+    </ul>
+  </section>
+
+  <section class="wrap" aria-labelledby="kroniky10">
+    <h2 id="kroniky10">Kroniky 10. oddílu</h2>
+    <p class="lead">Družina Kondorů z 10. oddílu byla základem, ze kterého v roce 1946 vznikla čtyřiadevadesátka.</p>
+    <ol class="shelf">
+      {archiv.kroniky10.map((k) => (
+        <li style={`--r:${tilt(k.image, 2)}deg`}>
+          <figure class="book" tabindex="0">
+            <Image src={image(k.image)} alt={`Obálka: ${k.title}, ${k.years}`} width={360} format="webp" quality={78} />
+            <figcaption><span>{k.title}</span><span class="meta">{k.years}, {k.format}</span></figcaption>
+          </figure>
+        </li>
+      ))}
+    </ol>
+  </section>
+
+  <section class="wrap" id="pohledy" aria-labelledby="pohledy-h">
+    <h2 id="pohledy-h">Pohledy z 1. kroniky</h2>
+    <p class="lead">Kresby z první oddílové kroniky z let 1947–1951 vytištěné jako pohlednice. Klikni a pohled se otočí.</p>
+    <Note arrow="down" rotate={-2} color="var(--c-red)">otoč mě</Note>
+    <ul class="cards">
+      {pohledy.map((p) => (
+        <li style={`--r:${tilt(p.front, 4)}deg`}>
+          <button type="button" class="card" aria-pressed="false" aria-label={`Pohled: ${p.lines.slice(1).join(', ') || p.lines[0]}. Otočit.`}>
+            <span class="card__inner">
+              <span class="card__face card__front">
+                <Image src={image(p.front)} alt="" width={640} format="webp" quality={80} />
+              </span>
+              <span class="card__face card__back">
+                <span class="card__text">
+                  {p.lines.map((l) => <span>{l}</span>)}
+                </span>
+                <span class="card__lines" aria-hidden="true"><span /><span /><span /></span>
+              </span>
+            </span>
+          </button>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <section class="wrap" aria-labelledby="dolepy-h">
+    <h2 id="dolepy-h">Vlepeno do první kroniky</h2>
+    <p class="lead">Kresby, plánky a programy z let 1947–1951, které se v almanachu objevily jako dolepy.</p>
+    <div class="dolepy">
+      {dolepy.map((d, i) => (
+        <div class="dolepy__item" style={`--w:${[34, 26, 30, 24, 32, 28][i % 6]}%`}><Photo id={d.id} caption={d.caption} maxTilt={4} sizes="(max-width: 700px) 90vw, 30vw" /></div>
+      ))}
+    </div>
+  </section>
+</Base>
+
+<script>
+  document.querySelectorAll<HTMLButtonElement>('.card').forEach((card) => {
+    card.addEventListener('click', () => {
+      const on = card.getAttribute('aria-pressed') !== 'true';
+      card.setAttribute('aria-pressed', String(on));
+    });
+  });
+</script>
+
+<style>
+  .head { padding-block: 2rem 1rem; }
+  .lead { max-width: 36rem; font-size: 1.15rem; }
+  section { margin-top: 5rem; }
+  .note { max-width: 40rem; margin-top: 1rem; }
+
+  .shelf { list-style: none; padding: 0; margin: 2rem 0 0; display: flex; flex-wrap: wrap; align-items: flex-end; row-gap: 2.5rem; }
+  .shelf li { position: relative; width: clamp(8.4rem, 13.5vw, 11.4rem); padding: 0 .7rem 1.4rem; }
+  .shelf--albums li { width: clamp(10.4rem, 17vw, 14.4rem); }
+  /* prkno police pod každou řadou: kus pod každou knihou, navazují na sebe */
+  .shelf li::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 1.1rem; background: linear-gradient(#c39f74, #9a7650 75%, #7d5d3c); box-shadow: 0 6px 8px -4px rgba(40,30,10,.4); }
+  .book { transform: rotate(var(--r)); }
+  .book { margin: 0; outline: none; }
+  .book :global(img) { width: 100%; height: auto; filter: drop-shadow(4px 6px 6px rgba(40,30,10,.35)); transition: transform .35s var(--ease); transform-origin: 50% 100%; }
+  .book:hover :global(img), .book:focus-visible :global(img) { transform: translateY(-.8rem) rotate(-3deg) scale(1.04); }
+  .book figcaption { display: grid; font-size: .82rem; line-height: 1.25; margin-top: .6rem; min-height: 3.2rem; }
+  .book__n { font-size: 1.8rem; color: var(--c-red); }
+  .digital-h { font-size: 1.8rem; color: var(--c-blue); margin-top: 2rem; }
+  .digital { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: .6rem 2rem; }
+
+  .cards { list-style: none; padding: 0; margin: 2rem 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); gap: 2.5rem 2rem; }
+  .cards li { transform: rotate(var(--r)); }
+  .card { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: pointer; perspective: 1400px; font: inherit; color: inherit; text-align: left; aspect-ratio: 874 / 620; }
+  .card__inner { position: relative; display: block; width: 100%; height: 100%; transform-style: preserve-3d; transition: transform .8s var(--ease); }
+  .card[aria-pressed='true'] .card__inner { transform: rotateY(180deg); }
+  .card__face { position: absolute; inset: 0; backface-visibility: hidden; background: #fffdf7; box-shadow: 0 2px 2px rgba(0,0,0,.08), 0 16px 26px -14px rgba(40,30,10,.45); overflow: hidden; }
+  .card__front :global(img) { width: 100%; height: 100%; object-fit: cover; }
+  .card__back { transform: rotateY(180deg); display: grid; grid-template-columns: 1fr 1fr; padding: 1rem; gap: 1rem; }
+  .card__text { display: grid; align-content: end; gap: .15rem; font-size: .72rem; border-right: 1px solid var(--line); padding-right: .8rem; }
+  .card__hand { font-size: 1.3rem; color: var(--c-blue); line-height: 1.05; margin-top: .4rem; }
+  .card__lines { display: grid; align-content: center; gap: 1.4rem; }
+  .card__lines span { border-bottom: 1px solid var(--ink-3); }
+  @media (prefers-reduced-motion: reduce) { .card__inner { transition: none; } }
+
+  .dolepy { display: flex; flex-wrap: wrap; gap: 2.5rem 4%; align-items: flex-start; margin-top: 2rem; }
+  .dolepy__item { width: var(--w); min-width: 14rem; }
+</style>

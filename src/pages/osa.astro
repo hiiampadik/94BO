@@ -1,0 +1,44 @@
+---
+import Base from '~/layouts/Base.astro';
+import Note from '~/components/Note.astro';
+import Timeline, { type TLEvent } from '~/islands/Timeline';
+import { clientImage } from '~/lib/images';
+import timeline from '~/data/timeline.json';
+import '~/styles/timeline.css';
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const events: TLEvent[] = await Promise.all(
+  timeline.events.map(async (e) => {
+    const { thumb, ...rest } = e as typeof e & { thumb?: string };
+    if (!thumb) return rest as TLEvent;
+    const [small, big] = await Promise.all([clientImage(thumb, 320), clientImage(thumb, 1100)]);
+    return { ...rest, thumb: { ...small, big: big.src } } as TLEvent;
+  }),
+);
+---
+<Base title="Časová osa" description="Časová osa 94. oddílu od roku 1940 do dneška – vznik, tábory, vedení a období zákazu skautingu.">
+  <header class="wrap osa-head">
+    <h1>Časová osa</h1>
+    <p class="osa-lead">
+      Od protektorátního zákazu po dnešek. Červeně jsou období, kdy byl skauting zakázaný – oddíl tehdy přežíval pod Sokolem,
+      jako turistický oddíl nebo jako pionýrská skupina.
+    </p>
+    <Note arrow="down" rotate={-3}>scrolluj dolů, osa pojede do strany</Note>
+  </header>
+
+  <Timeline client:load from={timeline.from} to={timeline.to} bans={timeline.bans} events={events} base={base} />
+
+  <section class="wrap osa-list" aria-label="Všechny události jako seznam">
+    <details>
+      <summary class="btn">Zobrazit osu jako seznam</summary>
+      <ol>
+        {timeline.events.map((e) => (
+          <li>
+            <strong>{e.year}</strong> {e.link ? <a href={base + e.link}>{e.text}</a> : e.text}
+            {e.page && <span class="meta"> · str. {e.page}</span>}
+          </li>
+        ))}
+      </ol>
+    </details>
+  </section>
+</Base>

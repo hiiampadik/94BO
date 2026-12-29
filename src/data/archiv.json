@@ -1,0 +1,167 @@
+{
+ "note": "Seznam zkompletovaných materiálů je aktuální k roku 2021. Číslování kronik nevychází z čísel nalepených na jejich obálkách.",
+ "kroniky": [
+  {
+   "number": 1,
+   "years": "1946–1952",
+   "title": "Oddílová kronika",
+   "format": "A4",
+   "image": "kroniky/kroniky-1-kronika"
+  },
+  {
+   "number": 2,
+   "years": "1969",
+   "title": "Oddílová kronika",
+   "format": "A4",
+   "image": "kroniky/kroniky-7-kronika"
+  },
+  {
+   "number": 3,
+   "years": "1977–1986",
+   "title": "Oddílová kronika",
+   "format": "A4",
+   "image": "kroniky/kroniky-9-kronika"
+  },
+  {
+   "number": 4,
+   "years": "1980",
+   "title": "Putovní tábor",
+   "format": "A4",
+   "image": "kroniky/kroniky-8-kronika"
+  },
+  {
+   "number": 5,
+   "years": "1990–1993",
+   "title": "Oddílová kronika",
+   "format": "A4",
+   "image": "kroniky/kroniky-10-kronika"
+  },
+  {
+   "number": 6,
+   "years": "1990–1995",
+   "title": "Kronika družiny Čápů",
+   "format": "A4",
+   "image": "kroniky/kroniky-10capi-kronika"
+  },
+  {
+   "number": 7,
+   "years": "1991",
+   "title": "Tábor – družinová kronika",
+   "format": "A4",
+   "image": "kroniky/kroniky-kronika-tabor3"
+  },
+  {
+   "number": 8,
+   "years": "1991",
+   "title": "Tábor – družinová kronika",
+   "format": "A4",
+   "image": "kroniky/kroniky-kronika-tabor2"
+  },
+  {
+   "number": 9,
+   "years": "1991",
+   "title": "Tábor – družinová kronika",
+   "format": "A4",
+   "image": "kroniky/kroniky-kronika-tabor1"
+  },
+  {
+   "number": 10,
+   "years": "1995–2000",
+   "title": "Oddílová kronika",
+   "format": "A4",
+   "image": "kroniky/kroniky-11-kronika"
+  },
+  {
+   "number": 11,
+   "years": "2000–2005",
+   "title": "Oddílová kronika",
+   "format": "A4",
+   "image": "kroniky/kroniky-12-kronika"
+  },
+  {
+   "number": 12,
+   "years": "2009",
+   "title": "Tábor",
+   "format": "A4",
+   "image": "kroniky/kroniky-13-kronika"
+  },
+  {
+   "number": 13,
+   "years": "2011",
+   "title": "Oddílová kronika",
+   "format": "A5",
+   "image": "kroniky/kroniky-14-kronika"
+  },
+  {
+   "number": 14,
+   "years": "2012–dále",
+   "title": "Oddílová kronika",
+   "format": "A4",
+   "image": "kroniky/kroniky-15-kronikapsd"
+  }
+ ],
+ "alba": [
+  {
+   "title": "Fotoalbum 1",
+   "years": "1947–1958",
+   "format": "A4",
+   "image": "kroniky/kroniky-6-fotoalbum"
+  },
+  {
+   "title": "Fotoalbum 2",
+   "years": "1958–1981",
+   "format": "A4",
+   "image": "kroniky/kroniky-5-foto"
+  },
+  {
+   "title": "Fotoalbum táborů",
+   "years": "1990–2012",
+   "format": "A3",
+   "image": "kroniky/kroniky-tabory"
+  },
+  {
+   "title": "Fotoalbum osobností",
+   "years": "1990–2013",
+   "format": "A3",
+   "image": "kroniky/kroniky-osobnosti"
+  },
+  {
+   "title": "Fotoalbum výprav",
+   "years": "1990–2014",
+   "format": "A3",
+   "image": "kroniky/kroniky-vypravy"
+  }
+ ],
+ "digitalni": [
+  {
+   "title": "Výpravy",
+   "years": "2003–dále"
+  },
+  {
+   "title": "Tábory",
+   "years": "1995–1996"
+  },
+  {
+   "title": "Tábory",
+   "years": "1998–1999"
+  },
+  {
+   "title": "Tábory",
+   "years": "2001–dále"
+  }
+ ],
+ "kroniky10": [
+  {
+   "title": "Kronika družiny Hadů",
+   "years": "1939–1940",
+   "format": "A4",
+   "image": "kroniky/kroniky-4-kronika"
+  },
+  {
+   "title": "Kronika družiny Kondorů",
+   "years": "1945–1946",
+   "format": "A4",
+   "image": "kroniky/kroniky-3-kronika"
+  }
+ ]
+}

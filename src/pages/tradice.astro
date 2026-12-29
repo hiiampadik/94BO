@@ -1,0 +1,116 @@
+---
+import { getCollection, render } from 'astro:content';
+import { Image } from 'astro:assets';
+import Base from '~/layouts/Base.astro';
+import Photo from '~/components/Photo.astro';
+import Note from '~/components/Note.astro';
+import Blob from '~/components/Blob.astro';
+import { image, imageIds } from '~/lib/images';
+import { tilt } from '~/lib/seed';
+
+const all = (await getCollection('tradice')).sort((a, b) => a.data.order - b.data.order);
+const objects = all.find((t) => t.data.layout === 'objects');
+const texts = await Promise.all(all.filter((t) => !t.data.layout).map(async (t) => ({ t, Content: (await render(t)).Content })));
+
+// rok nálepky je v názvu souboru (07-6 → 2007, 90-4 → 1990)
+const stickers = imageIds('nalepky/').map((id) => {
+  const m = id.match(/nalepky-(\d\d)(?:\D|$)/);
+  const yy = m ? Number(m[1]) : null;
+  return { id, year: yy === null ? null : yy > 40 ? 1900 + yy : 2000 + yy };
+}).sort((a, b) => (a.year ?? 9999) - (b.year ?? 9999));
+---
+<Base title="Tradice" description="Slibový večer, Hora mužů, Gilwellský kruh, oddílová vlajka, zlatá sekera práce a nálepky z výprav 94. oddílu.">
+  <header class="wrap head">
+    <Blob seed="tradice" color="var(--c-pink)" size="22rem" style="right:4%; top:-2rem" />
+    <h1>Tradice a rituální předměty</h1>
+    <p class="lead">Co se v oddíle dělá pořád stejně – a proč. Uhlík z minulého slibového ohně, kruh zkřížených rukou, vlajka u stožáru.</p>
+  </header>
+
+  {objects && (
+    <section class="wrap objects" aria-label={objects.data.title}>
+      {objects.data.images.map((img, i) => (
+        <div class="objects__item" style={`--w:${[30, 18, 26, 22, 20][i % 5]}%; --y:${[0, 4, -2, 6, 1][i % 5]}rem`}>
+          <Photo id={img.id} caption={img.caption} credit={img.credit} sizes="(max-width: 700px) 80vw, 28vw" />
+        </div>
+      ))}
+    </section>
+  )}
+
+  <div class="wrap rituals">
+    {texts.map(({ t, Content }, i) => (
+      <article class:list={['ritual', `ritual--${i % 2 ? 'right' : 'left'}`]} id={t.id}>
+        <header>
+          <h2>{t.data.title}</h2>
+          {t.data.author && <p class="hand ritual__by">{t.data.author}, {t.data.year}</p>}
+        </header>
+        <div class="prose"><Content /></div>
+        <div class="ritual__side">
+          {[...t.data.images, ...t.data.dolepy].map((img) => <Photo id={img.id} caption={img.caption} credit={img.credit} sizes="(max-width: 900px) 80vw, 26vw" />)}
+          {t.id === 'gilwellsky-kruh' && (
+            <svg viewBox="0 0 200 200" class="circle" role="img" aria-label="Kruh zkřížených rukou">
+              {Array.from({ length: 10 }, (_, k) => {
+                const a = (k / 10) * Math.PI * 2;
+                return <g transform={`translate(${100 + Math.cos(a) * 70} ${100 + Math.sin(a) * 70}) rotate(${(a * 180) / Math.PI + 90})`}><circle r="10" /><path d="M-14 14 L14 30 M14 14 L-14 30" /></g>;
+              })}
+              <circle class="circle__pulse" cx="100" cy="100" r="70" />
+            </svg>
+          )}
+        </div>
+      </article>
+    ))}
+  </div>
+
+  <section class="wrap stickers" id="nalepky" aria-labelledby="nalepky-h">
+    <h2 id="nalepky-h">Nálepky z výprav</h2>
+    <p class="lead">Z každé výpravy jedna, nakreslená a vlepená do kroniky. Najetím ji odlepíš.</p>
+    <Note arrow="down" rotate={-3}>od roku 1990 po dnešek</Note>
+    <ul class="stickers__wall">
+      {stickers.map((s) => {
+        const src = image(s.id);
+        return (
+          <li style={`--r:${tilt(s.id, 6)}deg`}>
+            <figure class="sticker" tabindex="0">
+              <Image src={src} alt={s.year ? `Nálepka z výpravy, ${s.year}` : 'Nálepka z výpravy'} width={260} format="webp" quality={75} loading="lazy" />
+              {s.year && <figcaption class="hand">{s.year}</figcaption>}
+            </figure>
+          </li>
+        );
+      })}
+    </ul>
+  </section>
+</Base>
+
+<style>
+  .head { position: relative; padding-block: 2rem 1rem; }
+  .head > :not(.blob) { position: relative; z-index: 1; }
+  .lead { max-width: 36rem; font-size: 1.15rem; }
+  .objects { display: flex; flex-wrap: wrap; gap: 2rem 3%; align-items: flex-start; margin-top: 2rem; }
+  .objects__item { width: var(--w); min-width: 12rem; transform: translateY(var(--y)); }
+
+  .rituals { display: grid; gap: 6rem; margin-top: 7rem; }
+  .ritual { display: grid; grid-template-columns: minmax(0, 1fr) minmax(14rem, 22rem); grid-template-areas: 'head side' 'text side'; gap: 1rem 4rem; scroll-margin-top: 5rem; }
+  .ritual--right { grid-template-columns: minmax(14rem, 22rem) minmax(0, 1fr); grid-template-areas: 'side head' 'side text'; }
+  .ritual header { grid-area: head; }
+  .ritual .prose { grid-area: text; }
+  .ritual__side { grid-area: side; display: grid; gap: 2rem; align-content: start; }
+  .ritual__by { font-size: 1.6rem; color: var(--c-blue); margin: 0; }
+  .circle { width: 100%; max-width: 18rem; }
+  .circle g circle { fill: var(--c-pink); }
+  .circle g path { stroke: var(--ink); stroke-width: 3; stroke-linecap: round; fill: none; }
+  .circle__pulse { fill: none; stroke: var(--c-red); stroke-width: 3; stroke-dasharray: 30 410; animation: pulse 4s linear infinite; }
+  @keyframes pulse { to { stroke-dashoffset: -440; } }
+  @media (prefers-reduced-motion: reduce) { .circle__pulse { animation: none; } }
+
+  .stickers { margin-top: 8rem; }
+  .stickers__wall { list-style: none; padding: 0; margin: 2rem 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr)); gap: 1.4rem; }
+  .stickers__wall li { transform: rotate(var(--r)); }
+  .sticker { position: relative; margin: 0; filter: drop-shadow(0 3px 4px rgba(40,30,10,.25)); transform-origin: 0 0; transition: transform .35s var(--ease), filter .35s; outline: none; }
+  .sticker :global(img) { width: 100%; height: auto; }
+  .sticker figcaption { position: absolute; right: .2rem; bottom: -1.4rem; font-size: 1.2rem; color: var(--c-red); opacity: 0; transition: opacity .2s; }
+  .sticker:hover, .sticker:focus-visible { transform: rotate(-7deg) translate(-2%, -6%) scale(1.12); filter: drop-shadow(8px 14px 10px rgba(40,30,10,.35)); z-index: 2; }
+  .sticker:hover figcaption, .sticker:focus-visible figcaption { opacity: 1; }
+
+  @media (max-width: 900px) {
+    .ritual, .ritual--right { grid-template-columns: 1fr; grid-template-areas: 'head' 'text' 'side'; }
+  }
+</style>

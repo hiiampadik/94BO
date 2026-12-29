@@ -1,0 +1,74 @@
+---
+import Base from '~/layouts/Base.astro';
+import Photo from '~/components/Photo.astro';
+import Note from '~/components/Note.astro';
+import vedeni from '~/data/vedeni.json';
+import { rng, between } from '~/lib/seed';
+
+// ručně kreslená „štafeta“ – vlnovka přes celou výšku, body střídavě vlevo/vpravo
+const r = rng('stafeta');
+const n = vedeni.length;
+let rope = 'M50,0';
+for (let i = 0; i < n; i++) {
+  const y = (i + 0.5) * 100;
+  const x = i % 2 ? 72 : 28;
+  rope += ` S${(x + between(r, -8, 8)).toFixed(1)},${(y - 40).toFixed(1)} ${x},${y}`;
+}
+rope += ` S50,${n * 100 - 20} 50,${n * 100}`;
+---
+<Base title="Vedení oddílu" description="Štafeta vůdců 94. oddílu Mirka Klepáče od roku 1946 do dneška.">
+  <header class="wrap head">
+    <h1>Vedení oddílu</h1>
+    <p class="lead">Od Mirka Klepáče, který oddíl založil v květnu 1946, až po dnešek. Oddíl se předává na táboře – s vlajkou, kronikou a slovy, která se pamatují.</p>
+  </header>
+
+  <ol class="wrap relay" style={`--n:${n}`}>
+    <svg class="relay__rope" viewBox={`0 0 100 ${n * 100}`} preserveAspectRatio="none" aria-hidden="true">
+      <path d={rope} />
+    </svg>
+    {vedeni.map((v, i) => (
+      <li class:list={['leg', i % 2 ? 'leg--right' : 'leg--left']}>
+        <div class="leg__photo">
+          <Photo id={v.image} frame={v.image === 'alba/alba-havran' ? 'blob' : 'photo'} caption={'caption' in v ? v.caption : undefined} credit={'credit' in v ? v.credit : undefined} sizes="(max-width: 760px) 80vw, 30vw" />
+        </div>
+        <div class="leg__text">
+          <p class="leg__years display">{v.from}<span>–{v.to ?? ''}</span></p>
+          {'date' in v && v.date && <p class="meta">oddíl převzat {v.date}</p>}
+          <p class="leg__names hand">{v.leaders.join(' & ')}</p>
+          <p class="leg__role">{v.leaders.length > 1 ? 'vůdci oddílu' : 'vůdce oddílu'}</p>
+          {v.deputies.length > 0 && <p class="leg__dep"><span class="meta">zástupci</span> {v.deputies.join(', ')}</p>}
+        </div>
+      </li>
+    ))}
+  </ol>
+
+  <div class="wrap outro">
+    <Note arrow="up" rotate={-2} color="var(--c-red)">a dál? kronika je pořád otevřená</Note>
+  </div>
+</Base>
+
+<style>
+  .head { padding-block: 2rem 2rem; }
+  .lead { max-width: 36rem; font-size: 1.15rem; }
+  .relay { position: relative; list-style: none; padding: 2rem 0; margin-top: 2rem; }
+  .relay__rope { position: absolute; left: 0; top: 0; width: 100%; height: 100%; z-index: -1; }
+  .relay__rope path { fill: none; stroke: var(--c-blue); stroke-width: 2.5; vector-effect: non-scaling-stroke; stroke-dasharray: 2 7; stroke-linecap: round; }
+  .leg { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(1.5rem, 4vw, 4rem); align-items: center; min-height: 22rem; padding-block: 1.5rem; }
+  .leg--right .leg__photo { order: 2; }
+  .leg__photo { width: min(100%, 24rem); justify-self: center; }
+  .leg--left .leg__photo { justify-self: end; }
+  .leg--right .leg__photo { justify-self: start; }
+  .leg--right .leg__text { text-align: right; justify-self: end; }
+  .leg__years { font-size: clamp(3.5rem, 2rem + 4vw, 6rem); margin: 0; color: var(--c-red); }
+  .leg__years span { color: var(--ink-3); }
+  .leg__names { font-size: clamp(2.2rem, 1.6rem + 2vw, 3.4rem); margin: .2rem 0 0; color: var(--c-blue); }
+  .leg__role { margin: 0; font-size: .9rem; text-transform: uppercase; letter-spacing: .12em; }
+  .leg__dep { margin-top: .6rem; }
+  .outro { text-align: center; margin-top: 1rem; }
+  @media (max-width: 760px) {
+    .leg { grid-template-columns: 1fr; min-height: 0; }
+    .leg--right .leg__photo { order: 0; }
+    .leg__photo, .leg--left .leg__photo, .leg--right .leg__photo { justify-self: center; }
+    .leg--right .leg__text { text-align: left; justify-self: start; }
+  }
+</style>
